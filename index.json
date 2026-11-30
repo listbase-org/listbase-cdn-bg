@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-11-30T02:11:40.188Z",
-  "total_datasets": 545,
-  "total_records": 199826,
+  "generated": "2026-11-30T02:11:52.572Z",
+  "total_datasets": 546,
+  "total_records": 199852,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -2818,6 +2818,43 @@
         "xlsx": {
           "name": "bg-gazovi-elektrocentrali_BG.xlsx",
           "size": 7656
+        }
+      }
+    },
+    {
+      "id": "bg-inflatsiya-hipc-po-grupi-stoki-i-uslugi",
+      "name": "Годишна инфлация (ХИПЦ) в България по групи стоки и услуги (2000–2025)",
+      "category": "finance",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_items",
+        "food_non_alcoholic_beverages",
+        "alcohol_tobacco",
+        "clothing_footwear",
+        "housing_water_energy",
+        "electricity_gas_fuels",
+        "health",
+        "transport",
+        "fuels_lubricants",
+        "communications",
+        "recreation_culture",
+        "education",
+        "restaurants_hotels",
+        "services",
+        "goods"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 16092,
+      "files": {
+        "csv": {
+          "name": "bg-inflatsiya-hipc-po-grupi-stoki-i-uslugi_BG.csv",
+          "size": 2851
+        },
+        "xlsx": {
+          "name": "bg-inflatsiya-hipc-po-grupi-stoki-i-uslugi_BG.xlsx",
+          "size": 9038
         }
       }
     },
