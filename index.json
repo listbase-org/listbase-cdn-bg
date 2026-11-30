@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-11-28T02:16:52.300Z",
-  "total_datasets": 544,
-  "total_records": 199796,
+  "generated": "2026-11-30T02:11:40.188Z",
+  "total_datasets": 545,
+  "total_records": 199826,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -797,6 +797,35 @@
         "xlsx": {
           "name": "bg-bezrabotitsa-po-godini_BG.xlsx",
           "size": 7992
+        }
+      }
+    },
+    {
+      "id": "bg-bvp-i-osnovni-komponenti-po-godini",
+      "name": "БВП на България и основни компоненти по години (1996–2025)",
+      "category": "economy",
+      "record_count": 30,
+      "columns": [
+        "year",
+        "gdp_mln_eur",
+        "real_gdp_growth_pct",
+        "gdp_per_capita_eur",
+        "final_consumption_mln_eur",
+        "gross_fixed_capital_formation_mln_eur",
+        "exports_goods_services_mln_eur",
+        "imports_goods_services_mln_eur"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 12945,
+      "files": {
+        "csv": {
+          "name": "bg-bvp-i-osnovni-komponenti-po-godini_BG.csv",
+          "size": 2225
+        },
+        "xlsx": {
+          "name": "bg-bvp-i-osnovni-komponenti-po-godini_BG.xlsx",
+          "size": 8447
         }
       }
     },
