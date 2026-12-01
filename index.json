@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-01T02:09:39.987Z",
-  "total_datasets": 549,
-  "total_records": 199912,
+  "generated": "2026-12-01T02:09:51.598Z",
+  "total_datasets": 550,
+  "total_records": 199926,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -3183,6 +3183,31 @@
         "xlsx": {
           "name": "bg-proizvodstvo-mlechni-produkti-po-godini_BG.xlsx",
           "size": 7988
+        }
+      }
+    },
+    {
+      "id": "bg-proizvodstvo-na-meso-po-vidove",
+      "name": "Производство на месо в България по видове (2012–2025)",
+      "category": "food",
+      "record_count": 14,
+      "columns": [
+        "year",
+        "beef_veal_thousand_t",
+        "pigmeat_thousand_t",
+        "poultry_thousand_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 4222,
+      "files": {
+        "csv": {
+          "name": "bg-proizvodstvo-na-meso-po-vidove_BG.csv",
+          "size": 503
+        },
+        "xlsx": {
+          "name": "bg-proizvodstvo-na-meso-po-vidove_BG.xlsx",
+          "size": 7121
         }
       }
     },

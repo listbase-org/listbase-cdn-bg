@@ -1,0 +1,130 @@
+{
+  "id": "bg-proizvodstvo-na-meso-po-vidove",
+  "name": "Производство на месо в България по видове (2012–2025)",
+  "title": "Производство на месо в България по видове (2012–2025)",
+  "description": "Произведено месо от кланици в България (хил. тона кланично тегло) – говеждо и телешко, свинско и птиче месо, по години. Данни на Евростат (apro_mt_pann).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "beef_veal_thousand_t",
+      "label": "Beef Veal Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pigmeat_thousand_t",
+      "label": "Pigmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "poultry_thousand_t",
+      "label": "Poultry Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "beef_veal_thousand_t": 5.32,
+      "pigmeat_thousand_t": 48.84,
+      "poultry_thousand_t": 99.09
+    },
+    {
+      "year": 2013,
+      "beef_veal_thousand_t": 5.68,
+      "pigmeat_thousand_t": 52.06,
+      "poultry_thousand_t": 94.71
+    },
+    {
+      "year": 2014,
+      "beef_veal_thousand_t": 4.8,
+      "pigmeat_thousand_t": 53.67,
+      "poultry_thousand_t": 97.87
+    },
+    {
+      "year": 2015,
+      "beef_veal_thousand_t": 5.29,
+      "pigmeat_thousand_t": 60.68,
+      "poultry_thousand_t": 101.25
+    },
+    {
+      "year": 2016,
+      "beef_veal_thousand_t": 6.66,
+      "pigmeat_thousand_t": 65.65,
+      "poultry_thousand_t": 106.47
+    },
+    {
+      "year": 2017,
+      "beef_veal_thousand_t": 7.44,
+      "pigmeat_thousand_t": 71.33,
+      "poultry_thousand_t": 103.96
+    },
+    {
+      "year": 2018,
+      "beef_veal_thousand_t": 7.22,
+      "pigmeat_thousand_t": 80.04,
+      "poultry_thousand_t": 114.88
+    },
+    {
+      "year": 2019,
+      "beef_veal_thousand_t": 5.48,
+      "pigmeat_thousand_t": 78.23,
+      "poultry_thousand_t": 114.09
+    },
+    {
+      "year": 2020,
+      "beef_veal_thousand_t": 6.24,
+      "pigmeat_thousand_t": 63.54,
+      "poultry_thousand_t": 112.79
+    },
+    {
+      "year": 2021,
+      "beef_veal_thousand_t": 7.12,
+      "pigmeat_thousand_t": 79.16,
+      "poultry_thousand_t": 115.83
+    },
+    {
+      "year": 2022,
+      "beef_veal_thousand_t": 7.02,
+      "pigmeat_thousand_t": 82.01,
+      "poultry_thousand_t": 119.53
+    },
+    {
+      "year": 2023,
+      "beef_veal_thousand_t": 6.98,
+      "pigmeat_thousand_t": 78.58,
+      "poultry_thousand_t": 120.89
+    },
+    {
+      "year": 2024,
+      "beef_veal_thousand_t": 7.39,
+      "pigmeat_thousand_t": 83.28,
+      "poultry_thousand_t": 123.67
+    },
+    {
+      "year": 2025,
+      "beef_veal_thousand_t": 8.3,
+      "pigmeat_thousand_t": 96.17,
+      "poultry_thousand_t": 136.65
+    }
+  ],
+  "meta": {
+    "title": "Производство на месо в България по видове (2012–2025) - Free Download",
+    "description": "Произведено месо от кланици в България (хил. тона кланично тегло) – говеждо и телешко, свинско и птиче месо, по години. Данни на Евростат (apro_mt_pann). Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Производство на месо в България по видове (2012–2025) | ListBase",
+    "seo_description": "Download Производство на месо в България по видове (2012–2025) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en"
+    ]
+  }
+}
