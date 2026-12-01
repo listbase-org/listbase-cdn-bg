@@ -1,0 +1,286 @@
+{
+  "id": "bg-izuchavane-chuzhdi-ezitsi-v-uchilishte",
+  "name": "Изучаване на чужди езици в българските училища по години (2013–2025)",
+  "title": "Изучаване на чужди езици в българските училища по години (2013–2025)",
+  "description": "Дял (%) на учениците в прогимназиален (ISCED 2) и гимназиален (ISCED 3) етап в България, които изучават английски, немски, френски, испански, италиански и руски език, по години. Данни на Евростат (educ_uoe_lang01).",
+  "category": "language",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "english_lower_secondary_pct",
+      "label": "English Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "english_upper_secondary_pct",
+      "label": "English Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "german_lower_secondary_pct",
+      "label": "German Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "german_upper_secondary_pct",
+      "label": "German Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "french_lower_secondary_pct",
+      "label": "French Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "french_upper_secondary_pct",
+      "label": "French Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "spanish_lower_secondary_pct",
+      "label": "Spanish Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "spanish_upper_secondary_pct",
+      "label": "Spanish Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "italian_lower_secondary_pct",
+      "label": "Italian Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "italian_upper_secondary_pct",
+      "label": "Italian Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "russian_lower_secondary_pct",
+      "label": "Russian Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "russian_upper_secondary_pct",
+      "label": "Russian Upper Secondary Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2013,
+      "english_lower_secondary_pct": 86.8,
+      "english_upper_secondary_pct": 86,
+      "german_lower_secondary_pct": 7.2,
+      "german_upper_secondary_pct": 28.6,
+      "french_lower_secondary_pct": 3.1,
+      "french_upper_secondary_pct": 10.1,
+      "spanish_lower_secondary_pct": 1.5,
+      "spanish_upper_secondary_pct": 5.4,
+      "italian_lower_secondary_pct": 0.5,
+      "italian_upper_secondary_pct": 1.5,
+      "russian_lower_secondary_pct": 17.8,
+      "russian_upper_secondary_pct": 27
+    },
+    {
+      "year": 2014,
+      "english_lower_secondary_pct": 87.2,
+      "english_upper_secondary_pct": 85.3,
+      "german_lower_secondary_pct": 6.8,
+      "german_upper_secondary_pct": 28.4,
+      "french_lower_secondary_pct": 2.7,
+      "french_upper_secondary_pct": 9.7,
+      "spanish_lower_secondary_pct": 1.5,
+      "spanish_upper_secondary_pct": 5.2,
+      "italian_lower_secondary_pct": 0.4,
+      "italian_upper_secondary_pct": 1.7,
+      "russian_lower_secondary_pct": 17.9,
+      "russian_upper_secondary_pct": 27
+    },
+    {
+      "year": 2015,
+      "english_lower_secondary_pct": 87,
+      "english_upper_secondary_pct": 85.7,
+      "german_lower_secondary_pct": 6.7,
+      "german_upper_secondary_pct": 28.9,
+      "french_lower_secondary_pct": 2.3,
+      "french_upper_secondary_pct": 9.5,
+      "spanish_lower_secondary_pct": 1.7,
+      "spanish_upper_secondary_pct": 5.3,
+      "italian_lower_secondary_pct": 0.9,
+      "italian_upper_secondary_pct": 1.5,
+      "russian_lower_secondary_pct": 16.9,
+      "russian_upper_secondary_pct": 27.6
+    },
+    {
+      "year": 2016,
+      "english_lower_secondary_pct": 88.6,
+      "english_upper_secondary_pct": 87.1,
+      "german_lower_secondary_pct": 6.4,
+      "german_upper_secondary_pct": 29.7,
+      "french_lower_secondary_pct": 2.2,
+      "french_upper_secondary_pct": 8.8,
+      "spanish_lower_secondary_pct": 1.6,
+      "spanish_upper_secondary_pct": 5.6,
+      "italian_lower_secondary_pct": 0.4,
+      "italian_upper_secondary_pct": 1.6,
+      "russian_lower_secondary_pct": 15.9,
+      "russian_upper_secondary_pct": 27.8
+    },
+    {
+      "year": 2017,
+      "english_lower_secondary_pct": 89.4,
+      "english_upper_secondary_pct": 87.1,
+      "german_lower_secondary_pct": 6,
+      "german_upper_secondary_pct": 30,
+      "french_lower_secondary_pct": 2,
+      "french_upper_secondary_pct": 8.8,
+      "spanish_lower_secondary_pct": 1.6,
+      "spanish_upper_secondary_pct": 5.9,
+      "italian_lower_secondary_pct": 0.3,
+      "italian_upper_secondary_pct": 1.4,
+      "russian_lower_secondary_pct": 15.1,
+      "russian_upper_secondary_pct": 27
+    },
+    {
+      "year": 2018,
+      "english_lower_secondary_pct": 90.3,
+      "english_upper_secondary_pct": 86.1,
+      "german_lower_secondary_pct": 6.2,
+      "german_upper_secondary_pct": 27.7,
+      "french_lower_secondary_pct": 1.6,
+      "french_upper_secondary_pct": 7.7,
+      "spanish_lower_secondary_pct": 1.9,
+      "spanish_upper_secondary_pct": 5.5,
+      "italian_lower_secondary_pct": 0.5,
+      "italian_upper_secondary_pct": 1.3,
+      "russian_lower_secondary_pct": 13.1,
+      "russian_upper_secondary_pct": 26
+    },
+    {
+      "year": 2019,
+      "english_lower_secondary_pct": 91.5,
+      "english_upper_secondary_pct": 87.6,
+      "german_lower_secondary_pct": 5.8,
+      "german_upper_secondary_pct": 27.2,
+      "french_lower_secondary_pct": 1.4,
+      "french_upper_secondary_pct": 7.6,
+      "spanish_lower_secondary_pct": 2.1,
+      "spanish_upper_secondary_pct": 5.8,
+      "italian_lower_secondary_pct": 0.3,
+      "italian_upper_secondary_pct": 1.4,
+      "russian_lower_secondary_pct": 11.8,
+      "russian_upper_secondary_pct": 24.8
+    },
+    {
+      "year": 2020,
+      "english_lower_secondary_pct": 91.2,
+      "english_upper_secondary_pct": 87.8,
+      "german_lower_secondary_pct": 5,
+      "german_upper_secondary_pct": 26.8,
+      "french_lower_secondary_pct": 1.3,
+      "french_upper_secondary_pct": 7.1,
+      "spanish_lower_secondary_pct": 2.1,
+      "spanish_upper_secondary_pct": 6.1,
+      "italian_lower_secondary_pct": 0.3,
+      "italian_upper_secondary_pct": 1.3,
+      "russian_lower_secondary_pct": 10.1,
+      "russian_upper_secondary_pct": 24.6
+    },
+    {
+      "year": 2021,
+      "english_lower_secondary_pct": 91.9,
+      "english_upper_secondary_pct": 89.5,
+      "german_lower_secondary_pct": 5,
+      "german_upper_secondary_pct": 29,
+      "french_lower_secondary_pct": 1.3,
+      "french_upper_secondary_pct": 8,
+      "spanish_lower_secondary_pct": 2.1,
+      "spanish_upper_secondary_pct": 6.1,
+      "italian_lower_secondary_pct": 0.3,
+      "italian_upper_secondary_pct": 1.8,
+      "russian_lower_secondary_pct": 8.9,
+      "russian_upper_secondary_pct": 27.9
+    },
+    {
+      "year": 2022,
+      "english_lower_secondary_pct": 89.9,
+      "english_upper_secondary_pct": 82,
+      "german_lower_secondary_pct": 4.6,
+      "german_upper_secondary_pct": 29.4,
+      "french_lower_secondary_pct": 1.2,
+      "french_upper_secondary_pct": 7.6,
+      "spanish_lower_secondary_pct": 2.1,
+      "spanish_upper_secondary_pct": 6.7,
+      "italian_lower_secondary_pct": 0.2,
+      "italian_upper_secondary_pct": 1.8,
+      "russian_lower_secondary_pct": 8.6,
+      "russian_upper_secondary_pct": 28.5
+    },
+    {
+      "year": 2023,
+      "english_lower_secondary_pct": 90.1,
+      "english_upper_secondary_pct": 75.6,
+      "german_lower_secondary_pct": 4.5,
+      "german_upper_secondary_pct": 30.3,
+      "french_lower_secondary_pct": 1.2,
+      "french_upper_secondary_pct": 7.3,
+      "spanish_lower_secondary_pct": 2.2,
+      "spanish_upper_secondary_pct": 7.3,
+      "italian_lower_secondary_pct": 0.1,
+      "italian_upper_secondary_pct": 1.8,
+      "russian_lower_secondary_pct": 8.5,
+      "russian_upper_secondary_pct": 29.6
+    },
+    {
+      "year": 2024,
+      "english_lower_secondary_pct": 92.3,
+      "english_upper_secondary_pct": 73.5,
+      "german_lower_secondary_pct": 4.4,
+      "german_upper_secondary_pct": 30.1,
+      "french_lower_secondary_pct": 1.2,
+      "french_upper_secondary_pct": 7,
+      "spanish_lower_secondary_pct": 2.3,
+      "spanish_upper_secondary_pct": 8.1,
+      "italian_lower_secondary_pct": 0.3,
+      "italian_upper_secondary_pct": 2,
+      "russian_lower_secondary_pct": 8,
+      "russian_upper_secondary_pct": 28.7
+    },
+    {
+      "year": 2025,
+      "english_lower_secondary_pct": 92.9,
+      "english_upper_secondary_pct": 84.3,
+      "german_lower_secondary_pct": 4.3,
+      "german_upper_secondary_pct": 30.9,
+      "french_lower_secondary_pct": 1.2,
+      "french_upper_secondary_pct": 7.3,
+      "spanish_lower_secondary_pct": 2.6,
+      "spanish_upper_secondary_pct": 8.9,
+      "italian_lower_secondary_pct": 0.3,
+      "italian_upper_secondary_pct": 2.1,
+      "russian_lower_secondary_pct": 7.5,
+      "russian_upper_secondary_pct": 29.4
+    }
+  ],
+  "meta": {
+    "title": "Изучаване на чужди езици в българските училища по години (2013–2025) - Free Download",
+    "description": "Дял (%) на учениците в прогимназиален (ISCED 2) и гимназиален (ISCED 3) етап в България, които изучават английски, немски, френски, испански, италиански и руски език, по години. Данни на Евростат (educ_uoe_lang01). Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Изучаване на чужди езици в българските училища по години (2013–2025) | ListBase",
+    "seo_description": "Download Изучаване на чужди езици в българските училища по години (2013–2025) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 13 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en"
+    ]
+  }
+}

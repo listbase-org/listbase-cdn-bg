@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-11-30T02:12:04.979Z",
-  "total_datasets": 547,
-  "total_records": 199887,
+  "generated": "2026-12-01T02:09:27.669Z",
+  "total_datasets": 548,
+  "total_records": 199900,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -5966,6 +5966,40 @@
         "xlsx": {
           "name": "bg-glagolicheski-bukvi_BG.xlsx",
           "size": 8971
+        }
+      }
+    },
+    {
+      "id": "bg-izuchavane-chuzhdi-ezitsi-v-uchilishte",
+      "name": "Изучаване на чужди езици в българските училища по години (2013–2025)",
+      "category": "language",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "english_lower_secondary_pct",
+        "english_upper_secondary_pct",
+        "german_lower_secondary_pct",
+        "german_upper_secondary_pct",
+        "french_lower_secondary_pct",
+        "french_upper_secondary_pct",
+        "spanish_lower_secondary_pct",
+        "spanish_upper_secondary_pct",
+        "italian_lower_secondary_pct",
+        "italian_upper_secondary_pct",
+        "russian_lower_secondary_pct",
+        "russian_upper_secondary_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 10744,
+      "files": {
+        "csv": {
+          "name": "bg-izuchavane-chuzhdi-ezitsi-v-uchilishte_BG.csv",
+          "size": 1419
+        },
+        "xlsx": {
+          "name": "bg-izuchavane-chuzhdi-ezitsi-v-uchilishte_BG.xlsx",
+          "size": 7691
         }
       }
     },
