@@ -1,0 +1,118 @@
+{
+  "id": "bg-politsai-sadii-zatvornicheski-personal",
+  "name": "Полицаи, професионални съдии и затворнически персонал в България (2013–2024)",
+  "title": "Полицаи, професионални съдии и затворнически персонал в България (2013–2024)",
+  "description": "Брой полицейски служители, професионални съдии и персонал в затворите за възрастни в България по години. Данни на Евростат (crim_just_job).",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_just_job/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_just_job/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "professional_judges",
+      "label": "Professional Judges",
+      "type": "number"
+    },
+    {
+      "key": "police_officers",
+      "label": "Police Officers",
+      "type": "number"
+    },
+    {
+      "key": "adult_prison_staff",
+      "label": "Adult Prison Staff",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2013,
+      "professional_judges": 2188,
+      "police_officers": 26772,
+      "adult_prison_staff": 2671
+    },
+    {
+      "year": 2014,
+      "professional_judges": 2201,
+      "police_officers": 28171,
+      "adult_prison_staff": 2726
+    },
+    {
+      "year": 2015,
+      "professional_judges": 2225,
+      "police_officers": 22465,
+      "adult_prison_staff": 2475
+    },
+    {
+      "year": 2016,
+      "professional_judges": 2255,
+      "police_officers": 30434,
+      "adult_prison_staff": 2631
+    },
+    {
+      "year": 2017,
+      "professional_judges": 2235,
+      "police_officers": 28299,
+      "adult_prison_staff": 2631
+    },
+    {
+      "year": 2018,
+      "professional_judges": 2223,
+      "police_officers": 28742,
+      "adult_prison_staff": 2748
+    },
+    {
+      "year": 2019,
+      "professional_judges": 2215,
+      "police_officers": 28769,
+      "adult_prison_staff": 2645
+    },
+    {
+      "year": 2020,
+      "professional_judges": 2185,
+      "police_officers": 29170,
+      "adult_prison_staff": 2780
+    },
+    {
+      "year": 2021,
+      "professional_judges": 2192,
+      "police_officers": 29117,
+      "adult_prison_staff": 2753
+    },
+    {
+      "year": 2022,
+      "professional_judges": 2188,
+      "police_officers": 28800,
+      "adult_prison_staff": 2746
+    },
+    {
+      "year": 2023,
+      "professional_judges": 2234,
+      "police_officers": 29120,
+      "adult_prison_staff": 2650
+    },
+    {
+      "year": 2024,
+      "professional_judges": 2280,
+      "police_officers": 29154,
+      "adult_prison_staff": 3075
+    }
+  ],
+  "meta": {
+    "title": "Полицаи, професионални съдии и затворнически персонал в България (2013–2024) - Free Download",
+    "description": "Брой полицейски служители, професионални съдии и персонал в затворите за възрастни в България по години. Данни на Евростат (crim_just_job). Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Полицаи, професионални съдии и затворнически персонал в България (2013–2024) | ListBase",
+    "seo_description": "Download Полицаи, професионални съдии и затворнически персонал в България (2013–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_just_job/default/table?lang=en"
+    ]
+  }
+}

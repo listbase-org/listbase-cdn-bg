@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-01T02:09:27.669Z",
-  "total_datasets": 548,
-  "total_records": 199900,
+  "generated": "2026-12-01T02:09:39.987Z",
+  "total_datasets": 549,
+  "total_records": 199912,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -6123,6 +6123,31 @@
         "xlsx": {
           "name": "bg-ombudsmani_BG.xlsx",
           "size": 7191
+        }
+      }
+    },
+    {
+      "id": "bg-politsai-sadii-zatvornicheski-personal",
+      "name": "Полицаи, професионални съдии и затворнически персонал в България (2013–2024)",
+      "category": "law",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "professional_judges",
+        "police_officers",
+        "adult_prison_staff"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_just_job/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 4057,
+      "files": {
+        "csv": {
+          "name": "bg-politsai-sadii-zatvornicheski-personal_BG.csv",
+          "size": 418
+        },
+        "xlsx": {
+          "name": "bg-politsai-sadii-zatvornicheski-personal_BG.xlsx",
+          "size": 7040
         }
       }
     },
