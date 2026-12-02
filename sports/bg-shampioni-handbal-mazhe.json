@@ -1,0 +1,513 @@
+{
+  "id": "bg-shampioni-handbal-mazhe",
+  "name": "Шампиони на България по хандбал (мъже)",
+  "title": "Шампиони на България по хандбал (мъже)",
+  "description": "Шампиони, вицешампиони и бронзови медалисти в мъжкото първенство на България по хандбал (А РХГ) по сезони от 1961 г.",
+  "category": "sports",
+  "source": "https://bg.wikipedia.org/wiki/А_РХГ_(мъже)",
+  "source_url": "https://bg.wikipedia.org/wiki/А_РХГ_(мъже)",
+  "updated": "2026-12",
+  "record_count": 66,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "number"
+    },
+    {
+      "key": "champion",
+      "label": "Champion",
+      "type": "string"
+    },
+    {
+      "key": "title_number",
+      "label": "Title Number",
+      "type": "number"
+    },
+    {
+      "key": "runner_up",
+      "label": "Runner Up",
+      "type": "string"
+    },
+    {
+      "key": "third_place",
+      "label": "Third Place",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": 1961,
+      "champion": "ВИФ Г.Димитров (София)",
+      "title_number": 1,
+      "runner_up": "Академик (София)",
+      "third_place": "Ботев (Бургас)"
+    },
+    {
+      "season": 1962,
+      "champion": "ВИФ Г.Димитров",
+      "title_number": 2,
+      "runner_up": "Академик (София)",
+      "third_place": "Ботев (Пловдив)"
+    },
+    {
+      "season": 1963,
+      "champion": "Академик (София)",
+      "title_number": 1,
+      "runner_up": "ВИФ Г.Димитров",
+      "third_place": "Ботев (Пловдив)"
+    },
+    {
+      "season": 1964,
+      "champion": "ВИФ",
+      "title_number": 3,
+      "runner_up": "Академик (София)",
+      "third_place": "Левски (София)"
+    },
+    {
+      "season": 1965,
+      "champion": "ВИФ",
+      "title_number": 4,
+      "runner_up": "Ботев (Бургас)",
+      "third_place": "Академик (София)"
+    },
+    {
+      "season": 1966,
+      "champion": "Спортист (Кремиковци)",
+      "title_number": 1,
+      "runner_up": "Локомотив (София)",
+      "third_place": "ВИФ"
+    },
+    {
+      "season": 1967,
+      "champion": "ВИФ",
+      "title_number": 5,
+      "runner_up": "Локомотив (София)",
+      "third_place": "Спортист (Кремиковци)"
+    },
+    {
+      "season": 1968,
+      "champion": "Спортист (Кремиковци)",
+      "title_number": 2,
+      "runner_up": "Локомотив (София)",
+      "third_place": "Академик (София)"
+    },
+    {
+      "season": 1969,
+      "champion": "Левски-Спартак (София)",
+      "title_number": 1,
+      "runner_up": "Академик (София)",
+      "third_place": "Черноморец (Бургас)"
+    },
+    {
+      "season": 1970,
+      "champion": "ВИФ",
+      "title_number": 6,
+      "runner_up": "ЖСК Славия (София)",
+      "third_place": "Академик (София)"
+    },
+    {
+      "season": 1971,
+      "champion": "Черноморец (Бургас)",
+      "title_number": 1,
+      "runner_up": "Спортист (Кремиковци)",
+      "third_place": "Академик (София)"
+    },
+    {
+      "season": 1972,
+      "champion": "Локомотив (София)",
+      "title_number": 1,
+      "runner_up": "Академик (София)",
+      "third_place": "Черноморец (Бургас)"
+    },
+    {
+      "season": 1973,
+      "champion": "Локомотив (София)",
+      "title_number": 2,
+      "runner_up": "Спортист (Кремиковци)",
+      "third_place": "Черноморец (Бургас)"
+    },
+    {
+      "season": 1974,
+      "champion": "Локомотив (София)",
+      "title_number": 3,
+      "runner_up": "ЦСКА „Септемврийско знаме“",
+      "third_place": "Черноморец (Бургас)"
+    },
+    {
+      "season": 1975,
+      "champion": "Спортист (Кремиковци)",
+      "title_number": 3,
+      "runner_up": "Локомотив (София)",
+      "third_place": "Черноморец (Бургас)"
+    },
+    {
+      "season": 1976,
+      "champion": "ЦСКА „Септемврийско знаме“ (София)",
+      "title_number": 1,
+      "runner_up": "Спортист (Кремиковци)",
+      "third_place": "ВИФ"
+    },
+    {
+      "season": 1977,
+      "champion": "Локомотив (София)",
+      "title_number": 4,
+      "runner_up": "ВИФ",
+      "third_place": "ЦСКА „Септемврийско знаме“"
+    },
+    {
+      "season": 1978,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 2,
+      "runner_up": "ВИФ",
+      "third_place": "Тракия (Пловдив)"
+    },
+    {
+      "season": 1979,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 3,
+      "runner_up": "Спортист (Кремиковци)",
+      "third_place": "Тракия (Пловдив)"
+    },
+    {
+      "season": 1980,
+      "champion": "ВИФ",
+      "title_number": 7,
+      "runner_up": "Спортист (Кремиковци)",
+      "third_place": "ЦСКА „Септемврийско знаме“"
+    },
+    {
+      "season": 1981,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 4,
+      "runner_up": "ВИФ",
+      "third_place": "Спортист (Кремиковци)"
+    },
+    {
+      "season": 1982,
+      "champion": "ВИФ",
+      "title_number": 8,
+      "runner_up": "ЦСКА „Септемврийско знаме“",
+      "third_place": "Керамик (Елин Пелин)"
+    },
+    {
+      "season": 1983,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 5,
+      "runner_up": "ВИФ",
+      "third_place": "Спортист (Кремиковци)"
+    },
+    {
+      "season": 1984,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 6,
+      "runner_up": "ВИФ",
+      "third_place": "Спортист (Кремиковци)"
+    },
+    {
+      "season": 1985,
+      "champion": "Спортист (Кремиковци)",
+      "title_number": 4,
+      "runner_up": "ЦСКА „Септемврийско знаме“",
+      "third_place": "ВИФ"
+    },
+    {
+      "season": 1986,
+      "champion": "ВИФ",
+      "title_number": 9,
+      "runner_up": "Спортист (Кремиковци)",
+      "third_place": "ЦСКА „Септемврийско знаме“"
+    },
+    {
+      "season": 1987,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 7,
+      "runner_up": "ВИФ",
+      "third_place": "Кремиковци"
+    },
+    {
+      "season": 1988,
+      "champion": "ВИФ",
+      "title_number": 10,
+      "runner_up": "ЦСКА „Септемврийско знаме“",
+      "third_place": "Балкан (Ловеч)"
+    },
+    {
+      "season": 1989,
+      "champion": "ЦСКА „Септемврийско знаме“",
+      "title_number": 8,
+      "runner_up": "ВИФ",
+      "third_place": "Кремиковци"
+    },
+    {
+      "season": 1990,
+      "champion": "ЦСКА",
+      "title_number": 9,
+      "runner_up": "Балкан (Ловеч)",
+      "third_place": "ВИФ"
+    },
+    {
+      "season": 1991,
+      "champion": "ЦСКА",
+      "title_number": 10,
+      "runner_up": "Балкан (Ловеч)",
+      "third_place": "НСА"
+    },
+    {
+      "season": 1992,
+      "champion": "Биляна Зрил (Петрич)",
+      "title_number": 1,
+      "runner_up": "Балкан (Ловеч)",
+      "third_place": "ЦСКА"
+    },
+    {
+      "season": 1993,
+      "champion": "Беласица Зрил (Петрич)",
+      "title_number": 2,
+      "runner_up": "ЦСКА",
+      "third_place": "Балкан (Ловеч)"
+    },
+    {
+      "season": 1994,
+      "champion": "Беласица (Петрич)",
+      "title_number": 3,
+      "runner_up": "Балкан (Ловеч)",
+      "third_place": "Люлин (София)"
+    },
+    {
+      "season": 1995,
+      "champion": "Лайф Чойс Люлин (София)",
+      "title_number": 1,
+      "runner_up": "Шумен",
+      "third_place": "Примо (Ловеч)"
+    },
+    {
+      "season": 1996,
+      "champion": "Шумен",
+      "title_number": 1,
+      "runner_up": "Примо (Ловеч)",
+      "third_place": "ЦСКА"
+    },
+    {
+      "season": 1997,
+      "champion": "Порт (Бургас)",
+      "title_number": 1,
+      "runner_up": "ЦСКА",
+      "third_place": "Локомотив (Варна)"
+    },
+    {
+      "season": 1998,
+      "champion": "Порт (Бургас)",
+      "title_number": 2,
+      "runner_up": "Ловеч",
+      "third_place": "ЦСКА"
+    },
+    {
+      "season": 1999,
+      "champion": "Порт (Бургас)",
+      "title_number": 3,
+      "runner_up": "Локомотив (Варна)",
+      "third_place": "Асти-91 (Хасково)"
+    },
+    {
+      "season": 2000,
+      "champion": "Локомотив (Варна)",
+      "title_number": 1,
+      "runner_up": "Порт",
+      "third_place": "ЦСКА"
+    },
+    {
+      "season": 2001,
+      "champion": "Локомотив (Варна)",
+      "title_number": 2,
+      "runner_up": "Осъм",
+      "third_place": "ЦСКА"
+    },
+    {
+      "season": 2002,
+      "champion": "Локомотив (Варна)",
+      "title_number": 3,
+      "runner_up": "ЦСКА",
+      "third_place": "НСА"
+    },
+    {
+      "season": 2003,
+      "champion": "Локомотив (Варна)",
+      "title_number": 4,
+      "runner_up": "Владислав (Варна)",
+      "third_place": ""
+    },
+    {
+      "season": 2004,
+      "champion": "Спартак-Владислав (Варна)",
+      "title_number": 1,
+      "runner_up": "Пирин (Гоце Делчев)",
+      "third_place": "Локомотив Надин (Варна)"
+    },
+    {
+      "season": 2005,
+      "champion": "Локомотив Надин (Варна)",
+      "title_number": 5,
+      "runner_up": "Спартак (Варна)",
+      "third_place": "Пирин (Гоце Делчев)"
+    },
+    {
+      "season": 2006,
+      "champion": "Локомотив Металекс Билд",
+      "title_number": 6,
+      "runner_up": "Спартак (Варна)",
+      "third_place": "Асти-91 (Хасково)"
+    },
+    {
+      "season": 2007,
+      "champion": "Локомотив Металекс Билд",
+      "title_number": 7,
+      "runner_up": "ДОБРУДЖА (Добрич)",
+      "third_place": "НСА"
+    },
+    {
+      "season": 2008,
+      "champion": "Локомотив Металекс Билд",
+      "title_number": 8,
+      "runner_up": "СКХДЮ Шумен",
+      "third_place": "ДОБРУДЖА Сплендид (Добрич)"
+    },
+    {
+      "season": 2009,
+      "champion": "СКХДЮ Шумен",
+      "title_number": 2,
+      "runner_up": "ДОБРУДЖА Сплендид (Добрич)",
+      "third_place": "Локомотив (Варна)"
+    },
+    {
+      "season": 2010,
+      "champion": "СКХДЮ Шумен",
+      "title_number": 3,
+      "runner_up": "ДОБРУДЖА Сплендид (Добрич)",
+      "third_place": "Спартак (Варна)"
+    },
+    {
+      "season": 2011,
+      "champion": "СКХДЮ Шумен",
+      "title_number": 4,
+      "runner_up": "ДОБРУДЖА Сплендид (Добрич)",
+      "third_place": "Спартак (Варна)"
+    },
+    {
+      "season": 2012,
+      "champion": "ДОБРУДЖА (Добрич)",
+      "title_number": 1,
+      "runner_up": "СКХДЮ Шумен",
+      "third_place": "Спартак (Варна)"
+    },
+    {
+      "season": 2013,
+      "champion": "ДОБРУДЖА (Добрич)",
+      "title_number": 2,
+      "runner_up": "Локомотив (Варна)",
+      "third_place": "Спартак (Варна)"
+    },
+    {
+      "season": 2014,
+      "champion": "Фрегата (Бургас)",
+      "title_number": 1,
+      "runner_up": "Локомотив (Варна)",
+      "third_place": "Спартак (Варна)"
+    },
+    {
+      "season": 2015,
+      "champion": "Фрегата (Бургас)",
+      "title_number": 2,
+      "runner_up": "Спартак (Варна)",
+      "third_place": "ДОБРУДЖА (Добрич)"
+    },
+    {
+      "season": 2016,
+      "champion": "Фрегата (Бургас)",
+      "title_number": 3,
+      "runner_up": "Локомотив (Варна)",
+      "third_place": "ДОБРУДЖА (Добрич)"
+    },
+    {
+      "season": 2017,
+      "champion": "Локомотив (Варна)",
+      "title_number": 9,
+      "runner_up": "ДОБРУДЖА (Добрич)",
+      "third_place": "Чардафон (Габрово)"
+    },
+    {
+      "season": 2018,
+      "champion": "Локомотив (Варна)",
+      "title_number": 10,
+      "runner_up": "ДОБРУДЖА (Добрич)",
+      "third_place": "Спартак (Варна)"
+    },
+    {
+      "season": 2019,
+      "champion": "Локомотив (Варна)",
+      "title_number": 11,
+      "runner_up": "ДОБРУДЖА (Добрич)",
+      "third_place": "Чардафон (Габрово)"
+    },
+    {
+      "season": 2020,
+      "champion": "Локомотив (Варна)",
+      "title_number": 12,
+      "runner_up": "Пирин (Гоце Делчев)",
+      "third_place": "Осъм (Ловеч)"
+    },
+    {
+      "season": 2021,
+      "champion": "Шумен 61",
+      "title_number": 5,
+      "runner_up": "Осъм (Ловеч)",
+      "third_place": "Локомотив(Горна Оряховица)"
+    },
+    {
+      "season": 2022,
+      "champion": "Шумен 61",
+      "title_number": 6,
+      "runner_up": "Локомотив(Горна Оряховица)",
+      "third_place": "Пирин 64(Гоце Делчев)"
+    },
+    {
+      "season": 2023,
+      "champion": "Шумен 61",
+      "title_number": 7,
+      "runner_up": "Локомотив(Горна Оряховица)",
+      "third_place": "Осъм(Ловеч)"
+    },
+    {
+      "season": 2024,
+      "champion": "Локомотив(Горна Оряховица)",
+      "title_number": 1,
+      "runner_up": "Шумен 61",
+      "third_place": "Осъм(Ловеч)"
+    },
+    {
+      "season": 2025,
+      "champion": "Локомотив(Горна Оряховица)",
+      "title_number": 2,
+      "runner_up": "Шумен 61",
+      "third_place": "Осъм(Ловеч)"
+    },
+    {
+      "season": 2026,
+      "champion": "Локомотив(Горна Оряховица)",
+      "title_number": 3,
+      "runner_up": "Шумен 61",
+      "third_place": "Спартак (Варна)"
+    }
+  ],
+  "meta": {
+    "title": "Шампиони на България по хандбал (мъже) - Free Download",
+    "description": "Шампиони, вицешампиони и бронзови медалисти в мъжкото първенство на България по хандбал (А РХГ) по сезони от 1961 г. Contains 66 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Шампиони на България по хандбал (мъже) | ListBase",
+    "seo_description": "Download Шампиони на България по хандбал (мъже) — 66 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 66 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/А_РХГ_(мъже)"
+    ]
+  }
+}

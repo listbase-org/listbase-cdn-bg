@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-01T02:09:51.598Z",
-  "total_datasets": 550,
-  "total_records": 199926,
+  "generated": "2026-12-02T02:16:24.736Z",
+  "total_datasets": 551,
+  "total_records": 199992,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -13390,6 +13390,32 @@
         "xlsx": {
           "name": "bg-shampioni-futbol_BG.xlsx",
           "size": 10073
+        }
+      }
+    },
+    {
+      "id": "bg-shampioni-handbal-mazhe",
+      "name": "Шампиони на България по хандбал (мъже)",
+      "category": "sports",
+      "record_count": 66,
+      "columns": [
+        "season",
+        "champion",
+        "title_number",
+        "runner_up",
+        "third_place"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/А_РХГ_(мъже)",
+      "updated": "2026-12",
+      "size": 16097,
+      "files": {
+        "csv": {
+          "name": "bg-shampioni-handbal-mazhe_BG.csv",
+          "size": 6958
+        },
+        "xlsx": {
+          "name": "bg-shampioni-handbal-mazhe_BG.xlsx",
+          "size": 8940
         }
       }
     },
