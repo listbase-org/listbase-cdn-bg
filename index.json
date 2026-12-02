@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-02T02:16:36.186Z",
-  "total_datasets": 552,
-  "total_records": 200077,
+  "generated": "2026-12-02T02:16:47.730Z",
+  "total_datasets": 553,
+  "total_records": 200103,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -13205,6 +13205,36 @@
         "xlsx": {
           "name": "bg-sklyucheni-brakove-po-oblasti_BG.xlsx",
           "size": 9953
+        }
+      }
+    },
+    {
+      "id": "bg-vazrastova-struktura-na-naselenieto",
+      "name": "Възрастова структура и коефициенти на зависимост на населението на България (2000–2025)",
+      "category": "society",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "population_1_january",
+        "median_age",
+        "share_0_14_pct",
+        "share_65_plus_pct",
+        "share_80_plus_pct",
+        "young_age_dependency_ratio",
+        "old_age_dependency_ratio",
+        "total_dependency_ratio"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 11270,
+      "files": {
+        "csv": {
+          "name": "bg-vazrastova-struktura-na-naselenieto_BG.csv",
+          "size": 1825
+        },
+        "xlsx": {
+          "name": "bg-vazrastova-struktura-na-naselenieto_BG.xlsx",
+          "size": 8183
         }
       }
     },
