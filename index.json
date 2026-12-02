@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-02T02:16:24.736Z",
-  "total_datasets": 551,
-  "total_records": 199992,
+  "generated": "2026-12-02T02:16:36.186Z",
+  "total_datasets": 552,
+  "total_records": 200077,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -13416,6 +13416,34 @@
         "xlsx": {
           "name": "bg-shampioni-handbal-mazhe_BG.xlsx",
           "size": 8940
+        }
+      }
+    },
+    {
+      "id": "bg-shampioni-shahmat-mazhe",
+      "name": "Шампиони на България по шахмат (мъже)",
+      "category": "sports",
+      "record_count": 85,
+      "columns": [
+        "number",
+        "year",
+        "city",
+        "champion",
+        "second_place",
+        "third_place",
+        "note"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Индивидуални_първенства_по_шахмат_на_България_(мъже)",
+      "updated": "2026-12",
+      "size": 27671,
+      "files": {
+        "csv": {
+          "name": "bg-shampioni-shahmat-mazhe_BG.csv",
+          "size": 13793
+        },
+        "xlsx": {
+          "name": "bg-shampioni-shahmat-mazhe_BG.xlsx",
+          "size": 11973
         }
       }
     },
