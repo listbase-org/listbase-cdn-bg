@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-03T02:16:05.341Z",
-  "total_datasets": 555,
-  "total_records": 200139,
+  "generated": "2026-12-03T02:16:17.124Z",
+  "total_datasets": 556,
+  "total_records": 200211,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -2245,6 +2245,33 @@
         "xlsx": {
           "name": "bg-pobeditelki-mis-balgariya_BG.xlsx",
           "size": 7747
+        }
+      }
+    },
+    {
+      "id": "bg-pod-prikritie-epizodi",
+      "name": "Епизоди на сериала „Под прикритие“",
+      "category": "entertainment",
+      "record_count": 72,
+      "columns": [
+        "episode",
+        "season",
+        "episode_in_season",
+        "director",
+        "writers",
+        "first_aired"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Списък_с_епизоди_на_„Под_прикритие“",
+      "updated": "2026-12",
+      "size": 23642,
+      "files": {
+        "csv": {
+          "name": "bg-pod-prikritie-epizodi_BG.csv",
+          "size": 12061
+        },
+        "xlsx": {
+          "name": "bg-pod-prikritie-epizodi_BG.xlsx",
+          "size": 9380
         }
       }
     },
