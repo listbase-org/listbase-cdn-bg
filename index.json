@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-03T02:15:53.682Z",
-  "total_datasets": 554,
-  "total_records": 200119,
+  "generated": "2026-12-03T02:16:05.341Z",
+  "total_datasets": 555,
+  "total_records": 200139,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -12891,6 +12891,35 @@
         "xlsx": {
           "name": "bg-gaskopodobni-ptitsi_BG.xlsx",
           "size": 8260
+        }
+      }
+    },
+    {
+      "id": "bg-izsledovateli-po-sektori",
+      "name": "Изследователи в България по сектори",
+      "category": "science",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "researchers_total_hc",
+        "business_sector_hc",
+        "government_sector_hc",
+        "higher_education_hc",
+        "private_nonprofit_hc",
+        "women_researchers_hc",
+        "researchers_total_fte"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table",
+      "updated": "2026-12",
+      "size": 8330,
+      "files": {
+        "csv": {
+          "name": "bg-izsledovateli-po-sektori_BG.csv",
+          "size": 1316
+        },
+        "xlsx": {
+          "name": "bg-izsledovateli-po-sektori_BG.xlsx",
+          "size": 7821
         }
       }
     },

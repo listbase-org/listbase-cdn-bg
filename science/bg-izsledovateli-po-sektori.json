@@ -1,0 +1,266 @@
+{
+  "id": "bg-izsledovateli-po-sektori",
+  "name": "Изследователи в България по сектори",
+  "title": "Изследователи в България по сектори",
+  "description": "Брой изследователи в България по години (2005–2024): общо (физически лица и еквивалент пълна заетост), по сектори на дейност и жени изследователи. Данни на Евростат (НСИ).",
+  "category": "science",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "researchers_total_hc",
+      "label": "Researchers Total Hc",
+      "type": "number"
+    },
+    {
+      "key": "business_sector_hc",
+      "label": "Business Sector Hc",
+      "type": "number"
+    },
+    {
+      "key": "government_sector_hc",
+      "label": "Government Sector Hc",
+      "type": "number"
+    },
+    {
+      "key": "higher_education_hc",
+      "label": "Higher Education Hc",
+      "type": "number"
+    },
+    {
+      "key": "private_nonprofit_hc",
+      "label": "Private Nonprofit Hc",
+      "type": "number"
+    },
+    {
+      "key": "women_researchers_hc",
+      "label": "Women Researchers Hc",
+      "type": "number"
+    },
+    {
+      "key": "researchers_total_fte",
+      "label": "Researchers Total Fte",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "researchers_total_hc": 11920,
+      "business_sector_hc": 1251,
+      "government_sector_hc": 6472,
+      "higher_education_hc": 3894,
+      "private_nonprofit_hc": 303,
+      "women_researchers_hc": 5429,
+      "researchers_total_fte": 10053
+    },
+    {
+      "year": 2006,
+      "researchers_total_hc": 12033,
+      "business_sector_hc": 1500,
+      "government_sector_hc": 6493,
+      "higher_education_hc": 3909,
+      "private_nonprofit_hc": 131,
+      "women_researchers_hc": 5367,
+      "researchers_total_fte": 10336
+    },
+    {
+      "year": 2007,
+      "researchers_total_hc": 13090,
+      "business_sector_hc": 1591,
+      "government_sector_hc": 6440,
+      "higher_education_hc": 4917,
+      "private_nonprofit_hc": 142,
+      "women_researchers_hc": 6120,
+      "researchers_total_fte": 11203
+    },
+    {
+      "year": 2008,
+      "researchers_total_hc": 13416,
+      "business_sector_hc": 1747,
+      "government_sector_hc": 6256,
+      "higher_education_hc": 5305,
+      "private_nonprofit_hc": 108,
+      "women_researchers_hc": 6310,
+      "researchers_total_fte": 11384
+    },
+    {
+      "year": 2009,
+      "researchers_total_hc": 14699,
+      "business_sector_hc": 2024,
+      "government_sector_hc": 6015,
+      "higher_education_hc": 6575,
+      "private_nonprofit_hc": 85,
+      "women_researchers_hc": 7000,
+      "researchers_total_fte": 11968
+    },
+    {
+      "year": 2010,
+      "researchers_total_hc": 14138,
+      "business_sector_hc": 1672,
+      "government_sector_hc": 5877,
+      "higher_education_hc": 6472,
+      "private_nonprofit_hc": 117,
+      "women_researchers_hc": 6870,
+      "researchers_total_fte": 10979
+    },
+    {
+      "year": 2011,
+      "researchers_total_hc": 14794,
+      "business_sector_hc": 1747,
+      "government_sector_hc": 5886,
+      "higher_education_hc": 7040,
+      "private_nonprofit_hc": 121,
+      "women_researchers_hc": 7259,
+      "researchers_total_fte": 11902
+    },
+    {
+      "year": 2012,
+      "researchers_total_hc": 15219,
+      "business_sector_hc": 2388,
+      "government_sector_hc": 5485,
+      "higher_education_hc": 7170,
+      "private_nonprofit_hc": 176,
+      "women_researchers_hc": 7398,
+      "researchers_total_fte": 11300
+    },
+    {
+      "year": 2013,
+      "researchers_total_hc": 16095,
+      "business_sector_hc": 3186,
+      "government_sector_hc": 5414,
+      "higher_education_hc": 7278,
+      "private_nonprofit_hc": 217,
+      "women_researchers_hc": 7999,
+      "researchers_total_fte": 12275
+    },
+    {
+      "year": 2014,
+      "researchers_total_hc": 17795,
+      "business_sector_hc": 3969,
+      "government_sector_hc": 5176,
+      "higher_education_hc": 8505,
+      "private_nonprofit_hc": 145,
+      "women_researchers_hc": 8804,
+      "researchers_total_fte": 13201
+    },
+    {
+      "year": 2015,
+      "researchers_total_hc": 19338,
+      "business_sector_hc": 6459,
+      "government_sector_hc": 4830,
+      "higher_education_hc": 7902,
+      "private_nonprofit_hc": 147,
+      "women_researchers_hc": 9268,
+      "researchers_total_fte": 14236
+    },
+    {
+      "year": 2016,
+      "researchers_total_hc": 21081,
+      "business_sector_hc": 7242,
+      "government_sector_hc": 4979,
+      "higher_education_hc": 8814,
+      "private_nonprofit_hc": 46,
+      "women_researchers_hc": 10351,
+      "researchers_total_fte": 16001
+    },
+    {
+      "year": 2017,
+      "researchers_total_hc": 20971,
+      "business_sector_hc": 7941,
+      "government_sector_hc": 4937,
+      "higher_education_hc": 7924,
+      "private_nonprofit_hc": 169,
+      "women_researchers_hc": 9935,
+      "researchers_total_fte": 15094
+    },
+    {
+      "year": 2018,
+      "researchers_total_hc": 22792,
+      "business_sector_hc": 9367,
+      "government_sector_hc": 4826,
+      "higher_education_hc": 8464,
+      "private_nonprofit_hc": 135,
+      "women_researchers_hc": 10456,
+      "researchers_total_fte": 16521
+    },
+    {
+      "year": 2019,
+      "researchers_total_hc": 23171,
+      "business_sector_hc": 9876,
+      "government_sector_hc": 4970,
+      "higher_education_hc": 8168,
+      "private_nonprofit_hc": 157,
+      "women_researchers_hc": 10777,
+      "researchers_total_fte": 16940
+    },
+    {
+      "year": 2020,
+      "researchers_total_hc": 23228,
+      "business_sector_hc": 9644,
+      "government_sector_hc": 5088,
+      "higher_education_hc": 8322,
+      "private_nonprofit_hc": 174,
+      "women_researchers_hc": 10859,
+      "researchers_total_fte": 16691
+    },
+    {
+      "year": 2021,
+      "researchers_total_hc": 23234,
+      "business_sector_hc": 9546,
+      "government_sector_hc": 5018,
+      "higher_education_hc": 8509,
+      "private_nonprofit_hc": 161,
+      "women_researchers_hc": 11214,
+      "researchers_total_fte": 16230
+    },
+    {
+      "year": 2022,
+      "researchers_total_hc": 24350,
+      "business_sector_hc": 10578,
+      "government_sector_hc": 5101,
+      "higher_education_hc": 8532,
+      "private_nonprofit_hc": 139,
+      "women_researchers_hc": 11426,
+      "researchers_total_fte": 17487
+    },
+    {
+      "year": 2023,
+      "researchers_total_hc": 23489,
+      "business_sector_hc": 9382,
+      "government_sector_hc": 5088,
+      "higher_education_hc": 8839,
+      "private_nonprofit_hc": 180,
+      "women_researchers_hc": 11426,
+      "researchers_total_fte": 16356
+    },
+    {
+      "year": 2024,
+      "researchers_total_hc": 25103,
+      "business_sector_hc": 10736,
+      "government_sector_hc": 5083,
+      "higher_education_hc": 9131,
+      "private_nonprofit_hc": 153,
+      "women_researchers_hc": 12007,
+      "researchers_total_fte": 17601
+    }
+  ],
+  "meta": {
+    "title": "Изследователи в България по сектори - Free Download",
+    "description": "Брой изследователи в България по години (2005–2024): общо (физически лица и еквивалент пълна заетост), по сектори на дейност и жени изследователи. Данни на Евростат (НСИ). Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Изследователи в България по сектори | ListBase",
+    "seo_description": "Download Изследователи в България по сектори — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rd_p_persocc/default/table"
+    ]
+  }
+}
