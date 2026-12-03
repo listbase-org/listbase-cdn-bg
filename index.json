@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-02T02:16:47.730Z",
-  "total_datasets": 553,
-  "total_records": 200103,
+  "generated": "2026-12-03T02:15:53.682Z",
+  "total_datasets": 554,
+  "total_records": 200119,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -13645,6 +13645,37 @@
         "xlsx": {
           "name": "bg-izpolzvane-na-internet-po-godini_BG.xlsx",
           "size": 7454
+        }
+      }
+    },
+    {
+      "id": "bg-izpolzvane-na-izkustven-intelekt-ot-predpriyatiya",
+      "name": "Използване на изкуствен интелект от предприятията в България",
+      "category": "tech",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "enterprise_size",
+        "any_ai_pct",
+        "text_mining_pct",
+        "speech_recognition_pct",
+        "text_generation_pct",
+        "image_recognition_pct",
+        "machine_learning_pct",
+        "process_automation_pct",
+        "autonomous_robots_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+      "updated": "2026-12",
+      "size": 9034,
+      "files": {
+        "csv": {
+          "name": "bg-izpolzvane-na-izkustven-intelekt-ot-predpriyatiya_BG.csv",
+          "size": 1751
+        },
+        "xlsx": {
+          "name": "bg-izpolzvane-na-izkustven-intelekt-ot-predpriyatiya_BG.xlsx",
+          "size": 7848
         }
       }
     },

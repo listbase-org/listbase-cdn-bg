@@ -1,0 +1,268 @@
+{
+  "id": "bg-izpolzvane-na-izkustven-intelekt-ot-predpriyatiya",
+  "name": "Използване на изкуствен интелект от предприятията в България",
+  "title": "Използване на изкуствен интелект от предприятията в България",
+  "description": "Дял (%) на предприятията в България, използващи технологии с изкуствен интелект (общо и по вид технология), по години и размер на предприятието. Данни на Евростат (НСИ).",
+  "category": "tech",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "enterprise_size",
+      "label": "Enterprise Size",
+      "type": "string"
+    },
+    {
+      "key": "any_ai_pct",
+      "label": "Any Ai Pct",
+      "type": "number"
+    },
+    {
+      "key": "text_mining_pct",
+      "label": "Text Mining Pct",
+      "type": "number"
+    },
+    {
+      "key": "speech_recognition_pct",
+      "label": "Speech Recognition Pct",
+      "type": "number"
+    },
+    {
+      "key": "text_generation_pct",
+      "label": "Text Generation Pct",
+      "type": "number"
+    },
+    {
+      "key": "image_recognition_pct",
+      "label": "Image Recognition Pct",
+      "type": "number"
+    },
+    {
+      "key": "machine_learning_pct",
+      "label": "Machine Learning Pct",
+      "type": "number"
+    },
+    {
+      "key": "process_automation_pct",
+      "label": "Process Automation Pct",
+      "type": "number"
+    },
+    {
+      "key": "autonomous_robots_pct",
+      "label": "Autonomous Robots Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2021,
+      "enterprise_size": "Всички (10+ заети)",
+      "any_ai_pct": 3.29,
+      "text_mining_pct": 1.28,
+      "speech_recognition_pct": 0.58,
+      "text_generation_pct": 0.36,
+      "image_recognition_pct": 0.86,
+      "machine_learning_pct": 0.94,
+      "process_automation_pct": 1.79,
+      "autonomous_robots_pct": 0.27
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Малки (10–49 заети)",
+      "any_ai_pct": 2.6,
+      "text_mining_pct": 1.07,
+      "speech_recognition_pct": 0.47,
+      "text_generation_pct": 0.27,
+      "image_recognition_pct": 0.62,
+      "machine_learning_pct": 0.73,
+      "process_automation_pct": 1.38,
+      "autonomous_robots_pct": ""
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Средни (50–249 заети)",
+      "any_ai_pct": 5.19,
+      "text_mining_pct": 1.74,
+      "speech_recognition_pct": 0.96,
+      "text_generation_pct": 0.65,
+      "image_recognition_pct": 1.48,
+      "machine_learning_pct": 1.72,
+      "process_automation_pct": 3.11,
+      "autonomous_robots_pct": 0.7
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Големи (250+ заети)",
+      "any_ai_pct": 14.72,
+      "text_mining_pct": 5.67,
+      "speech_recognition_pct": 1.94,
+      "text_generation_pct": 1.83,
+      "image_recognition_pct": 5.27,
+      "machine_learning_pct": 3.27,
+      "process_automation_pct": 7.42,
+      "autonomous_robots_pct": 2.12
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Всички (10+ заети)",
+      "any_ai_pct": 3.62,
+      "text_mining_pct": 1.32,
+      "speech_recognition_pct": 0.91,
+      "text_generation_pct": 1.16,
+      "image_recognition_pct": 0.79,
+      "machine_learning_pct": 0.94,
+      "process_automation_pct": 1.88,
+      "autonomous_robots_pct": 0.65
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Малки (10–49 заети)",
+      "any_ai_pct": 2.96,
+      "text_mining_pct": 1.1,
+      "speech_recognition_pct": 0.89,
+      "text_generation_pct": 1.17,
+      "image_recognition_pct": 0.57,
+      "machine_learning_pct": 0.64,
+      "process_automation_pct": 1.47,
+      "autonomous_robots_pct": 0.58
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Средни (50–249 заети)",
+      "any_ai_pct": 5.53,
+      "text_mining_pct": 1.92,
+      "speech_recognition_pct": 0.84,
+      "text_generation_pct": 0.99,
+      "image_recognition_pct": 1.51,
+      "machine_learning_pct": 1.81,
+      "process_automation_pct": 2.97,
+      "autonomous_robots_pct": 0.68
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Големи (250+ заети)",
+      "any_ai_pct": 13.75,
+      "text_mining_pct": 4.9,
+      "speech_recognition_pct": 1.95,
+      "text_generation_pct": 1.97,
+      "image_recognition_pct": 3.56,
+      "machine_learning_pct": 5.44,
+      "process_automation_pct": 8.87,
+      "autonomous_robots_pct": 2.75
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Всички (10+ заети)",
+      "any_ai_pct": 6.47,
+      "text_mining_pct": 3.93,
+      "speech_recognition_pct": 1.76,
+      "text_generation_pct": 2.29,
+      "image_recognition_pct": 1.84,
+      "machine_learning_pct": 2.11,
+      "process_automation_pct": 2.89,
+      "autonomous_robots_pct": 0.44
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Малки (10–49 заети)",
+      "any_ai_pct": 5.45,
+      "text_mining_pct": 3.35,
+      "speech_recognition_pct": 1.4,
+      "text_generation_pct": 2.04,
+      "image_recognition_pct": 1.64,
+      "machine_learning_pct": 1.69,
+      "process_automation_pct": 2.27,
+      "autonomous_robots_pct": 0.32
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Средни (50–249 заети)",
+      "any_ai_pct": 9.99,
+      "text_mining_pct": 5.98,
+      "speech_recognition_pct": 3.07,
+      "text_generation_pct": 3.22,
+      "image_recognition_pct": 2.11,
+      "machine_learning_pct": 3.46,
+      "process_automation_pct": 5.07,
+      "autonomous_robots_pct": 0.81
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Големи (250+ заети)",
+      "any_ai_pct": 20.19,
+      "text_mining_pct": 11.13,
+      "speech_recognition_pct": 6.15,
+      "text_generation_pct": 5.17,
+      "image_recognition_pct": 6.68,
+      "machine_learning_pct": 8.29,
+      "process_automation_pct": 10.9,
+      "autonomous_robots_pct": 2.24
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Всички (10+ заети)",
+      "any_ai_pct": 8.55,
+      "text_mining_pct": 4.97,
+      "speech_recognition_pct": 2.67,
+      "text_generation_pct": 3.22,
+      "image_recognition_pct": 2.4,
+      "machine_learning_pct": 2.26,
+      "process_automation_pct": 3.76,
+      "autonomous_robots_pct": 0.69
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Малки (10–49 заети)",
+      "any_ai_pct": 7.17,
+      "text_mining_pct": 4.24,
+      "speech_recognition_pct": 2.31,
+      "text_generation_pct": 2.94,
+      "image_recognition_pct": 2.15,
+      "machine_learning_pct": 1.77,
+      "process_automation_pct": 3.06,
+      "autonomous_robots_pct": 0.58
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Средни (50–249 заети)",
+      "any_ai_pct": 13.3,
+      "text_mining_pct": 7.42,
+      "speech_recognition_pct": 3.84,
+      "text_generation_pct": 3.66,
+      "image_recognition_pct": 2.96,
+      "machine_learning_pct": 3.55,
+      "process_automation_pct": 5.77,
+      "autonomous_robots_pct": 0.92
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Големи (250+ заети)",
+      "any_ai_pct": 26.18,
+      "text_mining_pct": 14.66,
+      "speech_recognition_pct": 7.6,
+      "text_generation_pct": 10.03,
+      "image_recognition_pct": 7.71,
+      "machine_learning_pct": 11.36,
+      "process_automation_pct": 15.36,
+      "autonomous_robots_pct": 2.96
+    }
+  ],
+  "meta": {
+    "title": "Използване на изкуствен интелект от предприятията в България - Free Download",
+    "description": "Дял (%) на предприятията в България, използващи технологии с изкуствен интелект (общо и по вид технология), по години и размер на предприятието. Данни на Евростат (НСИ). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Използване на изкуствен интелект от предприятията в България | ListBase",
+    "seo_description": "Download Използване на изкуствен интелект от предприятията в България — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table"
+    ]
+  }
+}
