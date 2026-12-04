@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-04T02:12:02.695Z",
-  "total_datasets": 557,
-  "total_records": 200336,
+  "generated": "2026-12-04T02:12:13.804Z",
+  "total_datasets": 558,
+  "total_records": 200362,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -14252,6 +14252,35 @@
         "xlsx": {
           "name": "bg-poseshteniya-chuzhdentsi-po-strani-2026_BG.xlsx",
           "size": 9077
+        }
+      }
+    },
+    {
+      "id": "bg-pristigania-i-noshtuvki-v-mesta-za-nastanyavane-po-godini",
+      "name": "Пристигания и нощувки в местата за настаняване в България по години (2000–2025)",
+      "category": "tourism",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "arrivals_total",
+        "arrivals_residents",
+        "arrivals_non_residents",
+        "nights_total",
+        "nights_residents",
+        "nights_non_residents",
+        "average_stay_nights"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
+      "updated": "2026-12",
+      "size": 10538,
+      "files": {
+        "csv": {
+          "name": "bg-pristigania-i-noshtuvki-v-mesta-za-nastanyavane-po-godini_BG.csv",
+          "size": 2116
+        },
+        "xlsx": {
+          "name": "bg-pristigania-i-noshtuvki-v-mesta-za-nastanyavane-po-godini_BG.xlsx",
+          "size": 8414
         }
       }
     },

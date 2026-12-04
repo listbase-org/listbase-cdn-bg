@@ -1,0 +1,326 @@
+{
+  "id": "bg-pristigania-i-noshtuvki-v-mesta-za-nastanyavane-po-godini",
+  "name": "Пристигания и нощувки в местата за настаняване в България по години (2000–2025)",
+  "title": "Пристигания и нощувки в местата за настаняване в България по години (2000–2025)",
+  "description": "Годишен брой пристигания и нощувки в хотели, вили, къмпинги и други места за настаняване в България — общо, за български и за чуждестранни граждани, и средна продължителност на престоя (Евростат).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "arrivals_total",
+      "label": "Arrivals Total",
+      "type": "number"
+    },
+    {
+      "key": "arrivals_residents",
+      "label": "Arrivals Residents",
+      "type": "number"
+    },
+    {
+      "key": "arrivals_non_residents",
+      "label": "Arrivals Non Residents",
+      "type": "number"
+    },
+    {
+      "key": "nights_total",
+      "label": "Nights Total",
+      "type": "number"
+    },
+    {
+      "key": "nights_residents",
+      "label": "Nights Residents",
+      "type": "number"
+    },
+    {
+      "key": "nights_non_residents",
+      "label": "Nights Non Residents",
+      "type": "number"
+    },
+    {
+      "key": "average_stay_nights",
+      "label": "Average Stay Nights",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "arrivals_total": 2232667,
+      "arrivals_residents": 1482112,
+      "arrivals_non_residents": 750555,
+      "nights_total": 8554139,
+      "nights_residents": 3384048,
+      "nights_non_residents": 5170091,
+      "average_stay_nights": 3.83
+    },
+    {
+      "year": 2001,
+      "arrivals_total": 2232433,
+      "arrivals_residents": 1359115,
+      "arrivals_non_residents": 873318,
+      "nights_total": 9384506,
+      "nights_residents": 3194613,
+      "nights_non_residents": 6189893,
+      "average_stay_nights": 4.2
+    },
+    {
+      "year": 2002,
+      "arrivals_total": 2521625,
+      "arrivals_residents": 1481922,
+      "arrivals_non_residents": 1039703,
+      "nights_total": 10285668,
+      "nights_residents": 3230528,
+      "nights_non_residents": 7055140,
+      "average_stay_nights": 4.08
+    },
+    {
+      "year": 2003,
+      "arrivals_total": 2972644,
+      "arrivals_residents": 1574659,
+      "arrivals_non_residents": 1397985,
+      "nights_total": 12521479,
+      "nights_residents": 3379309,
+      "nights_non_residents": 9142170,
+      "average_stay_nights": 4.21
+    },
+    {
+      "year": 2004,
+      "arrivals_total": 3346525,
+      "arrivals_residents": 1651976,
+      "arrivals_non_residents": 1694549,
+      "nights_total": 14160067,
+      "nights_residents": 3856507,
+      "nights_non_residents": 10303560,
+      "average_stay_nights": 4.23
+    },
+    {
+      "year": 2005,
+      "arrivals_total": 3829429,
+      "arrivals_residents": 1893777,
+      "arrivals_non_residents": 1935652,
+      "nights_total": 16071313,
+      "nights_residents": 4447262,
+      "nights_non_residents": 11624051,
+      "average_stay_nights": 4.2
+    },
+    {
+      "year": 2006,
+      "arrivals_total": 4252947,
+      "arrivals_residents": 2202750,
+      "arrivals_non_residents": 2050197,
+      "nights_total": 17355363,
+      "nights_residents": 5410669,
+      "nights_non_residents": 11944694,
+      "average_stay_nights": 4.08
+    },
+    {
+      "year": 2007,
+      "arrivals_total": 4764255,
+      "arrivals_residents": 2537227,
+      "arrivals_non_residents": 2227028,
+      "nights_total": 17976658,
+      "nights_residents": 5969872,
+      "nights_non_residents": 12006786,
+      "average_stay_nights": 3.77
+    },
+    {
+      "year": 2008,
+      "arrivals_total": 4971863,
+      "arrivals_residents": 2748686,
+      "arrivals_non_residents": 2223177,
+      "nights_total": 18182923,
+      "nights_residents": 6391469,
+      "nights_non_residents": 11791454,
+      "average_stay_nights": 3.66
+    },
+    {
+      "year": 2009,
+      "arrivals_total": 4340663,
+      "arrivals_residents": 2396295,
+      "arrivals_non_residents": 1944368,
+      "nights_total": 15277000,
+      "nights_residents": 5816078,
+      "nights_non_residents": 9460922,
+      "average_stay_nights": 3.52
+    },
+    {
+      "year": 2010,
+      "arrivals_total": 4344510,
+      "arrivals_residents": 2265763,
+      "arrivals_non_residents": 2078747,
+      "nights_total": 16139116,
+      "nights_residents": 5592004,
+      "nights_non_residents": 10547112,
+      "average_stay_nights": 3.71
+    },
+    {
+      "year": 2011,
+      "arrivals_total": 4936967,
+      "arrivals_residents": 2527698,
+      "arrivals_non_residents": 2409269,
+      "nights_total": 18656061,
+      "nights_residents": 6229338,
+      "nights_non_residents": 12426723,
+      "average_stay_nights": 3.78
+    },
+    {
+      "year": 2012,
+      "arrivals_total": 5494014,
+      "arrivals_residents": 2861952,
+      "arrivals_non_residents": 2632062,
+      "nights_total": 20252038,
+      "nights_residents": 6800598,
+      "nights_non_residents": 13451440,
+      "average_stay_nights": 3.69
+    },
+    {
+      "year": 2013,
+      "arrivals_total": 5847289,
+      "arrivals_residents": 3026616,
+      "arrivals_non_residents": 2820673,
+      "nights_total": 21617474,
+      "nights_residents": 7247048,
+      "nights_non_residents": 14370426,
+      "average_stay_nights": 3.7
+    },
+    {
+      "year": 2014,
+      "arrivals_total": 5945908,
+      "arrivals_residents": 3154330,
+      "arrivals_non_residents": 2791578,
+      "nights_total": 21698391,
+      "nights_residents": 7620593,
+      "nights_non_residents": 14077798,
+      "average_stay_nights": 3.65
+    },
+    {
+      "year": 2015,
+      "arrivals_total": 6279036,
+      "arrivals_residents": 3414665,
+      "arrivals_non_residents": 2864371,
+      "nights_total": 21397816,
+      "nights_residents": 8045535,
+      "nights_non_residents": 13352281,
+      "average_stay_nights": 3.41
+    },
+    {
+      "year": 2016,
+      "arrivals_total": 7196397,
+      "arrivals_residents": 3809465,
+      "arrivals_non_residents": 3386932,
+      "nights_total": 25185996,
+      "nights_residents": 9035330,
+      "nights_non_residents": 16150666,
+      "average_stay_nights": 3.5
+    },
+    {
+      "year": 2017,
+      "arrivals_total": 7461646,
+      "arrivals_residents": 3805816,
+      "arrivals_non_residents": 3655830,
+      "nights_total": 26054096,
+      "nights_residents": 8948529,
+      "nights_non_residents": 17105567,
+      "average_stay_nights": 3.49
+    },
+    {
+      "year": 2018,
+      "arrivals_total": 7799680,
+      "arrivals_residents": 3889521,
+      "arrivals_non_residents": 3910159,
+      "nights_total": 26845013,
+      "nights_residents": 9096088,
+      "nights_non_residents": 17748925,
+      "average_stay_nights": 3.44
+    },
+    {
+      "year": 2019,
+      "arrivals_total": 8187634,
+      "arrivals_residents": 4120284,
+      "arrivals_non_residents": 4067350,
+      "nights_total": 27154791,
+      "nights_residents": 9674945,
+      "nights_non_residents": 17479846,
+      "average_stay_nights": 3.32
+    },
+    {
+      "year": 2020,
+      "arrivals_total": 4023763,
+      "arrivals_residents": 2847984,
+      "arrivals_non_residents": 1175779,
+      "nights_total": 11968483,
+      "nights_residents": 7312194,
+      "nights_non_residents": 4656289,
+      "average_stay_nights": 2.97
+    },
+    {
+      "year": 2021,
+      "arrivals_total": 5647634,
+      "arrivals_residents": 3754603,
+      "arrivals_non_residents": 1893031,
+      "nights_total": 17620268,
+      "nights_residents": 9626501,
+      "nights_non_residents": 7993767,
+      "average_stay_nights": 3.12
+    },
+    {
+      "year": 2022,
+      "arrivals_total": 7621234,
+      "arrivals_residents": 4551371,
+      "arrivals_non_residents": 3069863,
+      "nights_total": 24173291,
+      "nights_residents": 11286336,
+      "nights_non_residents": 12886955,
+      "average_stay_nights": 3.17
+    },
+    {
+      "year": 2023,
+      "arrivals_total": 8640448,
+      "arrivals_residents": 5019035,
+      "arrivals_non_residents": 3621413,
+      "nights_total": 26865046,
+      "nights_residents": 12311004,
+      "nights_non_residents": 14554042,
+      "average_stay_nights": 3.11
+    },
+    {
+      "year": 2024,
+      "arrivals_total": 8982703,
+      "arrivals_residents": 5212667,
+      "arrivals_non_residents": 3770036,
+      "nights_total": 27646201,
+      "nights_residents": 12588156,
+      "nights_non_residents": 15058045,
+      "average_stay_nights": 3.08
+    },
+    {
+      "year": 2025,
+      "arrivals_total": 9504275,
+      "arrivals_residents": 5363922,
+      "arrivals_non_residents": 4140353,
+      "nights_total": 28816601,
+      "nights_residents": 12733315,
+      "nights_non_residents": 16083286,
+      "average_stay_nights": 3.03
+    }
+  ],
+  "meta": {
+    "title": "Пристигания и нощувки в местата за настаняване в България по години (2000–2025) - Free Download",
+    "description": "Годишен брой пристигания и нощувки в хотели, вили, къмпинги и други места за настаняване в България — общо, за български и за чуждестранни граждани, и средна продължителност на престоя (Евростат). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Пристигания и нощувки в местата за настаняване в България по години (2000–2025) | ListBase",
+    "seo_description": "Download Пристигания и нощувки в местата за настаняване в България по години (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_occ_ninat/default/table"
+    ]
+  }
+}
