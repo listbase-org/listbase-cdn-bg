@@ -1,0 +1,1056 @@
+{
+  "id": "bg-balgarski-operni-pevtsi",
+  "name": "Български оперни певци",
+  "title": "Български оперни певци",
+  "description": "Български оперни певци и певици — година на раждане и смърт, гласов тип и родно място (по данни от Уикиданни).",
+  "category": "music",
+  "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+  "source_url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+  "updated": "2026-12",
+  "record_count": 125,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    },
+    {
+      "key": "voice_type",
+      "label": "Voice Type",
+      "type": "string"
+    },
+    {
+      "key": "birthplace",
+      "label": "Birthplace",
+      "type": "string"
+    },
+    {
+      "key": "wikidata_id",
+      "label": "Wikidata Id",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Драгомир Казаков",
+      "birth_year": 1866,
+      "death_year": 1948,
+      "voice_type": "баритон",
+      "birthplace": "Тулча",
+      "wikidata_id": "Q20809693"
+    },
+    {
+      "name": "Иван Вулпе",
+      "birth_year": 1876,
+      "death_year": 1929,
+      "voice_type": "бас",
+      "birthplace": "Чешмекьой",
+      "wikidata_id": "Q12280797"
+    },
+    {
+      "name": "Катя Стоянова",
+      "birth_year": 1877,
+      "death_year": 1956,
+      "voice_type": "мецосопрано",
+      "birthplace": "Болград",
+      "wikidata_id": "Q12282756"
+    },
+    {
+      "name": "Олга Гюзелева",
+      "birth_year": 1881,
+      "death_year": 1972,
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q64711234"
+    },
+    {
+      "name": "Стоян Разпопов",
+      "birth_year": 1881,
+      "death_year": 1934,
+      "voice_type": "баритон, бас",
+      "birthplace": "София",
+      "wikidata_id": "Q28055165"
+    },
+    {
+      "name": "Александър Краев",
+      "birth_year": 1885,
+      "death_year": 1958,
+      "voice_type": "баритон",
+      "birthplace": "Омуртаг",
+      "wikidata_id": "Q12271504"
+    },
+    {
+      "name": "Стефан Македонски",
+      "birth_year": 1885,
+      "death_year": 1952,
+      "voice_type": "тенор",
+      "birthplace": "Сливен",
+      "wikidata_id": "Q12295238"
+    },
+    {
+      "name": "Петър Райчев",
+      "birth_year": 1887,
+      "death_year": 1960,
+      "voice_type": "тенор",
+      "birthplace": "Варна",
+      "wikidata_id": "Q12290574"
+    },
+    {
+      "name": "Христина Морфова",
+      "birth_year": 1887,
+      "death_year": 1936,
+      "voice_type": "сопран",
+      "birthplace": "Стара Загора",
+      "wikidata_id": "Q12298183"
+    },
+    {
+      "name": "Людмила Прокопова",
+      "birth_year": 1888,
+      "death_year": 1959,
+      "voice_type": "сопран",
+      "birthplace": "Храдец Кралове",
+      "wikidata_id": "Q4380347"
+    },
+    {
+      "name": "Цветан Каролев",
+      "birth_year": 1890,
+      "death_year": 1960,
+      "voice_type": "",
+      "birthplace": "Пловдив",
+      "wikidata_id": "Q12298759"
+    },
+    {
+      "name": "Аделина Попова",
+      "birth_year": 1891,
+      "death_year": 1912,
+      "voice_type": "",
+      "birthplace": "Велико Търново",
+      "wikidata_id": "Q12271208"
+    },
+    {
+      "name": "Анна Тодорова",
+      "birth_year": 1892,
+      "death_year": 1972,
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q91014435"
+    },
+    {
+      "name": "Зора Константинова",
+      "birth_year": 1892,
+      "death_year": 1968,
+      "voice_type": "",
+      "birthplace": "Варна",
+      "wikidata_id": "Q64688903"
+    },
+    {
+      "name": "Пенка Тороманова",
+      "birth_year": 1892,
+      "death_year": 1961,
+      "voice_type": "",
+      "birthplace": "Варна",
+      "wikidata_id": "Q25990479"
+    },
+    {
+      "name": "Петър Золотович",
+      "birth_year": 1893,
+      "death_year": 1977,
+      "voice_type": "баритон",
+      "birthplace": "София",
+      "wikidata_id": "Q12290450"
+    },
+    {
+      "name": "Раля Тончева",
+      "birth_year": 1894,
+      "death_year": 1979,
+      "voice_type": "",
+      "birthplace": "Разград",
+      "wikidata_id": "Q25938202"
+    },
+    {
+      "name": "Мара Фратева",
+      "birth_year": 1895,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q22704982"
+    },
+    {
+      "name": "Тоско Илиев",
+      "birth_year": 1895,
+      "death_year": 1971,
+      "voice_type": "тенор",
+      "birthplace": "Първомай",
+      "wikidata_id": "Q26750984"
+    },
+    {
+      "name": "Констанца Кирова",
+      "birth_year": 1896,
+      "death_year": 1991,
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q12283664"
+    },
+    {
+      "name": "Аспарух Лешников",
+      "birth_year": 1897,
+      "death_year": 1978,
+      "voice_type": "тенор",
+      "birthplace": "Хасково",
+      "wikidata_id": "Q653803"
+    },
+    {
+      "name": "Мария Милкова-Золотович",
+      "birth_year": 1898,
+      "death_year": 1983,
+      "voice_type": "",
+      "birthplace": "Пловдив",
+      "wikidata_id": "Q19706240"
+    },
+    {
+      "name": "Павел Елмазов",
+      "birth_year": 1898,
+      "death_year": 1975,
+      "voice_type": "бас",
+      "birthplace": "София",
+      "wikidata_id": "Q21515618"
+    },
+    {
+      "name": "Коста Армянов",
+      "birth_year": 1899,
+      "death_year": 1943,
+      "voice_type": "",
+      "birthplace": "Русе",
+      "wikidata_id": "Q21552884"
+    },
+    {
+      "name": "Михаил Попов",
+      "birth_year": 1899,
+      "death_year": 1978,
+      "voice_type": "бас",
+      "birthplace": "Плевен",
+      "wikidata_id": "Q12287128"
+    },
+    {
+      "name": "Лиана Герганова",
+      "birth_year": 1900,
+      "death_year": 1981,
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q105744749"
+    },
+    {
+      "name": "Надя Свиларова",
+      "birth_year": 1900,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q88114516"
+    },
+    {
+      "name": "Елисавета Йовович",
+      "birth_year": 1901,
+      "death_year": 1996,
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q22812988"
+    },
+    {
+      "name": "Катя Спиридонова",
+      "birth_year": 1902,
+      "death_year": 1993,
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q28106357"
+    },
+    {
+      "name": "Мими Балканска",
+      "birth_year": 1902,
+      "death_year": 1984,
+      "voice_type": "",
+      "birthplace": "Русе",
+      "wikidata_id": "Q12286792"
+    },
+    {
+      "name": "Надя Ковачева",
+      "birth_year": 1902,
+      "death_year": 1989,
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q88263376"
+    },
+    {
+      "name": "Любен Минчев",
+      "birth_year": 1904,
+      "death_year": 1959,
+      "voice_type": "тенор",
+      "birthplace": "Градец",
+      "wikidata_id": "Q12285357"
+    },
+    {
+      "name": "Елена Николай",
+      "birth_year": 1905,
+      "death_year": 1993,
+      "voice_type": "мецосопрано",
+      "birthplace": "Церово",
+      "wikidata_id": "Q3721467"
+    },
+    {
+      "name": "Илка Попова",
+      "birth_year": 1905,
+      "death_year": 1979,
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q12281690"
+    },
+    {
+      "name": "Райна Стоянова",
+      "birth_year": 1907,
+      "death_year": 1977,
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q19826066"
+    },
+    {
+      "name": "Христо Бръмбаров",
+      "birth_year": 1907,
+      "death_year": 1974,
+      "voice_type": "баритон",
+      "birthplace": "Ловеч",
+      "wikidata_id": "Q2966029"
+    },
+    {
+      "name": "Цветана Дякович",
+      "birth_year": 1907,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q61927090"
+    },
+    {
+      "name": "Георги Белев",
+      "birth_year": 1908,
+      "death_year": 1966,
+      "voice_type": "тенор",
+      "birthplace": "Цариброд",
+      "wikidata_id": "Q3541056"
+    },
+    {
+      "name": "Нуни Нанев",
+      "birth_year": 1908,
+      "death_year": 1993,
+      "voice_type": "тенор",
+      "birthplace": "Рупките",
+      "wikidata_id": "Q12288978"
+    },
+    {
+      "name": "Надя Тодорова",
+      "birth_year": 1910,
+      "death_year": 1976,
+      "voice_type": "",
+      "birthplace": "Кюстендил",
+      "wikidata_id": "Q64688442"
+    },
+    {
+      "name": "Бойка Константинова",
+      "birth_year": 1911,
+      "death_year": 2013,
+      "voice_type": "",
+      "birthplace": "Враца",
+      "wikidata_id": "Q12273573"
+    },
+    {
+      "name": "Иванка Митева-Коралова",
+      "birth_year": 1911,
+      "death_year": 2013,
+      "voice_type": "",
+      "birthplace": "Враца",
+      "wikidata_id": "Q12281334"
+    },
+    {
+      "name": "Нели Карова",
+      "birth_year": 1911,
+      "death_year": 2003,
+      "voice_type": "сопран",
+      "birthplace": "Плевен",
+      "wikidata_id": "Q28087590"
+    },
+    {
+      "name": "Павел Миров",
+      "birth_year": 1911,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Пловдив",
+      "wikidata_id": "Q2064622"
+    },
+    {
+      "name": "Таня Цокова",
+      "birth_year": 1911,
+      "death_year": 1981,
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q61139887"
+    },
+    {
+      "name": "Дорита Бонева",
+      "birth_year": 1912,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Велико Търново",
+      "wikidata_id": "Q42422359"
+    },
+    {
+      "name": "Илия Йосифов",
+      "birth_year": 1912,
+      "death_year": 1993,
+      "voice_type": "тенор",
+      "birthplace": "Котел",
+      "wikidata_id": "Q27042081"
+    },
+    {
+      "name": "Люба Велич",
+      "birth_year": 1913,
+      "death_year": 1996,
+      "voice_type": "сопран",
+      "birthplace": "Славяново",
+      "wikidata_id": "Q452990"
+    },
+    {
+      "name": "Борис Христов",
+      "birth_year": 1914,
+      "death_year": 1993,
+      "voice_type": "бас-баритон, бас",
+      "birthplace": "Пловдив",
+      "wikidata_id": "Q362106"
+    },
+    {
+      "name": "Райна Михайлова",
+      "birth_year": 1915,
+      "death_year": 2008,
+      "voice_type": "сопран",
+      "birthplace": "Русе",
+      "wikidata_id": "Q12292089"
+    },
+    {
+      "name": "Екатерина Апостолова",
+      "birth_year": 1917,
+      "death_year": 2011,
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q12279572"
+    },
+    {
+      "name": "Надя Афеян",
+      "birth_year": 1917,
+      "death_year": 2000,
+      "voice_type": "мецосопрано",
+      "birthplace": "Варна",
+      "wikidata_id": "Q12287625"
+    },
+    {
+      "name": "Рафаел Арие",
+      "birth_year": 1920,
+      "death_year": 1988,
+      "voice_type": "бас",
+      "birthplace": "София",
+      "wikidata_id": "Q3929005"
+    },
+    {
+      "name": "Фани Сарънедялкова",
+      "birth_year": 1920,
+      "death_year": 2015,
+      "voice_type": "",
+      "birthplace": "Велико Търново",
+      "wikidata_id": "Q20053007"
+    },
+    {
+      "name": "Димитър Узунов",
+      "birth_year": 1922,
+      "death_year": 1985,
+      "voice_type": "тенор",
+      "birthplace": "Стара Загора",
+      "wikidata_id": "Q24327176"
+    },
+    {
+      "name": "Лиляна Барева",
+      "birth_year": 1922,
+      "death_year": 2007,
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q12284899"
+    },
+    {
+      "name": "Лиляна Василева",
+      "birth_year": 1922,
+      "death_year": 2005,
+      "voice_type": "сопран",
+      "birthplace": "Търговище",
+      "wikidata_id": "Q135285671"
+    },
+    {
+      "name": "Радка Пенева",
+      "birth_year": 1922,
+      "death_year": 1964,
+      "voice_type": "сопран",
+      "birthplace": "Дойренци",
+      "wikidata_id": "Q12291971"
+    },
+    {
+      "name": "Катя Попова",
+      "birth_year": 1924,
+      "death_year": 1966,
+      "voice_type": "сопран",
+      "birthplace": "Плевен",
+      "wikidata_id": "Q12282755"
+    },
+    {
+      "name": "Маргарита Александрова",
+      "birth_year": 1924,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q30319244"
+    },
+    {
+      "name": "Надя Шаркова",
+      "birth_year": 1924,
+      "death_year": 2019,
+      "voice_type": "сопран",
+      "birthplace": "Русе",
+      "wikidata_id": "Q28106452"
+    },
+    {
+      "name": "Ранко Дюлгеров",
+      "birth_year": 1924,
+      "death_year": 1995,
+      "voice_type": "",
+      "birthplace": "Търговище",
+      "wikidata_id": "Q27048297"
+    },
+    {
+      "name": "Алексей Милковски",
+      "birth_year": 1925,
+      "death_year": 1961,
+      "voice_type": "бас",
+      "birthplace": "Габрово",
+      "wikidata_id": "Q12271606"
+    },
+    {
+      "name": "Димитър Цолов",
+      "birth_year": 1925,
+      "death_year": 1999,
+      "voice_type": "",
+      "birthplace": "Ловеч",
+      "wikidata_id": "Q136145725"
+    },
+    {
+      "name": "Никола Николов",
+      "birth_year": 1925,
+      "death_year": 2007,
+      "voice_type": "тенор",
+      "birthplace": "София",
+      "wikidata_id": "Q12288499"
+    },
+    {
+      "name": "Тодор Костов",
+      "birth_year": 1928,
+      "death_year": 2009,
+      "voice_type": "тенор",
+      "birthplace": "Варна",
+      "wikidata_id": "Q12296522"
+    },
+    {
+      "name": "Николай Гяуров",
+      "birth_year": 1929,
+      "death_year": 2004,
+      "voice_type": "бас-баритон, бас",
+      "birthplace": "Велинград",
+      "wikidata_id": "Q363430"
+    },
+    {
+      "name": "Юлия Винер-Ченишева",
+      "birth_year": 1929,
+      "death_year": 2010,
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q12299521"
+    },
+    {
+      "name": "Асен Селимски",
+      "birth_year": 1930,
+      "death_year": 2023,
+      "voice_type": "баритон",
+      "birthplace": "Плевен",
+      "wikidata_id": "Q12272463"
+    },
+    {
+      "name": "Валентина Александрова",
+      "birth_year": 1930,
+      "death_year": 2025,
+      "voice_type": "",
+      "birthplace": "Свиленград",
+      "wikidata_id": "Q12274518"
+    },
+    {
+      "name": "Цветана Тодорова",
+      "birth_year": 1930,
+      "death_year": 2007,
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q134313153"
+    },
+    {
+      "name": "Мария Бохачек",
+      "birth_year": 1931,
+      "death_year": 1999,
+      "voice_type": "сопран",
+      "birthplace": "Оряхово",
+      "wikidata_id": "Q12285985"
+    },
+    {
+      "name": "Александрина Милчева",
+      "birth_year": 1934,
+      "death_year": "",
+      "voice_type": "мецосопрано",
+      "birthplace": "Смядово",
+      "wikidata_id": "Q2834257"
+    },
+    {
+      "name": "Антон Дяков",
+      "birth_year": 1934,
+      "death_year": 2016,
+      "voice_type": "бас",
+      "birthplace": "София",
+      "wikidata_id": "Q19825977"
+    },
+    {
+      "name": "Райна Кабаиванска",
+      "birth_year": 1934,
+      "death_year": "",
+      "voice_type": "спинтов сопран, сопран",
+      "birthplace": "Бургас",
+      "wikidata_id": "Q265139"
+    },
+    {
+      "name": "Тодор Найденов",
+      "birth_year": 1935,
+      "death_year": 2025,
+      "voice_type": "",
+      "birthplace": "Плевен",
+      "wikidata_id": "Q115859006"
+    },
+    {
+      "name": "Благовеста Карнобатлова-Добрева",
+      "birth_year": 1936,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Варна",
+      "wikidata_id": "Q12273350"
+    },
+    {
+      "name": "Галя Йончева",
+      "birth_year": 1936,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q26205728"
+    },
+    {
+      "name": "Никола Гюзелев",
+      "birth_year": 1936,
+      "death_year": 2014,
+      "voice_type": "бас",
+      "birthplace": "Павликени",
+      "wikidata_id": "Q1366506"
+    },
+    {
+      "name": "Арон Аронов",
+      "birth_year": 1937,
+      "death_year": 2022,
+      "voice_type": "",
+      "birthplace": "Дупница",
+      "wikidata_id": "Q12272357"
+    },
+    {
+      "name": "Стефка Тодорова",
+      "birth_year": 1937,
+      "death_year": 1997,
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q47298562"
+    },
+    {
+      "name": "Павел Герджиков",
+      "birth_year": 1938,
+      "death_year": 2023,
+      "voice_type": "",
+      "birthplace": "Кърджали",
+      "wikidata_id": "Q17409274"
+    },
+    {
+      "name": "Стефан Димитров",
+      "birth_year": 1939,
+      "death_year": 2004,
+      "voice_type": "бас",
+      "birthplace": "",
+      "wikidata_id": "Q16016110"
+    },
+    {
+      "name": "Галина Савова",
+      "birth_year": 1940,
+      "death_year": 2021,
+      "voice_type": "сопран",
+      "birthplace": "Варна",
+      "wikidata_id": "Q5518683"
+    },
+    {
+      "name": "Анна Томова-Синтова",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "Стара Загора",
+      "wikidata_id": "Q458360"
+    },
+    {
+      "name": "Ваня Кокошарова",
+      "birth_year": 1941,
+      "death_year": 2020,
+      "voice_type": "",
+      "birthplace": "Плевен",
+      "wikidata_id": "Q123338821"
+    },
+    {
+      "name": "Гена Димитрова",
+      "birth_year": 1941,
+      "death_year": 2005,
+      "voice_type": "сопран",
+      "birthplace": "Беглеж",
+      "wikidata_id": "Q288999"
+    },
+    {
+      "name": "Людмила Чешмеджиева",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Димитровград",
+      "wikidata_id": "Q12285473"
+    },
+    {
+      "name": "Михаил Светлев",
+      "birth_year": 1943,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "София",
+      "wikidata_id": "Q15897005"
+    },
+    {
+      "name": "Христина Ангелакова",
+      "birth_year": 1944,
+      "death_year": 2018,
+      "voice_type": "мецосопрано",
+      "birthplace": "Исперих",
+      "wikidata_id": "Q12298180"
+    },
+    {
+      "name": "Валери Попова",
+      "birth_year": 1945,
+      "death_year": 2000,
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q26831382"
+    },
+    {
+      "name": "Вълю Тотев",
+      "birth_year": 1946,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Дюлево",
+      "wikidata_id": "Q12275814"
+    },
+    {
+      "name": "Стефка Евстатиева",
+      "birth_year": 1947,
+      "death_year": 2025,
+      "voice_type": "сопран",
+      "birthplace": "Русе",
+      "wikidata_id": "Q3498034"
+    },
+    {
+      "name": "Иван Василев Бенчев",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q43358221"
+    },
+    {
+      "name": "Виктор Пасков",
+      "birth_year": 1949,
+      "death_year": 2009,
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q929665"
+    },
+    {
+      "name": "Стефка Минева",
+      "birth_year": 1949,
+      "death_year": "",
+      "voice_type": "мецосопрано",
+      "birthplace": "Стара Загора",
+      "wikidata_id": "Q22569299"
+    },
+    {
+      "name": "Валентин Миновски",
+      "birth_year": 1950,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Горна Оряховица",
+      "wikidata_id": "Q12274503"
+    },
+    {
+      "name": "Мариана Паунова-Алджи",
+      "birth_year": 1951,
+      "death_year": 2002,
+      "voice_type": "контраалт",
+      "birthplace": "Къпиново",
+      "wikidata_id": "Q29983239"
+    },
+    {
+      "name": "Бойко Цветанов",
+      "birth_year": 1955,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "София",
+      "wikidata_id": "Q891018"
+    },
+    {
+      "name": "Живко Желев",
+      "birth_year": 1955,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "Шабла",
+      "wikidata_id": "Q15847411"
+    },
+    {
+      "name": "Арсений Арсов",
+      "birth_year": 1956,
+      "death_year": "",
+      "voice_type": "тенор",
+      "birthplace": "София",
+      "wikidata_id": "Q12272366"
+    },
+    {
+      "name": "Огнян Николов",
+      "birth_year": 1960,
+      "death_year": 2012,
+      "voice_type": "",
+      "birthplace": "Монтана",
+      "wikidata_id": "Q131586678"
+    },
+    {
+      "name": "Александър Крунев",
+      "birth_year": 1962,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q12271506"
+    },
+    {
+      "name": "Красимира Стоянова",
+      "birth_year": 1962,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "Велико Търново",
+      "wikidata_id": "Q517571"
+    },
+    {
+      "name": "Дарина Такова",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q16703120"
+    },
+    {
+      "name": "Камен Чанев",
+      "birth_year": 1964,
+      "death_year": 2020,
+      "voice_type": "тенор",
+      "birthplace": "Сливен",
+      "wikidata_id": "Q6356800"
+    },
+    {
+      "name": "Веселина Кацарова",
+      "birth_year": 1965,
+      "death_year": "",
+      "voice_type": "мецосопрано",
+      "birthplace": "Стара Загора",
+      "wikidata_id": "Q441867"
+    },
+    {
+      "name": "Светла Василева",
+      "birth_year": 1965,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "Добрич",
+      "wikidata_id": "Q26212406"
+    },
+    {
+      "name": "Мариана Пенчева",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "мецосопрано",
+      "birthplace": "Пловдив",
+      "wikidata_id": "Q22092316"
+    },
+    {
+      "name": "Юлиян Константинов",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "София",
+      "wikidata_id": "Q6307319"
+    },
+    {
+      "name": "Богомил Спиров",
+      "birth_year": 1968,
+      "death_year": 2025,
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q134281677"
+    },
+    {
+      "name": "Владимир Стоянов",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "Перник",
+      "wikidata_id": "Q7938661"
+    },
+    {
+      "name": "Александрина Пендачанска",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "София",
+      "wikidata_id": "Q4721020"
+    },
+    {
+      "name": "Галя Павлова",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q12276121"
+    },
+    {
+      "name": "Андреана Николова",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "София",
+      "wikidata_id": "Q12271988"
+    },
+    {
+      "name": "Кирил Манолов",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "София",
+      "wikidata_id": "Q6415186"
+    },
+    {
+      "name": "Надя Кръстева",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q30076147"
+    },
+    {
+      "name": "Орлин Анастасов",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "Русе",
+      "wikidata_id": "Q7103296"
+    },
+    {
+      "name": "Добромир Момеков",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "баритон",
+      "birthplace": "София",
+      "wikidata_id": "Q130369422"
+    },
+    {
+      "name": "Деян Вачков",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "бас",
+      "birthplace": "София",
+      "wikidata_id": "Q5268526"
+    },
+    {
+      "name": "Соня Йончева",
+      "birth_year": 1981,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "Пловдив",
+      "wikidata_id": "Q3490781"
+    },
+    {
+      "name": "Димитър Арнаудов",
+      "birth_year": 1991,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Ямбол",
+      "wikidata_id": "Q111033038"
+    },
+    {
+      "name": "Светлина Стоянова",
+      "birth_year": 1991,
+      "death_year": "",
+      "voice_type": "мецосопрано",
+      "birthplace": "София",
+      "wikidata_id": "Q66497831"
+    },
+    {
+      "name": "Андриана Йорданова",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "сопран",
+      "birthplace": "България",
+      "wikidata_id": "Q4759284"
+    },
+    {
+      "name": "Пресиян Кисьов",
+      "birth_year": 2005,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Стара Загора",
+      "wikidata_id": "Q134393566"
+    }
+  ],
+  "meta": {
+    "title": "Български оперни певци - Free Download",
+    "description": "Български оперни певци и певици — година на раждане и смърт, гласов тип и родно място (по данни от Уикиданни). Contains 125 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Български оперни певци | ListBase",
+    "seo_description": "Download Български оперни певци — 125 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 125 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+  }
+}

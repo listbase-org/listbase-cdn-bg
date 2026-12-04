@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-03T02:16:17.124Z",
-  "total_datasets": 556,
-  "total_records": 200211,
+  "generated": "2026-12-04T02:12:02.695Z",
+  "total_datasets": 557,
+  "total_records": 200336,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -6359,6 +6359,33 @@
         "xlsx": {
           "name": "bg-balgarski-narodni-hora_BG.xlsx",
           "size": 7691
+        }
+      }
+    },
+    {
+      "id": "bg-balgarski-operni-pevtsi",
+      "name": "Български оперни певци",
+      "category": "music",
+      "record_count": 125,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year",
+        "voice_type",
+        "birthplace",
+        "wikidata_id"
+      ],
+      "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+      "updated": "2026-12",
+      "size": 28663,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-operni-pevtsi_BG.csv",
+          "size": 10587
+        },
+        "xlsx": {
+          "name": "bg-balgarski-operni-pevtsi_BG.xlsx",
+          "size": 13191
         }
       }
     },
