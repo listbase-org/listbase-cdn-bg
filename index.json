@@ -1,6 +1,6 @@
 {
   "lang": "bg",
-  "generated": "2026-12-04T02:12:25.401Z",
+  "generated": "2026-12-04T02:18:51.521Z",
   "total_datasets": 559,
   "total_records": 200386,
   "categories": [
@@ -222,20 +222,20 @@
         "sunflower_seed_thousand_t",
         "soya_thousand_t",
         "potatoes_thousand_t",
-        "tobacco_thousand_t",
+        "sugar_beet_thousand_t",
         "grapes_thousand_t"
       ],
       "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
       "updated": "2026-12",
-      "size": 13962,
+      "size": 14132,
       "files": {
         "csv": {
           "name": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini_BG.csv",
-          "size": 2618
+          "size": 2629
         },
         "xlsx": {
           "name": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini_BG.xlsx",
-          "size": 8816
+          "size": 8827
         }
       }
     },

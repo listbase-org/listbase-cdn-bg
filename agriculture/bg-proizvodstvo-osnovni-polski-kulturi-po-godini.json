@@ -2,7 +2,7 @@
   "id": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini",
   "name": "Производство на основни полски култури в България по години (2001–2025)",
   "title": "Производство на основни полски култури в България по години (2001–2025)",
-  "description": "Реколта от пшеница, ечемик, царевица, слънчоглед, рапица, ориз, соя, картофи, тютюн и грозде в България по години, в хиляди тонове (Евростат, apro_cpsh1).",
+  "description": "Реколта от мека и твърда пшеница, ечемик, царевица, слънчоглед, рапица, ориз, соя, картофи, захарно цвекло и грозде в България по години, в хиляди тонове (Евростат, apro_cpsh1).",
   "category": "agriculture",
   "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
   "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
@@ -60,8 +60,8 @@
       "type": "number"
     },
     {
-      "key": "tobacco_thousand_t",
-      "label": "Tobacco Thousand T",
+      "key": "sugar_beet_thousand_t",
+      "label": "Sugar Beet Thousand T",
       "type": "number"
     },
     {
@@ -82,7 +82,7 @@
       "sunflower_seed_thousand_t": 394.42,
       "soya_thousand_t": 0.72,
       "potatoes_thousand_t": 600.4,
-      "tobacco_thousand_t": 0.5,
+      "sugar_beet_thousand_t": 18.9,
       "grapes_thousand_t": 433.5
     },
     {
@@ -96,7 +96,7 @@
       "sunflower_seed_thousand_t": 630.51,
       "soya_thousand_t": 4.2,
       "potatoes_thousand_t": 627.3,
-      "tobacco_thousand_t": 1.2,
+      "sugar_beet_thousand_t": 51.3,
       "grapes_thousand_t": 408.9
     },
     {
@@ -110,7 +110,7 @@
       "sunflower_seed_thousand_t": 780.13,
       "soya_thousand_t": 0.63,
       "potatoes_thousand_t": 450.2,
-      "tobacco_thousand_t": 0.3,
+      "sugar_beet_thousand_t": 9.1,
       "grapes_thousand_t": 433.6
     },
     {
@@ -124,7 +124,7 @@
       "sunflower_seed_thousand_t": 1070.5,
       "soya_thousand_t": 0.61,
       "potatoes_thousand_t": 573.2,
-      "tobacco_thousand_t": 0.2,
+      "sugar_beet_thousand_t": 26.4,
       "grapes_thousand_t": 351.5
     },
     {
@@ -138,7 +138,7 @@
       "sunflower_seed_thousand_t": 924.63,
       "soya_thousand_t": 0.61,
       "potatoes_thousand_t": 375.5,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 24.7,
       "grapes_thousand_t": 266.2
     },
     {
@@ -152,7 +152,7 @@
       "sunflower_seed_thousand_t": 563.78,
       "soya_thousand_t": 0.1,
       "potatoes_thousand_t": 298.7,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 16.3,
       "grapes_thousand_t": 376.66
     },
     {
@@ -166,7 +166,7 @@
       "sunflower_seed_thousand_t": 1303.56,
       "soya_thousand_t": 0.21,
       "potatoes_thousand_t": 353.1,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0.1,
       "grapes_thousand_t": 369.4
     },
     {
@@ -180,7 +180,7 @@
       "sunflower_seed_thousand_t": 1320.9,
       "soya_thousand_t": 0.42,
       "potatoes_thousand_t": 231.7,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 281.3
     },
     {
@@ -194,7 +194,7 @@
       "sunflower_seed_thousand_t": 1534.63,
       "soya_thousand_t": 1.72,
       "potatoes_thousand_t": 251.2,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 230.1
     },
     {
@@ -208,7 +208,7 @@
       "sunflower_seed_thousand_t": 1441.28,
       "soya_thousand_t": 0.7,
       "potatoes_thousand_t": 232.31,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 243.8
     },
     {
@@ -222,7 +222,7 @@
       "sunflower_seed_thousand_t": 1401.53,
       "soya_thousand_t": 0.2,
       "potatoes_thousand_t": 151.3,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 260.67
     },
     {
@@ -236,7 +236,7 @@
       "sunflower_seed_thousand_t": 1980.93,
       "soya_thousand_t": 0.65,
       "potatoes_thousand_t": 186.53,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 325.6
     },
     {
@@ -250,7 +250,7 @@
       "sunflower_seed_thousand_t": 2019.51,
       "soya_thousand_t": 0.76,
       "potatoes_thousand_t": 132.65,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 132.73
     },
     {
@@ -264,7 +264,7 @@
       "sunflower_seed_thousand_t": 1710.43,
       "soya_thousand_t": 41.92,
       "potatoes_thousand_t": 164.87,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0.54,
       "grapes_thousand_t": 261.82
     },
     {
@@ -278,7 +278,7 @@
       "sunflower_seed_thousand_t": 1853.83,
       "soya_thousand_t": 19.13,
       "potatoes_thousand_t": 127.18,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 211.08
     },
     {
@@ -292,7 +292,7 @@
       "sunflower_seed_thousand_t": 2084.11,
       "soya_thousand_t": 20.91,
       "potatoes_thousand_t": 227.71,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 202.44
     },
     {
@@ -306,7 +306,7 @@
       "sunflower_seed_thousand_t": 1943.98,
       "soya_thousand_t": 4.73,
       "potatoes_thousand_t": 261.69,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 201.53
     },
     {
@@ -320,7 +320,7 @@
       "sunflower_seed_thousand_t": 1937.21,
       "soya_thousand_t": 7.57,
       "potatoes_thousand_t": 197.41,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 178.53
     },
     {
@@ -334,7 +334,7 @@
       "sunflower_seed_thousand_t": 1733.53,
       "soya_thousand_t": 6.2,
       "potatoes_thousand_t": 192.33,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 159.1
     },
     {
@@ -348,7 +348,7 @@
       "sunflower_seed_thousand_t": 2002.18,
       "soya_thousand_t": 2.81,
       "potatoes_thousand_t": 195.64,
-      "tobacco_thousand_t": 0.71,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 178.3
     },
     {
@@ -362,7 +362,7 @@
       "sunflower_seed_thousand_t": 2140.59,
       "soya_thousand_t": 10.18,
       "potatoes_thousand_t": 172.21,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 161.72
     },
     {
@@ -376,7 +376,7 @@
       "sunflower_seed_thousand_t": 1783.99,
       "soya_thousand_t": 6.07,
       "potatoes_thousand_t": 119.24,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 147.8
     },
     {
@@ -390,7 +390,7 @@
       "sunflower_seed_thousand_t": 1644.74,
       "soya_thousand_t": 0.63,
       "potatoes_thousand_t": 113.94,
-      "tobacco_thousand_t": 0,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 134.75
     },
     {
@@ -404,13 +404,13 @@
       "sunflower_seed_thousand_t": 1600.78,
       "soya_thousand_t": 0.48,
       "potatoes_thousand_t": 94.03,
-      "tobacco_thousand_t": 0.62,
+      "sugar_beet_thousand_t": 0,
       "grapes_thousand_t": 115.91
     }
   ],
   "meta": {
     "title": "Производство на основни полски култури в България по години (2001–2025) - Free Download",
-    "description": "Реколта от пшеница, ечемик, царевица, слънчоглед, рапица, ориз, соя, картофи, тютюн и грозде в България по години, в хиляди тонове (Евростат, apro_cpsh1). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "description": "Реколта от мека и твърда пшеница, ечемик, царевица, слънчоглед, рапица, ориз, соя, картофи, захарно цвекло и грозде в България по години, в хиляди тонове (Евростат, apro_cpsh1). Contains 24 records. Download in Excel, CSV, PDF formats.",
     "seo_title": "Производство на основни полски култури в България по години (2001–2025) | ListBase",
     "seo_description": "Download Производство на основни полски култури в България по години (2001–2025) — 24 records. Available in Excel, CSV, PDF formats.",
     "key_takeaways": [
