@@ -1,0 +1,422 @@
+{
+  "id": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini",
+  "name": "Производство на основни полски култури в България по години (2001–2025)",
+  "title": "Производство на основни полски култури в България по години (2001–2025)",
+  "description": "Реколта от пшеница, ечемик, царевица, слънчоглед, рапица, ориз, соя, картофи, тютюн и грозде в България по години, в хиляди тонове (Евростат, apro_cpsh1).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "common_wheat_thousand_t",
+      "label": "Common Wheat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "durum_wheat_thousand_t",
+      "label": "Durum Wheat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "barley_thousand_t",
+      "label": "Barley Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "grain_maize_thousand_t",
+      "label": "Grain Maize Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "rice_thousand_t",
+      "label": "Rice Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "rape_turnip_rape_thousand_t",
+      "label": "Rape Turnip Rape Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "sunflower_seed_thousand_t",
+      "label": "Sunflower Seed Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "soya_thousand_t",
+      "label": "Soya Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "potatoes_thousand_t",
+      "label": "Potatoes Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "tobacco_thousand_t",
+      "label": "Tobacco Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "grapes_thousand_t",
+      "label": "Grapes Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2001,
+      "common_wheat_thousand_t": 4127.05,
+      "durum_wheat_thousand_t": 63.81,
+      "barley_thousand_t": 955.8,
+      "grain_maize_thousand_t": 912.17,
+      "rice_thousand_t": 18.06,
+      "rape_turnip_rape_thousand_t": 18.8,
+      "sunflower_seed_thousand_t": 394.42,
+      "soya_thousand_t": 0.72,
+      "potatoes_thousand_t": 600.4,
+      "tobacco_thousand_t": 0.5,
+      "grapes_thousand_t": 433.5
+    },
+    {
+      "year": 2002,
+      "common_wheat_thousand_t": 4138.91,
+      "durum_wheat_thousand_t": 57.16,
+      "barley_thousand_t": 1241.69,
+      "grain_maize_thousand_t": 1273.12,
+      "rice_thousand_t": 17.28,
+      "rape_turnip_rape_thousand_t": 7.93,
+      "sunflower_seed_thousand_t": 630.51,
+      "soya_thousand_t": 4.2,
+      "potatoes_thousand_t": 627.3,
+      "tobacco_thousand_t": 1.2,
+      "grapes_thousand_t": 408.9
+    },
+    {
+      "year": 2003,
+      "common_wheat_thousand_t": 2032.41,
+      "durum_wheat_thousand_t": 46.1,
+      "barley_thousand_t": 543.31,
+      "grain_maize_thousand_t": 1215.1,
+      "rice_thousand_t": 23.1,
+      "rape_turnip_rape_thousand_t": 11.18,
+      "sunflower_seed_thousand_t": 780.13,
+      "soya_thousand_t": 0.63,
+      "potatoes_thousand_t": 450.2,
+      "tobacco_thousand_t": 0.3,
+      "grapes_thousand_t": 433.6
+    },
+    {
+      "year": 2004,
+      "common_wheat_thousand_t": 3990.64,
+      "durum_wheat_thousand_t": 71.97,
+      "barley_thousand_t": 1211.01,
+      "grain_maize_thousand_t": 2115.59,
+      "rice_thousand_t": 28.04,
+      "rape_turnip_rape_thousand_t": 21.81,
+      "sunflower_seed_thousand_t": 1070.5,
+      "soya_thousand_t": 0.61,
+      "potatoes_thousand_t": 573.2,
+      "tobacco_thousand_t": 0.2,
+      "grapes_thousand_t": 351.5
+    },
+    {
+      "year": 2005,
+      "common_wheat_thousand_t": 3459.2,
+      "durum_wheat_thousand_t": 78.64,
+      "barley_thousand_t": 670.91,
+      "grain_maize_thousand_t": 1532.23,
+      "rice_thousand_t": 20.2,
+      "rape_turnip_rape_thousand_t": 21.54,
+      "sunflower_seed_thousand_t": 924.63,
+      "soya_thousand_t": 0.61,
+      "potatoes_thousand_t": 375.5,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 266.2
+    },
+    {
+      "year": 2007,
+      "common_wheat_thousand_t": 2440.16,
+      "durum_wheat_thousand_t": 14.57,
+      "barley_thousand_t": 432.98,
+      "grain_maize_thousand_t": 309.63,
+      "rice_thousand_t": 29.02,
+      "rape_turnip_rape_thousand_t": 93.72,
+      "sunflower_seed_thousand_t": 563.78,
+      "soya_thousand_t": 0.1,
+      "potatoes_thousand_t": 298.7,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 376.66
+    },
+    {
+      "year": 2008,
+      "common_wheat_thousand_t": 4749.48,
+      "durum_wheat_thousand_t": 22.79,
+      "barley_thousand_t": 903.52,
+      "grain_maize_thousand_t": 1382.62,
+      "rice_thousand_t": 37.31,
+      "rape_turnip_rape_thousand_t": 233.49,
+      "sunflower_seed_thousand_t": 1303.56,
+      "soya_thousand_t": 0.21,
+      "potatoes_thousand_t": 353.1,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 369.4
+    },
+    {
+      "year": 2009,
+      "common_wheat_thousand_t": 3902.54,
+      "durum_wheat_thousand_t": 190.08,
+      "barley_thousand_t": 885.66,
+      "grain_maize_thousand_t": 1310.31,
+      "rice_thousand_t": 41.95,
+      "rape_turnip_rape_thousand_t": 235.76,
+      "sunflower_seed_thousand_t": 1320.9,
+      "soya_thousand_t": 0.42,
+      "potatoes_thousand_t": 231.7,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 281.3
+    },
+    {
+      "year": 2010,
+      "common_wheat_thousand_t": 4096.95,
+      "durum_wheat_thousand_t": 98.29,
+      "barley_thousand_t": 851.68,
+      "grain_maize_thousand_t": 2056.93,
+      "rice_thousand_t": 55.52,
+      "rape_turnip_rape_thousand_t": 546.04,
+      "sunflower_seed_thousand_t": 1534.63,
+      "soya_thousand_t": 1.72,
+      "potatoes_thousand_t": 251.2,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 230.1
+    },
+    {
+      "year": 2011,
+      "common_wheat_thousand_t": 4430.33,
+      "durum_wheat_thousand_t": 159.55,
+      "barley_thousand_t": 728.4,
+      "grain_maize_thousand_t": 2229.75,
+      "rice_thousand_t": 60.03,
+      "rape_turnip_rape_thousand_t": 521.05,
+      "sunflower_seed_thousand_t": 1441.28,
+      "soya_thousand_t": 0.7,
+      "potatoes_thousand_t": 232.31,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 243.8
+    },
+    {
+      "year": 2012,
+      "common_wheat_thousand_t": 4548.32,
+      "durum_wheat_thousand_t": 51.89,
+      "barley_thousand_t": 684.99,
+      "grain_maize_thousand_t": 1757.75,
+      "rice_thousand_t": 52.88,
+      "rape_turnip_rape_thousand_t": 272.79,
+      "sunflower_seed_thousand_t": 1401.53,
+      "soya_thousand_t": 0.2,
+      "potatoes_thousand_t": 151.3,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 260.67
+    },
+    {
+      "year": 2013,
+      "common_wheat_thousand_t": 5610.19,
+      "durum_wheat_thousand_t": 42.17,
+      "barley_thousand_t": 750.87,
+      "grain_maize_thousand_t": 2776.89,
+      "rice_thousand_t": 54.51,
+      "rape_turnip_rape_thousand_t": 335.62,
+      "sunflower_seed_thousand_t": 1980.93,
+      "soya_thousand_t": 0.65,
+      "potatoes_thousand_t": 186.53,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 325.6
+    },
+    {
+      "year": 2014,
+      "common_wheat_thousand_t": 5435.11,
+      "durum_wheat_thousand_t": 24.35,
+      "barley_thousand_t": 873.04,
+      "grain_maize_thousand_t": 3141.13,
+      "rice_thousand_t": 52.66,
+      "rape_turnip_rape_thousand_t": 528.49,
+      "sunflower_seed_thousand_t": 2019.51,
+      "soya_thousand_t": 0.76,
+      "potatoes_thousand_t": 132.65,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 132.73
+    },
+    {
+      "year": 2015,
+      "common_wheat_thousand_t": 5106.96,
+      "durum_wheat_thousand_t": 33.17,
+      "barley_thousand_t": 714.83,
+      "grain_maize_thousand_t": 2709.47,
+      "rice_thousand_t": 65.12,
+      "rape_turnip_rape_thousand_t": 422.56,
+      "sunflower_seed_thousand_t": 1710.43,
+      "soya_thousand_t": 41.92,
+      "potatoes_thousand_t": 164.87,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 261.82
+    },
+    {
+      "year": 2016,
+      "common_wheat_thousand_t": 5745.29,
+      "durum_wheat_thousand_t": 55.64,
+      "barley_thousand_t": 728.93,
+      "grain_maize_thousand_t": 2277.86,
+      "rice_thousand_t": 62.54,
+      "rape_turnip_rape_thousand_t": 510.93,
+      "sunflower_seed_thousand_t": 1853.83,
+      "soya_thousand_t": 19.13,
+      "potatoes_thousand_t": 127.18,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 211.08
+    },
+    {
+      "year": 2017,
+      "common_wheat_thousand_t": 6271.58,
+      "durum_wheat_thousand_t": 46.55,
+      "barley_thousand_t": 616.78,
+      "grain_maize_thousand_t": 2610.24,
+      "rice_thousand_t": 59.6,
+      "rape_turnip_rape_thousand_t": 482.15,
+      "sunflower_seed_thousand_t": 2084.11,
+      "soya_thousand_t": 20.91,
+      "potatoes_thousand_t": 227.71,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 202.44
+    },
+    {
+      "year": 2018,
+      "common_wheat_thousand_t": 5893.53,
+      "durum_wheat_thousand_t": 61,
+      "barley_thousand_t": 448.7,
+      "grain_maize_thousand_t": 3522.5,
+      "rice_thousand_t": 60.72,
+      "rape_turnip_rape_thousand_t": 472.59,
+      "sunflower_seed_thousand_t": 1943.98,
+      "soya_thousand_t": 4.73,
+      "potatoes_thousand_t": 261.69,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 201.53
+    },
+    {
+      "year": 2019,
+      "common_wheat_thousand_t": 6280.15,
+      "durum_wheat_thousand_t": 39.48,
+      "barley_thousand_t": 563.15,
+      "grain_maize_thousand_t": 4059.79,
+      "rice_thousand_t": 70.92,
+      "rape_turnip_rape_thousand_t": 432.49,
+      "sunflower_seed_thousand_t": 1937.21,
+      "soya_thousand_t": 7.57,
+      "potatoes_thousand_t": 197.41,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 178.53
+    },
+    {
+      "year": 2020,
+      "common_wheat_thousand_t": 4817.68,
+      "durum_wheat_thousand_t": 30.26,
+      "barley_thousand_t": 566.32,
+      "grain_maize_thousand_t": 3014.09,
+      "rice_thousand_t": 65.81,
+      "rape_turnip_rape_thousand_t": 279.28,
+      "sunflower_seed_thousand_t": 1733.53,
+      "soya_thousand_t": 6.2,
+      "potatoes_thousand_t": 192.33,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 159.1
+    },
+    {
+      "year": 2021,
+      "common_wheat_thousand_t": 7292.73,
+      "durum_wheat_thousand_t": 50.26,
+      "barley_thousand_t": 704.07,
+      "grain_maize_thousand_t": 3427.31,
+      "rice_thousand_t": 58.12,
+      "rape_turnip_rape_thousand_t": 375.8,
+      "sunflower_seed_thousand_t": 2002.18,
+      "soya_thousand_t": 2.81,
+      "potatoes_thousand_t": 195.64,
+      "tobacco_thousand_t": 0.71,
+      "grapes_thousand_t": 178.3
+    },
+    {
+      "year": 2022,
+      "common_wheat_thousand_t": 6389.69,
+      "durum_wheat_thousand_t": 58.08,
+      "barley_thousand_t": 624.6,
+      "grain_maize_thousand_t": 2554.37,
+      "rice_thousand_t": 64.32,
+      "rape_turnip_rape_thousand_t": 299.42,
+      "sunflower_seed_thousand_t": 2140.59,
+      "soya_thousand_t": 10.18,
+      "potatoes_thousand_t": 172.21,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 161.72
+    },
+    {
+      "year": 2023,
+      "common_wheat_thousand_t": 6776.54,
+      "durum_wheat_thousand_t": 78.22,
+      "barley_thousand_t": 797.22,
+      "grain_maize_thousand_t": 2448.78,
+      "rice_thousand_t": 64.16,
+      "rape_turnip_rape_thousand_t": 207.04,
+      "sunflower_seed_thousand_t": 1783.99,
+      "soya_thousand_t": 6.07,
+      "potatoes_thousand_t": 119.24,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 147.8
+    },
+    {
+      "year": 2024,
+      "common_wheat_thousand_t": 6978.42,
+      "durum_wheat_thousand_t": 106.72,
+      "barley_thousand_t": 1101.44,
+      "grain_maize_thousand_t": 1635.1,
+      "rice_thousand_t": 65.84,
+      "rape_turnip_rape_thousand_t": 159.87,
+      "sunflower_seed_thousand_t": 1644.74,
+      "soya_thousand_t": 0.63,
+      "potatoes_thousand_t": 113.94,
+      "tobacco_thousand_t": 0,
+      "grapes_thousand_t": 134.75
+    },
+    {
+      "year": 2025,
+      "common_wheat_thousand_t": 7404.74,
+      "durum_wheat_thousand_t": 183.17,
+      "barley_thousand_t": 1097,
+      "grain_maize_thousand_t": 996.99,
+      "rice_thousand_t": 59.1,
+      "rape_turnip_rape_thousand_t": 326,
+      "sunflower_seed_thousand_t": 1600.78,
+      "soya_thousand_t": 0.48,
+      "potatoes_thousand_t": 94.03,
+      "tobacco_thousand_t": 0.62,
+      "grapes_thousand_t": 115.91
+    }
+  ],
+  "meta": {
+    "title": "Производство на основни полски култури в България по години (2001–2025) - Free Download",
+    "description": "Реколта от пшеница, ечемик, царевица, слънчоглед, рапица, ориз, соя, картофи, тютюн и грозде в България по години, в хиляди тонове (Евростат, apro_cpsh1). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Производство на основни полски култури в България по години (2001–2025) | ListBase",
+    "seo_description": "Download Производство на основни полски култури в България по години (2001–2025) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table"
+    ]
+  }
+}

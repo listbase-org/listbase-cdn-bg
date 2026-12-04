@@ -1,12 +1,12 @@
 {
   "lang": "bg",
-  "generated": "2026-12-04T02:12:13.804Z",
-  "total_datasets": 558,
-  "total_records": 200362,
+  "generated": "2026-12-04T02:12:25.401Z",
+  "total_datasets": 559,
+  "total_records": 200386,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -203,6 +203,39 @@
         "xlsx": {
           "name": "bg-ministri-zemedelie_BG.xlsx",
           "size": 12032
+        }
+      }
+    },
+    {
+      "id": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini",
+      "name": "Производство на основни полски култури в България по години (2001–2025)",
+      "category": "agriculture",
+      "record_count": 24,
+      "columns": [
+        "year",
+        "common_wheat_thousand_t",
+        "durum_wheat_thousand_t",
+        "barley_thousand_t",
+        "grain_maize_thousand_t",
+        "rice_thousand_t",
+        "rape_turnip_rape_thousand_t",
+        "sunflower_seed_thousand_t",
+        "soya_thousand_t",
+        "potatoes_thousand_t",
+        "tobacco_thousand_t",
+        "grapes_thousand_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "updated": "2026-12",
+      "size": 13962,
+      "files": {
+        "csv": {
+          "name": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini_BG.csv",
+          "size": 2618
+        },
+        "xlsx": {
+          "name": "bg-proizvodstvo-osnovni-polski-kulturi-po-godini_BG.xlsx",
+          "size": 8816
         }
       }
     },
