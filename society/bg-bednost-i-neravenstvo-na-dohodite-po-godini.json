@@ -1,0 +1,166 @@
+{
+  "id": "bg-bednost-i-neravenstvo-na-dohodite-po-godini",
+  "name": "Бедност и неравенство на доходите в България по години",
+  "title": "Бедност и неравенство на доходите в България по години",
+  "description": "Коефициент на риск от бедност (под 60% от медианния еквивалентен доход), коефициент на Джини и съотношение S80/S20 на доходите в България по години, по данни на изследването EU-SILC на Евростат.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "at_risk_of_poverty_rate_pct",
+      "label": "At Risk Of Poverty Rate Pct",
+      "type": "number"
+    },
+    {
+      "key": "gini_coefficient",
+      "label": "Gini Coefficient",
+      "type": "number"
+    },
+    {
+      "key": "income_quintile_share_ratio_s80_s20",
+      "label": "Income Quintile Share Ratio S80 S20",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2006,
+      "at_risk_of_poverty_rate_pct": 18.4,
+      "gini_coefficient": 31.2,
+      "income_quintile_share_ratio_s80_s20": 5.12
+    },
+    {
+      "year": 2007,
+      "at_risk_of_poverty_rate_pct": 22,
+      "gini_coefficient": 35.3,
+      "income_quintile_share_ratio_s80_s20": 6.98
+    },
+    {
+      "year": 2008,
+      "at_risk_of_poverty_rate_pct": 21.4,
+      "gini_coefficient": 35.9,
+      "income_quintile_share_ratio_s80_s20": 6.48
+    },
+    {
+      "year": 2009,
+      "at_risk_of_poverty_rate_pct": 21.8,
+      "gini_coefficient": 33.4,
+      "income_quintile_share_ratio_s80_s20": 5.91
+    },
+    {
+      "year": 2010,
+      "at_risk_of_poverty_rate_pct": 20.7,
+      "gini_coefficient": 33.2,
+      "income_quintile_share_ratio_s80_s20": 5.86
+    },
+    {
+      "year": 2011,
+      "at_risk_of_poverty_rate_pct": 22.2,
+      "gini_coefficient": 35,
+      "income_quintile_share_ratio_s80_s20": 6.46
+    },
+    {
+      "year": 2012,
+      "at_risk_of_poverty_rate_pct": 21.2,
+      "gini_coefficient": 33.6,
+      "income_quintile_share_ratio_s80_s20": 6.12
+    },
+    {
+      "year": 2013,
+      "at_risk_of_poverty_rate_pct": 21,
+      "gini_coefficient": 35.4,
+      "income_quintile_share_ratio_s80_s20": 6.59
+    },
+    {
+      "year": 2014,
+      "at_risk_of_poverty_rate_pct": 21.8,
+      "gini_coefficient": 35.4,
+      "income_quintile_share_ratio_s80_s20": 6.81
+    },
+    {
+      "year": 2015,
+      "at_risk_of_poverty_rate_pct": 22,
+      "gini_coefficient": 37,
+      "income_quintile_share_ratio_s80_s20": 7.11
+    },
+    {
+      "year": 2016,
+      "at_risk_of_poverty_rate_pct": 22.9,
+      "gini_coefficient": 37.7,
+      "income_quintile_share_ratio_s80_s20": 7.69
+    },
+    {
+      "year": 2017,
+      "at_risk_of_poverty_rate_pct": 23.4,
+      "gini_coefficient": 40.2,
+      "income_quintile_share_ratio_s80_s20": 8.23
+    },
+    {
+      "year": 2018,
+      "at_risk_of_poverty_rate_pct": 22,
+      "gini_coefficient": 39.6,
+      "income_quintile_share_ratio_s80_s20": 7.66
+    },
+    {
+      "year": 2019,
+      "at_risk_of_poverty_rate_pct": 22.6,
+      "gini_coefficient": 40.8,
+      "income_quintile_share_ratio_s80_s20": 8.1
+    },
+    {
+      "year": 2020,
+      "at_risk_of_poverty_rate_pct": 23.8,
+      "gini_coefficient": 40,
+      "income_quintile_share_ratio_s80_s20": 8.01
+    },
+    {
+      "year": 2021,
+      "at_risk_of_poverty_rate_pct": 22.1,
+      "gini_coefficient": 39.7,
+      "income_quintile_share_ratio_s80_s20": 7.45
+    },
+    {
+      "year": 2022,
+      "at_risk_of_poverty_rate_pct": 22.9,
+      "gini_coefficient": 38.4,
+      "income_quintile_share_ratio_s80_s20": 7.3
+    },
+    {
+      "year": 2023,
+      "at_risk_of_poverty_rate_pct": 20.6,
+      "gini_coefficient": 37.2,
+      "income_quintile_share_ratio_s80_s20": 6.61
+    },
+    {
+      "year": 2024,
+      "at_risk_of_poverty_rate_pct": 21.7,
+      "gini_coefficient": 38.4,
+      "income_quintile_share_ratio_s80_s20": 6.96
+    },
+    {
+      "year": 2025,
+      "at_risk_of_poverty_rate_pct": 21.2,
+      "gini_coefficient": 37.7,
+      "income_quintile_share_ratio_s80_s20": 6.94
+    }
+  ],
+  "meta": {
+    "title": "Бедност и неравенство на доходите в България по години - Free Download",
+    "description": "Коефициент на риск от бедност (под 60% от медианния еквивалентен доход), коефициент на Джини и съотношение S80/S20 на доходите в България по години, по данни на изследването EU-SILC на Евростат. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Бедност и неравенство на доходите в България по години | ListBase",
+    "seo_description": "Download Бедност и неравенство на доходите в България по години — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table"
+    ]
+  }
+}

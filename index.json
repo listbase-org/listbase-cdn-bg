@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-04T02:18:51.521Z",
-  "total_datasets": 559,
-  "total_records": 200386,
+  "generated": "2026-12-05T02:13:10.616Z",
+  "total_datasets": 560,
+  "total_records": 200406,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -13111,6 +13111,31 @@
         "xlsx": {
           "name": "bg-zemnovodni_BG.xlsx",
           "size": 8413
+        }
+      }
+    },
+    {
+      "id": "bg-bednost-i-neravenstvo-na-dohodite-po-godini",
+      "name": "Бедност и неравенство на доходите в България по години",
+      "category": "society",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "at_risk_of_poverty_rate_pct",
+        "gini_coefficient",
+        "income_quintile_share_ratio_s80_s20"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table",
+      "updated": "2026-12",
+      "size": 5647,
+      "files": {
+        "csv": {
+          "name": "bg-bednost-i-neravenstvo-na-dohodite-po-godini_BG.csv",
+          "size": 640
+        },
+        "xlsx": {
+          "name": "bg-bednost-i-neravenstvo-na-dohodite-po-godini_BG.xlsx",
+          "size": 7260
         }
       }
     },
