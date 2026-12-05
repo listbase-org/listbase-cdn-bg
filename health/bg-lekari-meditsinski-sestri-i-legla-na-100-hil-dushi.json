@@ -1,0 +1,191 @@
+{
+  "id": "bg-lekari-meditsinski-sestri-i-legla-na-100-hil-dushi",
+  "name": "Лекари, медицински сестри, зъболекари и болнични легла на 100 000 души в България",
+  "title": "Лекари, медицински сестри, зъболекари и болнични легла на 100 000 души в България",
+  "description": "Брой практикуващи лекари, медицински сестри и зъболекари и брой болнични легла на 100 000 души от населението в България по години, по данни на Евростат.",
+  "category": "health",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_prs2/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_prs2/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "physicians_per_100k",
+      "label": "Physicians Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "nurses_per_100k",
+      "label": "Nurses Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "dentists_per_100k",
+      "label": "Dentists Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "hospital_beds_per_100k",
+      "label": "Hospital Beds Per 100k",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "physicians_per_100k": 367.9,
+      "nurses_per_100k": 407.8,
+      "dentists_per_100k": 85.1,
+      "hospital_beds_per_100k": 648
+    },
+    {
+      "year": 2006,
+      "physicians_per_100k": 369.5,
+      "nurses_per_100k": 415.7,
+      "dentists_per_100k": 86,
+      "hospital_beds_per_100k": 627.8
+    },
+    {
+      "year": 2007,
+      "physicians_per_100k": 369.5,
+      "nurses_per_100k": 427.3,
+      "dentists_per_100k": 85.6,
+      "hospital_beds_per_100k": 646.1
+    },
+    {
+      "year": 2008,
+      "physicians_per_100k": 366.4,
+      "nurses_per_100k": 431.3,
+      "dentists_per_100k": 84.3,
+      "hospital_beds_per_100k": 660.8
+    },
+    {
+      "year": 2009,
+      "physicians_per_100k": 375.5,
+      "nurses_per_100k": 429.3,
+      "dentists_per_100k": 87.7,
+      "hospital_beds_per_100k": 672.2
+    },
+    {
+      "year": 2010,
+      "physicians_per_100k": 376.8,
+      "nurses_per_100k": 429.8,
+      "dentists_per_100k": 87.6,
+      "hospital_beds_per_100k": 661.7
+    },
+    {
+      "year": 2011,
+      "physicians_per_100k": 385.4,
+      "nurses_per_100k": 430.1,
+      "dentists_per_100k": 91.7,
+      "hospital_beds_per_100k": 644.9
+    },
+    {
+      "year": 2012,
+      "physicians_per_100k": 389.6,
+      "nurses_per_100k": 441.3,
+      "dentists_per_100k": 95.5,
+      "hospital_beds_per_100k": 665
+    },
+    {
+      "year": 2013,
+      "physicians_per_100k": 401.1,
+      "nurses_per_100k": 453.3,
+      "dentists_per_100k": 98.7,
+      "hospital_beds_per_100k": 691.6
+    },
+    {
+      "year": 2014,
+      "physicians_per_100k": 406.2,
+      "nurses_per_100k": 451.2,
+      "dentists_per_100k": 101.7,
+      "hospital_beds_per_100k": 728.1
+    },
+    {
+      "year": 2015,
+      "physicians_per_100k": 415.2,
+      "nurses_per_100k": 449.5,
+      "dentists_per_100k": 103,
+      "hospital_beds_per_100k": 743.6
+    },
+    {
+      "year": 2016,
+      "physicians_per_100k": 424.6,
+      "nurses_per_100k": 449.3,
+      "dentists_per_100k": 107.5,
+      "hospital_beds_per_100k": 751.6
+    },
+    {
+      "year": 2017,
+      "physicians_per_100k": 435.2,
+      "nurses_per_100k": 455,
+      "dentists_per_100k": 110.3,
+      "hospital_beds_per_100k": 775.2
+    },
+    {
+      "year": 2018,
+      "physicians_per_100k": 441.4,
+      "nurses_per_100k": 455.8,
+      "dentists_per_100k": 108.5,
+      "hospital_beds_per_100k": 792.4
+    },
+    {
+      "year": 2019,
+      "physicians_per_100k": 446.6,
+      "nurses_per_100k": 461.6,
+      "dentists_per_100k": 112.4,
+      "hospital_beds_per_100k": 816.1
+    },
+    {
+      "year": 2020,
+      "physicians_per_100k": 452.7,
+      "nurses_per_100k": 445.1,
+      "dentists_per_100k": 112.5,
+      "hospital_beds_per_100k": 827.6
+    },
+    {
+      "year": 2021,
+      "physicians_per_100k": 454,
+      "nurses_per_100k": 442.8,
+      "dentists_per_100k": 116.2,
+      "hospital_beds_per_100k": 837.4
+    },
+    {
+      "year": 2022,
+      "physicians_per_100k": 456.9,
+      "nurses_per_100k": 445.9,
+      "dentists_per_100k": 118.5,
+      "hospital_beds_per_100k": 846.2
+    },
+    {
+      "year": 2023,
+      "physicians_per_100k": 463,
+      "nurses_per_100k": 443.2,
+      "dentists_per_100k": 119,
+      "hospital_beds_per_100k": 864.4
+    },
+    {
+      "year": 2024,
+      "physicians_per_100k": 467.1,
+      "nurses_per_100k": 440.8,
+      "dentists_per_100k": 121.8,
+      "hospital_beds_per_100k": 870.3
+    }
+  ],
+  "meta": {
+    "title": "Лекари, медицински сестри, зъболекари и болнични легла на 100 000 души в България - Free Download",
+    "description": "Брой практикуващи лекари, медицински сестри и зъболекари и брой болнични легла на 100 000 души от населението в България по години, по данни на Евростат. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Лекари, медицински сестри, зъболекари и болнични легла на 100 000 души в България | ListBase",
+    "seo_description": "Download Лекари, медицински сестри, зъболекари и болнични легла на 100 000 души в България — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_prs2/default/table"
+    ]
+  }
+}

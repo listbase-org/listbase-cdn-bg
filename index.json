@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-05T02:13:23.263Z",
-  "total_datasets": 561,
-  "total_records": 200431,
+  "generated": "2026-12-05T02:13:34.702Z",
+  "total_datasets": 562,
+  "total_records": 200451,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -5527,6 +5527,32 @@
         "xlsx": {
           "name": "bg-lechebni-zavedeniya-i-legla-2025_BG.xlsx",
           "size": 7494
+        }
+      }
+    },
+    {
+      "id": "bg-lekari-meditsinski-sestri-i-legla-na-100-hil-dushi",
+      "name": "Лекари, медицински сестри, зъболекари и болнични легла на 100 000 души в България",
+      "category": "health",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "physicians_per_100k",
+        "nurses_per_100k",
+        "dentists_per_100k",
+        "hospital_beds_per_100k"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_prs2/default/table",
+      "updated": "2026-12",
+      "size": 6100,
+      "files": {
+        "csv": {
+          "name": "bg-lekari-meditsinski-sestri-i-legla-na-100-hil-dushi_BG.csv",
+          "size": 849
+        },
+        "xlsx": {
+          "name": "bg-lekari-meditsinski-sestri-i-legla-na-100-hil-dushi_BG.xlsx",
+          "size": 7411
         }
       }
     },
