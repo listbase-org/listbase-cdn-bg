@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-05T02:13:10.616Z",
-  "total_datasets": 560,
-  "total_records": 200406,
+  "generated": "2026-12-05T02:13:23.263Z",
+  "total_datasets": 561,
+  "total_records": 200431,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "finance",
@@ -2378,6 +2378,34 @@
         "xlsx": {
           "name": "bg-zlatna-roza-nagrada-film_BG.xlsx",
           "size": 7670
+        }
+      }
+    },
+    {
+      "id": "bg-bitovi-otpadatsi-na-chovek-po-godini",
+      "name": "Битови отпадъци на човек от населението в България по години (2000–2024)",
+      "category": "environment",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "generated_kg_per_capita",
+        "treated_kg_per_capita",
+        "material_recycling_kg_per_capita",
+        "composting_digestion_kg_per_capita",
+        "energy_recovery_incineration_kg_per_capita",
+        "landfill_other_disposal_kg_per_capita"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+      "updated": "2026-12",
+      "size": 10712,
+      "files": {
+        "csv": {
+          "name": "bg-bitovi-otpadatsi-na-chovek-po-godini_BG.csv",
+          "size": 1205
+        },
+        "xlsx": {
+          "name": "bg-bitovi-otpadatsi-na-chovek-po-godini_BG.xlsx",
+          "size": 7726
         }
       }
     },
