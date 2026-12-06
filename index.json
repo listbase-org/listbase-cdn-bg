@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-06T02:18:27.735Z",
-  "total_datasets": 564,
-  "total_records": 200494,
+  "generated": "2026-12-06T02:18:39.504Z",
+  "total_datasets": 565,
+  "total_records": 200520,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3177,6 +3177,39 @@
         "xlsx": {
           "name": "bg-balgarski-yastia_BG.xlsx",
           "size": 14467
+        }
+      }
+    },
+    {
+      "id": "bg-inflatsiya-pri-hranite-po-vidove-po-godini",
+      "name": "Инфлация при храните и безалкохолните напитки в България по видове (2000–2025)",
+      "category": "food",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "food_total",
+        "bread_cereals",
+        "meat",
+        "fish_seafood",
+        "milk_cheese_eggs",
+        "oils_fats",
+        "fruit",
+        "vegetables",
+        "sugar_jam_honey_chocolate",
+        "coffee_tea_cocoa",
+        "mineral_waters_soft_drinks_juices"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
+      "updated": "2026-12",
+      "size": 12758,
+      "files": {
+        "csv": {
+          "name": "bg-inflatsiya-pri-hranite-po-vidove-po-godini_BG.csv",
+          "size": 2159
+        },
+        "xlsx": {
+          "name": "bg-inflatsiya-pri-hranite-po-vidove-po-godini_BG.xlsx",
+          "size": 8487
         }
       }
     },
