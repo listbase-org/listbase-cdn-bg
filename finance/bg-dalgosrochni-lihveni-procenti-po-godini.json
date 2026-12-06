@@ -1,0 +1,156 @@
+{
+  "id": "bg-dalgosrochni-lihveni-procenti-po-godini",
+  "name": "Дългосрочни лихвени проценти в България по години (критерий за конвергенция)",
+  "title": "Дългосрочни лихвени проценти в България по години (критерий за конвергенция)",
+  "description": "Средногодишна доходност на 10-годишните държавни облигации на България (дългосрочен лихвен процент по критерия от Маастрихт) в сравнение със средната за еврозоната, по данни на Евростат.",
+  "category": "finance",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_a/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_a/default/table",
+  "updated": "2026-12",
+  "record_count": 23,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "long_term_interest_rate_pct",
+      "label": "Long Term Interest Rate Pct",
+      "type": "number"
+    },
+    {
+      "key": "euro_area_pct",
+      "label": "Euro Area Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2003,
+      "long_term_interest_rate_pct": 6.44,
+      "euro_area_pct": 4.14
+    },
+    {
+      "year": 2004,
+      "long_term_interest_rate_pct": 5.36,
+      "euro_area_pct": 4.12
+    },
+    {
+      "year": 2005,
+      "long_term_interest_rate_pct": 3.87,
+      "euro_area_pct": 3.42
+    },
+    {
+      "year": 2006,
+      "long_term_interest_rate_pct": 4.19,
+      "euro_area_pct": 3.84
+    },
+    {
+      "year": 2007,
+      "long_term_interest_rate_pct": 4.54,
+      "euro_area_pct": 4.32
+    },
+    {
+      "year": 2008,
+      "long_term_interest_rate_pct": 5.38,
+      "euro_area_pct": 4.31
+    },
+    {
+      "year": 2009,
+      "long_term_interest_rate_pct": 7.22,
+      "euro_area_pct": 3.82
+    },
+    {
+      "year": 2010,
+      "long_term_interest_rate_pct": 6.01,
+      "euro_area_pct": 3.6
+    },
+    {
+      "year": 2011,
+      "long_term_interest_rate_pct": 5.36,
+      "euro_area_pct": 4.34
+    },
+    {
+      "year": 2012,
+      "long_term_interest_rate_pct": 4.5,
+      "euro_area_pct": 3.86
+    },
+    {
+      "year": 2013,
+      "long_term_interest_rate_pct": 3.47,
+      "euro_area_pct": 2.99
+    },
+    {
+      "year": 2014,
+      "long_term_interest_rate_pct": 3.35,
+      "euro_area_pct": 2.04
+    },
+    {
+      "year": 2015,
+      "long_term_interest_rate_pct": 2.49,
+      "euro_area_pct": 1.21
+    },
+    {
+      "year": 2016,
+      "long_term_interest_rate_pct": 2.27,
+      "euro_area_pct": 0.86
+    },
+    {
+      "year": 2017,
+      "long_term_interest_rate_pct": 1.6,
+      "euro_area_pct": 1.09
+    },
+    {
+      "year": 2018,
+      "long_term_interest_rate_pct": 0.89,
+      "euro_area_pct": 1.12
+    },
+    {
+      "year": 2019,
+      "long_term_interest_rate_pct": 0.43,
+      "euro_area_pct": 0.44
+    },
+    {
+      "year": 2020,
+      "long_term_interest_rate_pct": 0.25,
+      "euro_area_pct": 0.04
+    },
+    {
+      "year": 2021,
+      "long_term_interest_rate_pct": 0.19,
+      "euro_area_pct": 0.06
+    },
+    {
+      "year": 2022,
+      "long_term_interest_rate_pct": 1.54,
+      "euro_area_pct": 1.87
+    },
+    {
+      "year": 2023,
+      "long_term_interest_rate_pct": 3.76,
+      "euro_area_pct": 3.15
+    },
+    {
+      "year": 2024,
+      "long_term_interest_rate_pct": 3.93,
+      "euro_area_pct": 2.92
+    },
+    {
+      "year": 2025,
+      "long_term_interest_rate_pct": 3.93,
+      "euro_area_pct": 3.09
+    }
+  ],
+  "meta": {
+    "title": "Дългосрочни лихвени проценти в България по години (критерий за конвергенция) - Free Download",
+    "description": "Средногодишна доходност на 10-годишните държавни облигации на България (дългосрочен лихвен процент по критерия от Маастрихт) в сравнение със средната за еврозоната, по данни на Евростат. Contains 23 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Дългосрочни лихвени проценти в България по години (критерий за конвергенция) | ListBase",
+    "seo_description": "Download Дългосрочни лихвени проценти в България по години (критерий за конвергенция) — 23 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 23 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_a/default/table"
+    ]
+  }
+}

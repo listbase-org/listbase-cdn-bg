@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-05T02:13:34.702Z",
-  "total_datasets": 562,
-  "total_records": 200451,
+  "generated": "2026-12-06T02:18:16.799Z",
+  "total_datasets": 563,
+  "total_records": 200474,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -2866,6 +2866,30 @@
         "xlsx": {
           "name": "bg-byudzheten-defitsit-i-darzhaven-dalg_BG.xlsx",
           "size": 7674
+        }
+      }
+    },
+    {
+      "id": "bg-dalgosrochni-lihveni-procenti-po-godini",
+      "name": "Дългосрочни лихвени проценти в България по години (критерий за конвергенция)",
+      "category": "finance",
+      "record_count": 23,
+      "columns": [
+        "year",
+        "long_term_interest_rate_pct",
+        "euro_area_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_a/default/table",
+      "updated": "2026-12",
+      "size": 4968,
+      "files": {
+        "csv": {
+          "name": "bg-dalgosrochni-lihveni-procenti-po-godini_BG.csv",
+          "size": 535
+        },
+        "xlsx": {
+          "name": "bg-dalgosrochni-lihveni-procenti-po-godini_BG.xlsx",
+          "size": 7164
         }
       }
     },
