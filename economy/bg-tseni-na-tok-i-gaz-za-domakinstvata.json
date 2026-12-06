@@ -1,0 +1,403 @@
+{
+  "id": "bg-tseni-na-tok-i-gaz-za-domakinstvata",
+  "name": "Цени на електроенергията и природния газ за домакинствата в България по полугодия",
+  "title": "Цени на електроенергията и природния газ за домакинствата в България по полугодия",
+  "description": "Цени на електроенергията (евро/kWh, потребление 2500–5000 kWh годишно) и природния газ (евро/GJ, 20–200 GJ годишно) за домакинствата в България с и без данъци, по полугодия от 2007 г., по данни на Евростат.",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+  "updated": "2026-12",
+  "record_count": 38,
+  "columns": [
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "half",
+      "label": "Half",
+      "type": "string"
+    },
+    {
+      "key": "electricity_eur_kwh_incl_taxes",
+      "label": "Electricity Eur Kwh Incl Taxes",
+      "type": "number"
+    },
+    {
+      "key": "electricity_eur_kwh_excl_taxes",
+      "label": "Electricity Eur Kwh Excl Taxes",
+      "type": "number"
+    },
+    {
+      "key": "gas_eur_gj_incl_taxes",
+      "label": "Gas Eur Gj Incl Taxes",
+      "type": "number"
+    },
+    {
+      "key": "gas_eur_gj_excl_taxes",
+      "label": "Gas Eur Gj Excl Taxes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "period": "2007-S2",
+      "year": 2007,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0721,
+      "electricity_eur_kwh_excl_taxes": 0.0603,
+      "gas_eur_gj_incl_taxes": 8.9784,
+      "gas_eur_gj_excl_taxes": 7.4803
+    },
+    {
+      "period": "2008-S1",
+      "year": 2008,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0711,
+      "electricity_eur_kwh_excl_taxes": 0.0593,
+      "gas_eur_gj_incl_taxes": 9.8476,
+      "gas_eur_gj_excl_taxes": 8.2012
+    },
+    {
+      "period": "2008-S2",
+      "year": 2008,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0823,
+      "electricity_eur_kwh_excl_taxes": 0.0685,
+      "gas_eur_gj_incl_taxes": 10.86,
+      "gas_eur_gj_excl_taxes": 9.05
+    },
+    {
+      "period": "2009-S1",
+      "year": 2009,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0823,
+      "electricity_eur_kwh_excl_taxes": 0.0685,
+      "gas_eur_gj_incl_taxes": 13.1404,
+      "gas_eur_gj_excl_taxes": 10.9469
+    },
+    {
+      "period": "2009-S2",
+      "year": 2009,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0818,
+      "electricity_eur_kwh_excl_taxes": 0.0685,
+      "gas_eur_gj_incl_taxes": 9.6687,
+      "gas_eur_gj_excl_taxes": 8.0581
+    },
+    {
+      "period": "2010-S1",
+      "year": 2010,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0813,
+      "electricity_eur_kwh_excl_taxes": 0.0675,
+      "gas_eur_gj_incl_taxes": 10.2107,
+      "gas_eur_gj_excl_taxes": 8.508
+    },
+    {
+      "period": "2010-S2",
+      "year": 2010,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.083,
+      "electricity_eur_kwh_excl_taxes": 0.0692,
+      "gas_eur_gj_incl_taxes": 11.9781,
+      "gas_eur_gj_excl_taxes": 9.9817
+    },
+    {
+      "period": "2011-S1",
+      "year": 2011,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0826,
+      "electricity_eur_kwh_excl_taxes": 0.0688,
+      "gas_eur_gj_incl_taxes": 11.944,
+      "gas_eur_gj_excl_taxes": 9.955
+    },
+    {
+      "period": "2011-S2",
+      "year": 2011,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0874,
+      "electricity_eur_kwh_excl_taxes": 0.0727,
+      "gas_eur_gj_incl_taxes": 13.1046,
+      "gas_eur_gj_excl_taxes": 10.9214
+    },
+    {
+      "period": "2012-S1",
+      "year": 2012,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0846,
+      "electricity_eur_kwh_excl_taxes": 0.0706,
+      "gas_eur_gj_incl_taxes": 13.7233,
+      "gas_eur_gj_excl_taxes": 11.4378
+    },
+    {
+      "period": "2012-S2",
+      "year": 2012,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0955,
+      "electricity_eur_kwh_excl_taxes": 0.0796,
+      "gas_eur_gj_incl_taxes": 15.4413,
+      "gas_eur_gj_excl_taxes": 12.8694
+    },
+    {
+      "period": "2013-S1",
+      "year": 2013,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0924,
+      "electricity_eur_kwh_excl_taxes": 0.0771,
+      "gas_eur_gj_incl_taxes": 14.2397,
+      "gas_eur_gj_excl_taxes": 11.8673
+    },
+    {
+      "period": "2013-S2",
+      "year": 2013,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0882,
+      "electricity_eur_kwh_excl_taxes": 0.0735,
+      "gas_eur_gj_incl_taxes": 14.3931,
+      "gas_eur_gj_excl_taxes": 11.9951
+    },
+    {
+      "period": "2014-S1",
+      "year": 2014,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0832,
+      "electricity_eur_kwh_excl_taxes": 0.0689,
+      "gas_eur_gj_incl_taxes": 13.6261,
+      "gas_eur_gj_excl_taxes": 11.356
+    },
+    {
+      "period": "2014-S2",
+      "year": 2014,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0895,
+      "electricity_eur_kwh_excl_taxes": 0.0746,
+      "gas_eur_gj_incl_taxes": 13.4421,
+      "gas_eur_gj_excl_taxes": 11.2026
+    },
+    {
+      "period": "2015-S1",
+      "year": 2015,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0942,
+      "electricity_eur_kwh_excl_taxes": 0.0785,
+      "gas_eur_gj_incl_taxes": 13.258,
+      "gas_eur_gj_excl_taxes": 11.0492
+    },
+    {
+      "period": "2015-S2",
+      "year": 2015,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0957,
+      "electricity_eur_kwh_excl_taxes": 0.0798,
+      "gas_eur_gj_incl_taxes": 10.86,
+      "gas_eur_gj_excl_taxes": 9.05
+    },
+    {
+      "period": "2016-S1",
+      "year": 2016,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0956,
+      "electricity_eur_kwh_excl_taxes": 0.0797,
+      "gas_eur_gj_incl_taxes": 10.226,
+      "gas_eur_gj_excl_taxes": 8.5183
+    },
+    {
+      "period": "2016-S2",
+      "year": 2016,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0938,
+      "electricity_eur_kwh_excl_taxes": 0.0781,
+      "gas_eur_gj_incl_taxes": 8.6512,
+      "gas_eur_gj_excl_taxes": 7.2093
+    },
+    {
+      "period": "2017-S1",
+      "year": 2017,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0955,
+      "electricity_eur_kwh_excl_taxes": 0.0796,
+      "gas_eur_gj_incl_taxes": 9.1778,
+      "gas_eur_gj_excl_taxes": 7.649
+    },
+    {
+      "period": "2017-S2",
+      "year": 2017,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0983,
+      "electricity_eur_kwh_excl_taxes": 0.0819,
+      "gas_eur_gj_incl_taxes": 10.421,
+      "gas_eur_gj_excl_taxes": 8.6884
+    },
+    {
+      "period": "2018-S1",
+      "year": 2018,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0979,
+      "electricity_eur_kwh_excl_taxes": 0.0816,
+      "gas_eur_gj_incl_taxes": 10.5356,
+      "gas_eur_gj_excl_taxes": 8.7797
+    },
+    {
+      "period": "2018-S2",
+      "year": 2018,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.1005,
+      "electricity_eur_kwh_excl_taxes": 0.0838,
+      "gas_eur_gj_incl_taxes": 12.1462,
+      "gas_eur_gj_excl_taxes": 10.1218
+    },
+    {
+      "period": "2019-S1",
+      "year": 2019,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0997,
+      "electricity_eur_kwh_excl_taxes": 0.0831,
+      "gas_eur_gj_incl_taxes": 12.4631,
+      "gas_eur_gj_excl_taxes": 10.3861
+    },
+    {
+      "period": "2019-S2",
+      "year": 2019,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0958,
+      "electricity_eur_kwh_excl_taxes": 0.0798,
+      "gas_eur_gj_incl_taxes": 12.2712,
+      "gas_eur_gj_excl_taxes": 10.226
+    },
+    {
+      "period": "2020-S1",
+      "year": 2020,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.0997,
+      "electricity_eur_kwh_excl_taxes": 0.0831,
+      "gas_eur_gj_incl_taxes": 11.011,
+      "gas_eur_gj_excl_taxes": 9.1759
+    },
+    {
+      "period": "2020-S2",
+      "year": 2020,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.0982,
+      "electricity_eur_kwh_excl_taxes": 0.0818,
+      "gas_eur_gj_incl_taxes": 9.6658,
+      "gas_eur_gj_excl_taxes": 8.0549
+    },
+    {
+      "period": "2021-S1",
+      "year": 2021,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.1024,
+      "electricity_eur_kwh_excl_taxes": 0.0853,
+      "gas_eur_gj_incl_taxes": 10.2154,
+      "gas_eur_gj_excl_taxes": 8.5128
+    },
+    {
+      "period": "2021-S2",
+      "year": 2021,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.1091,
+      "electricity_eur_kwh_excl_taxes": 0.0909,
+      "gas_eur_gj_incl_taxes": 19.6549,
+      "gas_eur_gj_excl_taxes": 17.7411
+    },
+    {
+      "period": "2022-S1",
+      "year": 2022,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.1093,
+      "electricity_eur_kwh_excl_taxes": 0.0911,
+      "gas_eur_gj_incl_taxes": 21.211,
+      "gas_eur_gj_excl_taxes": 22.1705
+    },
+    {
+      "period": "2022-S2",
+      "year": 2022,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.1147,
+      "electricity_eur_kwh_excl_taxes": 0.0956,
+      "gas_eur_gj_incl_taxes": 32.5875,
+      "gas_eur_gj_excl_taxes": 29.425
+    },
+    {
+      "period": "2023-S1",
+      "year": 2023,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.1138,
+      "electricity_eur_kwh_excl_taxes": 0.0948,
+      "gas_eur_gj_incl_taxes": 24.4176,
+      "gas_eur_gj_excl_taxes": 21.9167
+    },
+    {
+      "period": "2023-S2",
+      "year": 2023,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.1192,
+      "electricity_eur_kwh_excl_taxes": 0.0993,
+      "gas_eur_gj_incl_taxes": 19.5192,
+      "gas_eur_gj_excl_taxes": 16.2657
+    },
+    {
+      "period": "2024-S1",
+      "year": 2024,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.1187,
+      "electricity_eur_kwh_excl_taxes": 0.0989,
+      "gas_eur_gj_incl_taxes": 17.1954,
+      "gas_eur_gj_excl_taxes": 14.3293
+    },
+    {
+      "period": "2024-S2",
+      "year": 2024,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.1217,
+      "electricity_eur_kwh_excl_taxes": 0.1014,
+      "gas_eur_gj_incl_taxes": 18.0292,
+      "gas_eur_gj_excl_taxes": 15.0243
+    },
+    {
+      "period": "2025-S1",
+      "year": 2025,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.13,
+      "electricity_eur_kwh_excl_taxes": 0.1083,
+      "gas_eur_gj_incl_taxes": 21.2425,
+      "gas_eur_gj_excl_taxes": 17.7019
+    },
+    {
+      "period": "2025-S2",
+      "year": 2025,
+      "half": "S2",
+      "electricity_eur_kwh_incl_taxes": 0.1355,
+      "electricity_eur_kwh_excl_taxes": 0.1129,
+      "gas_eur_gj_incl_taxes": 18.0064,
+      "gas_eur_gj_excl_taxes": 15.0051
+    },
+    {
+      "period": "2026-S1",
+      "year": 2026,
+      "half": "S1",
+      "electricity_eur_kwh_incl_taxes": 0.1341,
+      "electricity_eur_kwh_excl_taxes": 0.1117,
+      "gas_eur_gj_incl_taxes": 18.1601,
+      "gas_eur_gj_excl_taxes": 15.1338
+    }
+  ],
+  "meta": {
+    "title": "Цени на електроенергията и природния газ за домакинствата в България по полугодия - Free Download",
+    "description": "Цени на електроенергията (евро/kWh, потребление 2500–5000 kWh годишно) и природния газ (евро/GJ, 20–200 GJ годишно) за домакинствата в България с и без данъци, по полугодия от 2007 г., по данни на Евростат. Contains 38 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Цени на електроенергията и природния газ за домакинствата в България по полугодия | ListBase",
+    "seo_description": "Download Цени на електроенергията и природния газ за домакинствата в България по полугодия — 38 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 38 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table"
+    ]
+  }
+}

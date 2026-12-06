@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-06T02:18:39.504Z",
-  "total_datasets": 565,
-  "total_records": 200520,
+  "generated": "2026-12-06T02:18:51.384Z",
+  "total_datasets": 566,
+  "total_records": 200558,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1045,6 +1045,34 @@
         "xlsx": {
           "name": "bg-sredna-godishna-zaplata-po-oblasti_BG.xlsx",
           "size": 8310
+        }
+      }
+    },
+    {
+      "id": "bg-tseni-na-tok-i-gaz-za-domakinstvata",
+      "name": "Цени на електроенергията и природния газ за домакинствата в България по полугодия",
+      "category": "economy",
+      "record_count": 38,
+      "columns": [
+        "period",
+        "year",
+        "half",
+        "electricity_eur_kwh_incl_taxes",
+        "electricity_eur_kwh_excl_taxes",
+        "gas_eur_gj_incl_taxes",
+        "gas_eur_gj_excl_taxes"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+      "updated": "2026-12",
+      "size": 12699,
+      "files": {
+        "csv": {
+          "name": "bg-tseni-na-tok-i-gaz-za-domakinstvata_BG.csv",
+          "size": 2374
+        },
+        "xlsx": {
+          "name": "bg-tseni-na-tok-i-gaz-za-domakinstvata_BG.xlsx",
+          "size": 8514
         }
       }
     },
