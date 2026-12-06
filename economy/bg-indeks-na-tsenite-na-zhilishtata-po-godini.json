@@ -1,0 +1,191 @@
+{
+  "id": "bg-indeks-na-tsenite-na-zhilishtata-po-godini",
+  "name": "Индекс на цените на жилищата в България по години (2015 = 100)",
+  "title": "Индекс на цените на жилищата в България по години (2015 = 100)",
+  "description": "Годишен индекс на цените на жилищата в България — общо, нови и съществуващи жилища (2015 = 100), и годишно изменение в %, по данни на Евростат.",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_index_2015_100",
+      "label": "Total Index 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "new_dwellings_index_2015_100",
+      "label": "New Dwellings Index 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "existing_dwellings_index_2015_100",
+      "label": "Existing Dwellings Index 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "annual_change_pct",
+      "label": "Annual Change Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2006,
+      "total_index_2015_100": 91.86,
+      "new_dwellings_index_2015_100": 77.09,
+      "existing_dwellings_index_2015_100": 95.15,
+      "annual_change_pct": 14.7
+    },
+    {
+      "year": 2007,
+      "total_index_2015_100": 118.42,
+      "new_dwellings_index_2015_100": 99.39,
+      "existing_dwellings_index_2015_100": 122.66,
+      "annual_change_pct": 28.9
+    },
+    {
+      "year": 2008,
+      "total_index_2015_100": 147.97,
+      "new_dwellings_index_2015_100": 124.19,
+      "existing_dwellings_index_2015_100": 153.27,
+      "annual_change_pct": 25
+    },
+    {
+      "year": 2009,
+      "total_index_2015_100": 117.79,
+      "new_dwellings_index_2015_100": 109.57,
+      "existing_dwellings_index_2015_100": 120.53,
+      "annual_change_pct": -20.4
+    },
+    {
+      "year": 2010,
+      "total_index_2015_100": 105.81,
+      "new_dwellings_index_2015_100": 97.86,
+      "existing_dwellings_index_2015_100": 108.35,
+      "annual_change_pct": -10.2
+    },
+    {
+      "year": 2011,
+      "total_index_2015_100": 99.98,
+      "new_dwellings_index_2015_100": 96.85,
+      "existing_dwellings_index_2015_100": 101.78,
+      "annual_change_pct": -5.5
+    },
+    {
+      "year": 2012,
+      "total_index_2015_100": 98.07,
+      "new_dwellings_index_2015_100": 96.58,
+      "existing_dwellings_index_2015_100": 99.08,
+      "annual_change_pct": -1.9
+    },
+    {
+      "year": 2013,
+      "total_index_2015_100": 95.92,
+      "new_dwellings_index_2015_100": 93.94,
+      "existing_dwellings_index_2015_100": 97.3,
+      "annual_change_pct": -2.2
+    },
+    {
+      "year": 2014,
+      "total_index_2015_100": 97.29,
+      "new_dwellings_index_2015_100": 96.62,
+      "existing_dwellings_index_2015_100": 97.76,
+      "annual_change_pct": 1.4
+    },
+    {
+      "year": 2015,
+      "total_index_2015_100": 100,
+      "new_dwellings_index_2015_100": 100,
+      "existing_dwellings_index_2015_100": 100,
+      "annual_change_pct": 2.8
+    },
+    {
+      "year": 2016,
+      "total_index_2015_100": 107.02,
+      "new_dwellings_index_2015_100": 106.41,
+      "existing_dwellings_index_2015_100": 107.34,
+      "annual_change_pct": 7
+    },
+    {
+      "year": 2017,
+      "total_index_2015_100": 116.3,
+      "new_dwellings_index_2015_100": 113.54,
+      "existing_dwellings_index_2015_100": 117.77,
+      "annual_change_pct": 8.7
+    },
+    {
+      "year": 2018,
+      "total_index_2015_100": 123.96,
+      "new_dwellings_index_2015_100": 120.04,
+      "existing_dwellings_index_2015_100": 126.07,
+      "annual_change_pct": 6.6
+    },
+    {
+      "year": 2019,
+      "total_index_2015_100": 131.42,
+      "new_dwellings_index_2015_100": 130.19,
+      "existing_dwellings_index_2015_100": 132.11,
+      "annual_change_pct": 6
+    },
+    {
+      "year": 2020,
+      "total_index_2015_100": 137.41,
+      "new_dwellings_index_2015_100": 133,
+      "existing_dwellings_index_2015_100": 140.01,
+      "annual_change_pct": 4.6
+    },
+    {
+      "year": 2021,
+      "total_index_2015_100": 149.33,
+      "new_dwellings_index_2015_100": 143.27,
+      "existing_dwellings_index_2015_100": 152.94,
+      "annual_change_pct": 8.7
+    },
+    {
+      "year": 2022,
+      "total_index_2015_100": 169.92,
+      "new_dwellings_index_2015_100": 158.81,
+      "existing_dwellings_index_2015_100": 176.79,
+      "annual_change_pct": 13.8
+    },
+    {
+      "year": 2023,
+      "total_index_2015_100": 186.67,
+      "new_dwellings_index_2015_100": 172.52,
+      "existing_dwellings_index_2015_100": 195.51,
+      "annual_change_pct": 9.9
+    },
+    {
+      "year": 2024,
+      "total_index_2015_100": 217.47,
+      "new_dwellings_index_2015_100": 203.22,
+      "existing_dwellings_index_2015_100": 226.26,
+      "annual_change_pct": 16.5
+    },
+    {
+      "year": 2025,
+      "total_index_2015_100": 249.23,
+      "new_dwellings_index_2015_100": 227.6,
+      "existing_dwellings_index_2015_100": 263.26,
+      "annual_change_pct": 14.6
+    }
+  ],
+  "meta": {
+    "title": "Индекс на цените на жилищата в България по години (2015 = 100) - Free Download",
+    "description": "Годишен индекс на цените на жилищата в България — общо, нови и съществуващи жилища (2015 = 100), и годишно изменение в %, по данни на Евростат. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Индекс на цените на жилищата в България по години (2015 = 100) | ListBase",
+    "seo_description": "Download Индекс на цените на жилищата в България по години (2015 = 100) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table"
+    ]
+  }
+}

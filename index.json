@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-06T02:18:16.799Z",
-  "total_datasets": 563,
-  "total_records": 200474,
+  "generated": "2026-12-06T02:18:27.735Z",
+  "total_datasets": 564,
+  "total_records": 200494,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -889,6 +889,32 @@
         "xlsx": {
           "name": "bg-bvp-po-oblasti-2024_BG.xlsx",
           "size": 9408
+        }
+      }
+    },
+    {
+      "id": "bg-indeks-na-tsenite-na-zhilishtata-po-godini",
+      "name": "Индекс на цените на жилищата в България по години (2015 = 100)",
+      "category": "economy",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "total_index_2015_100",
+        "new_dwellings_index_2015_100",
+        "existing_dwellings_index_2015_100",
+        "annual_change_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+      "updated": "2026-12",
+      "size": 6408,
+      "files": {
+        "csv": {
+          "name": "bg-indeks-na-tsenite-na-zhilishtata-po-godini_BG.csv",
+          "size": 895
+        },
+        "xlsx": {
+          "name": "bg-indeks-na-tsenite-na-zhilishtata-po-godini_BG.xlsx",
+          "size": 7423
         }
       }
     },
