@@ -1,0 +1,198 @@
+{
+  "id": "bg-dyal-na-vazobnovyaemata-energiya-po-godini",
+  "name": "Дял на енергията от възобновяеми източници в България по години (2004–2024)",
+  "title": "Дял на енергията от възобновяеми източници в България по години (2004–2024)",
+  "description": "Дял (%) на енергията от възобновяеми източници в брутното крайно потребление на енергия в България — общо и в транспорта, електроенергията и отоплението и охлаждането, по данни на Евростат.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "renewable_share_gross_final_consumption_pct",
+      "label": "Renewable Share Gross Final Consumption Pct",
+      "type": "number"
+    },
+    {
+      "key": "transport_pct",
+      "label": "Transport Pct",
+      "type": "number"
+    },
+    {
+      "key": "electricity_pct",
+      "label": "Electricity Pct",
+      "type": "number"
+    },
+    {
+      "key": "heating_cooling_pct",
+      "label": "Heating Cooling Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2004,
+      "renewable_share_gross_final_consumption_pct": 9.23,
+      "transport_pct": 0.97,
+      "electricity_pct": 8.36,
+      "heating_cooling_pct": 14.06
+    },
+    {
+      "year": 2005,
+      "renewable_share_gross_final_consumption_pct": 9.17,
+      "transport_pct": 0.88,
+      "electricity_pct": 8.67,
+      "heating_cooling_pct": 14.26
+    },
+    {
+      "year": 2006,
+      "renewable_share_gross_final_consumption_pct": 9.41,
+      "transport_pct": 1.05,
+      "electricity_pct": 8.73,
+      "heating_cooling_pct": 14.79
+    },
+    {
+      "year": 2007,
+      "renewable_share_gross_final_consumption_pct": 9.1,
+      "transport_pct": 0.96,
+      "electricity_pct": 8.9,
+      "heating_cooling_pct": 13.86
+    },
+    {
+      "year": 2008,
+      "renewable_share_gross_final_consumption_pct": 10.35,
+      "transport_pct": 0.94,
+      "electricity_pct": 9.54,
+      "heating_cooling_pct": 17.26
+    },
+    {
+      "year": 2009,
+      "renewable_share_gross_final_consumption_pct": 12.01,
+      "transport_pct": 1.09,
+      "electricity_pct": 10.91,
+      "heating_cooling_pct": 21.64
+    },
+    {
+      "year": 2010,
+      "renewable_share_gross_final_consumption_pct": 13.93,
+      "transport_pct": 1.5,
+      "electricity_pct": 12.36,
+      "heating_cooling_pct": 24.33
+    },
+    {
+      "year": 2011,
+      "renewable_share_gross_final_consumption_pct": 14.15,
+      "transport_pct": 0.9,
+      "electricity_pct": 12.62,
+      "heating_cooling_pct": 24.77
+    },
+    {
+      "year": 2012,
+      "renewable_share_gross_final_consumption_pct": 15.84,
+      "transport_pct": 0.65,
+      "electricity_pct": 15.82,
+      "heating_cooling_pct": 27.24
+    },
+    {
+      "year": 2013,
+      "renewable_share_gross_final_consumption_pct": 18.9,
+      "transport_pct": 5.89,
+      "electricity_pct": 18.68,
+      "heating_cooling_pct": 29.23
+    },
+    {
+      "year": 2014,
+      "renewable_share_gross_final_consumption_pct": 18.05,
+      "transport_pct": 5.74,
+      "electricity_pct": 18.69,
+      "heating_cooling_pct": 28.52
+    },
+    {
+      "year": 2015,
+      "renewable_share_gross_final_consumption_pct": 18.26,
+      "transport_pct": 6.49,
+      "electricity_pct": 18.98,
+      "heating_cooling_pct": 28.9
+    },
+    {
+      "year": 2016,
+      "renewable_share_gross_final_consumption_pct": 18.76,
+      "transport_pct": 7.2,
+      "electricity_pct": 19.15,
+      "heating_cooling_pct": 29.99
+    },
+    {
+      "year": 2017,
+      "renewable_share_gross_final_consumption_pct": 18.7,
+      "transport_pct": 7.27,
+      "electricity_pct": 19.02,
+      "heating_cooling_pct": 29.85
+    },
+    {
+      "year": 2018,
+      "renewable_share_gross_final_consumption_pct": 20.58,
+      "transport_pct": 8.08,
+      "electricity_pct": 22.36,
+      "heating_cooling_pct": 33.25
+    },
+    {
+      "year": 2019,
+      "renewable_share_gross_final_consumption_pct": 21.55,
+      "transport_pct": 7.89,
+      "electricity_pct": 23.51,
+      "heating_cooling_pct": 35.42
+    },
+    {
+      "year": 2020,
+      "renewable_share_gross_final_consumption_pct": 23.32,
+      "transport_pct": 9.1,
+      "electricity_pct": 23.59,
+      "heating_cooling_pct": 37.18
+    },
+    {
+      "year": 2021,
+      "renewable_share_gross_final_consumption_pct": 19.39,
+      "transport_pct": 7.61,
+      "electricity_pct": 21.41,
+      "heating_cooling_pct": 29.86
+    },
+    {
+      "year": 2022,
+      "renewable_share_gross_final_consumption_pct": 19.08,
+      "transport_pct": 7.66,
+      "electricity_pct": 20.36,
+      "heating_cooling_pct": 31.48
+    },
+    {
+      "year": 2023,
+      "renewable_share_gross_final_consumption_pct": 23.15,
+      "transport_pct": 8.09,
+      "electricity_pct": 29.7,
+      "heating_cooling_pct": 36.06
+    },
+    {
+      "year": 2024,
+      "renewable_share_gross_final_consumption_pct": 23.21,
+      "transport_pct": 8.2,
+      "electricity_pct": 33.84,
+      "heating_cooling_pct": 34.19
+    }
+  ],
+  "meta": {
+    "title": "Дял на енергията от възобновяеми източници в България по години (2004–2024) - Free Download",
+    "description": "Дял (%) на енергията от възобновяеми източници в брутното крайно потребление на енергия в България — общо и в транспорта, електроенергията и отоплението и охлаждането, по данни на Евростат. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Дял на енергията от възобновяеми източници в България по години (2004–2024) | ListBase",
+    "seo_description": "Download Дял на енергията от възобновяеми източници в България по години (2004–2024) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table"
+    ]
+  }
+}

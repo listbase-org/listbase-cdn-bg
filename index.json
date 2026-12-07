@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-06T02:18:51.384Z",
-  "total_datasets": 566,
-  "total_records": 200558,
+  "generated": "2026-12-07T02:16:19.023Z",
+  "total_datasets": 567,
+  "total_records": 200579,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2485,6 +2485,32 @@
         "xlsx": {
           "name": "bg-chervena-kniga-vidove_BG.xlsx",
           "size": 47569
+        }
+      }
+    },
+    {
+      "id": "bg-dyal-na-vazobnovyaemata-energiya-po-godini",
+      "name": "Дял на енергията от възобновяеми източници в България по години (2004–2024)",
+      "category": "environment",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "renewable_share_gross_final_consumption_pct",
+        "transport_pct",
+        "electricity_pct",
+        "heating_cooling_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+      "updated": "2026-12",
+      "size": 6731,
+      "files": {
+        "csv": {
+          "name": "bg-dyal-na-vazobnovyaemata-energiya-po-godini_BG.csv",
+          "size": 889
+        },
+        "xlsx": {
+          "name": "bg-dyal-na-vazobnovyaemata-energiya-po-godini_BG.xlsx",
+          "size": 7458
         }
       }
     },
