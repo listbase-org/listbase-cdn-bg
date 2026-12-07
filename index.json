@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-07T02:16:31.201Z",
-  "total_datasets": 568,
-  "total_records": 200592,
+  "generated": "2026-12-07T02:16:43.431Z",
+  "total_datasets": 569,
+  "total_records": 200609,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 75
+      "dataset_count": 76
     },
     {
       "id": "units",
@@ -17716,6 +17716,36 @@
         "xlsx": {
           "name": "bg-yambol-zhelezopatni-gari_BG.xlsx",
           "size": 9571
+        }
+      }
+    },
+    {
+      "id": "bg-zaginali-pri-patnotransportni-proizshestviya-po-godini",
+      "name": "Загинали при пътнотранспортни произшествия в България по години (2008–2024)",
+      "category": "transport",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "deaths_total",
+        "deaths_per_100k_inhabitants",
+        "on_motorways",
+        "on_urban_roads",
+        "on_rural_roads",
+        "drivers_killed",
+        "passengers_killed",
+        "pedestrians_killed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+      "updated": "2026-12",
+      "size": 7967,
+      "files": {
+        "csv": {
+          "name": "bg-zaginali-pri-patnotransportni-proizshestviya-po-godini_BG.csv",
+          "size": 1079
+        },
+        "xlsx": {
+          "name": "bg-zaginali-pri-patnotransportni-proizshestviya-po-godini_BG.xlsx",
+          "size": 7656
         }
       }
     },

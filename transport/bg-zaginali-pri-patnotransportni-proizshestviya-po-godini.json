@@ -1,0 +1,258 @@
+{
+  "id": "bg-zaginali-pri-patnotransportni-proizshestviya-po-godini",
+  "name": "Загинали при пътнотранспортни произшествия в България по години (2008–2024)",
+  "title": "Загинали при пътнотранспортни произшествия в България по години (2008–2024)",
+  "description": "Брой загинали на пътя в България по години — общо и на 100 000 души население, по вид път (автомагистрали, градски и извънградски пътища) и по категория участник (водачи, пътници, пешеходци), по данни на Евростат.",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "deaths_total",
+      "label": "Deaths Total",
+      "type": "number"
+    },
+    {
+      "key": "deaths_per_100k_inhabitants",
+      "label": "Deaths Per 100k Inhabitants",
+      "type": "number"
+    },
+    {
+      "key": "on_motorways",
+      "label": "On Motorways",
+      "type": "number"
+    },
+    {
+      "key": "on_urban_roads",
+      "label": "On Urban Roads",
+      "type": "number"
+    },
+    {
+      "key": "on_rural_roads",
+      "label": "On Rural Roads",
+      "type": "number"
+    },
+    {
+      "key": "drivers_killed",
+      "label": "Drivers Killed",
+      "type": "number"
+    },
+    {
+      "key": "passengers_killed",
+      "label": "Passengers Killed",
+      "type": "number"
+    },
+    {
+      "key": "pedestrians_killed",
+      "label": "Pedestrians Killed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2008,
+      "deaths_total": 1061,
+      "deaths_per_100k_inhabitants": 14.2,
+      "on_motorways": 38,
+      "on_urban_roads": 447,
+      "on_rural_roads": 576,
+      "drivers_killed": 475,
+      "passengers_killed": 308,
+      "pedestrians_killed": 278
+    },
+    {
+      "year": 2009,
+      "deaths_total": 901,
+      "deaths_per_100k_inhabitants": 12.1,
+      "on_motorways": 36,
+      "on_urban_roads": 312,
+      "on_rural_roads": 553,
+      "drivers_killed": 436,
+      "passengers_killed": 267,
+      "pedestrians_killed": 198
+    },
+    {
+      "year": 2010,
+      "deaths_total": 776,
+      "deaths_per_100k_inhabitants": 10.5,
+      "on_motorways": 37,
+      "on_urban_roads": 312,
+      "on_rural_roads": 427,
+      "drivers_killed": 361,
+      "passengers_killed": 239,
+      "pedestrians_killed": 174
+    },
+    {
+      "year": 2011,
+      "deaths_total": 656,
+      "deaths_per_100k_inhabitants": 8.9,
+      "on_motorways": 36,
+      "on_urban_roads": 235,
+      "on_rural_roads": 385,
+      "drivers_killed": 308,
+      "passengers_killed": 199,
+      "pedestrians_killed": 149
+    },
+    {
+      "year": 2012,
+      "deaths_total": 601,
+      "deaths_per_100k_inhabitants": 8.2,
+      "on_motorways": 20,
+      "on_urban_roads": 233,
+      "on_rural_roads": 348,
+      "drivers_killed": 297,
+      "passengers_killed": 168,
+      "pedestrians_killed": 135
+    },
+    {
+      "year": 2013,
+      "deaths_total": 601,
+      "deaths_per_100k_inhabitants": 8.4,
+      "on_motorways": 20,
+      "on_urban_roads": 227,
+      "on_rural_roads": 354,
+      "drivers_killed": 329,
+      "passengers_killed": 163,
+      "pedestrians_killed": 108
+    },
+    {
+      "year": 2014,
+      "deaths_total": 661,
+      "deaths_per_100k_inhabitants": 9.3,
+      "on_motorways": 39,
+      "on_urban_roads": 251,
+      "on_rural_roads": 371,
+      "drivers_killed": 326,
+      "passengers_killed": 178,
+      "pedestrians_killed": 156
+    },
+    {
+      "year": 2015,
+      "deaths_total": 708,
+      "deaths_per_100k_inhabitants": 10.1,
+      "on_motorways": 60,
+      "on_urban_roads": 269,
+      "on_rural_roads": 379,
+      "drivers_killed": 346,
+      "passengers_killed": 197,
+      "pedestrians_killed": 164
+    },
+    {
+      "year": 2016,
+      "deaths_total": 708,
+      "deaths_per_100k_inhabitants": 10.3,
+      "on_motorways": 42,
+      "on_urban_roads": 238,
+      "on_rural_roads": 428,
+      "drivers_killed": 395,
+      "passengers_killed": 190,
+      "pedestrians_killed": 118
+    },
+    {
+      "year": 2017,
+      "deaths_total": 682,
+      "deaths_per_100k_inhabitants": 10,
+      "on_motorways": 62,
+      "on_urban_roads": 200,
+      "on_rural_roads": 420,
+      "drivers_killed": 341,
+      "passengers_killed": 183,
+      "pedestrians_killed": 157
+    },
+    {
+      "year": 2018,
+      "deaths_total": 610,
+      "deaths_per_100k_inhabitants": 9.1,
+      "on_motorways": 58,
+      "on_urban_roads": 213,
+      "on_rural_roads": 339,
+      "drivers_killed": 315,
+      "passengers_killed": 172,
+      "pedestrians_killed": 123
+    },
+    {
+      "year": 2019,
+      "deaths_total": 628,
+      "deaths_per_100k_inhabitants": 9.5,
+      "on_motorways": 45,
+      "on_urban_roads": 232,
+      "on_rural_roads": 351,
+      "drivers_killed": 332,
+      "passengers_killed": 142,
+      "pedestrians_killed": 154
+    },
+    {
+      "year": 2020,
+      "deaths_total": 463,
+      "deaths_per_100k_inhabitants": 7.1,
+      "on_motorways": 35,
+      "on_urban_roads": 144,
+      "on_rural_roads": 284,
+      "drivers_killed": 250,
+      "passengers_killed": 116,
+      "pedestrians_killed": 94
+    },
+    {
+      "year": 2021,
+      "deaths_total": 561,
+      "deaths_per_100k_inhabitants": 8.6,
+      "on_motorways": 75,
+      "on_urban_roads": 164,
+      "on_rural_roads": 322,
+      "drivers_killed": 295,
+      "passengers_killed": 170,
+      "pedestrians_killed": 94
+    },
+    {
+      "year": 2022,
+      "deaths_total": 531,
+      "deaths_per_100k_inhabitants": 8.2,
+      "on_motorways": 32,
+      "on_urban_roads": 170,
+      "on_rural_roads": 329,
+      "drivers_killed": 291,
+      "passengers_killed": 146,
+      "pedestrians_killed": 94
+    },
+    {
+      "year": 2023,
+      "deaths_total": 525,
+      "deaths_per_100k_inhabitants": 8.1,
+      "on_motorways": 25,
+      "on_urban_roads": 144,
+      "on_rural_roads": 356,
+      "drivers_killed": 282,
+      "passengers_killed": 146,
+      "pedestrians_killed": 97
+    },
+    {
+      "year": 2024,
+      "deaths_total": 478,
+      "deaths_per_100k_inhabitants": 7.4,
+      "on_motorways": 32,
+      "on_urban_roads": 150,
+      "on_rural_roads": 296,
+      "drivers_killed": 273,
+      "passengers_killed": 94,
+      "pedestrians_killed": 111
+    }
+  ],
+  "meta": {
+    "title": "Загинали при пътнотранспортни произшествия в България по години (2008–2024) - Free Download",
+    "description": "Брой загинали на пътя в България по години — общо и на 100 000 души население, по вид път (автомагистрали, градски и извънградски пътища) и по категория участник (водачи, пътници, пешеходци), по данни на Евростат. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Загинали при пътнотранспортни произшествия в България по години (2008–2024) | ListBase",
+    "seo_description": "Download Загинали при пътнотранспортни произшествия в България по години (2008–2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table"
+    ]
+  }
+}
