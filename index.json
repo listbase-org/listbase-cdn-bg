@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-07T02:16:19.023Z",
-  "total_datasets": 567,
-  "total_records": 200579,
+  "generated": "2026-12-07T02:16:31.201Z",
+  "total_datasets": 568,
+  "total_records": 200592,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 33
+      "dataset_count": 34
     },
     {
       "id": "entertainment",
@@ -1934,6 +1934,40 @@
         "xlsx": {
           "name": "bg-stara-zagora-uchilishta-registar_BG.xlsx",
           "size": 18394
+        }
+      }
+    },
+    {
+      "id": "bg-studenti-po-oblasti-na-obrazovanie-po-godini",
+      "name": "Студенти във висшето образование в България по области на образование (2013–2025)",
+      "category": "education",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "students_total",
+        "female_students",
+        "education",
+        "arts_humanities",
+        "social_sciences_journalism_information",
+        "business_administration_law",
+        "natural_sciences_mathematics_statistics",
+        "ict",
+        "engineering_manufacturing_construction",
+        "agriculture_forestry_fisheries_veterinary",
+        "health_welfare",
+        "services"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt03/default/table",
+      "updated": "2026-12",
+      "size": 10545,
+      "files": {
+        "csv": {
+          "name": "bg-studenti-po-oblasti-na-obrazovanie-po-godini_BG.csv",
+          "size": 1642
+        },
+        "xlsx": {
+          "name": "bg-studenti-po-oblasti-na-obrazovanie-po-godini_BG.xlsx",
+          "size": 8108
         }
       }
     },
