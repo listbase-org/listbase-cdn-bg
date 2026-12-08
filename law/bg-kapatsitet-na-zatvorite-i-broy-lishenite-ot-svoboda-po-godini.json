@@ -1,0 +1,114 @@
+{
+  "id": "bg-kapatsitet-na-zatvorite-i-broy-lishenite-ot-svoboda-po-godini",
+  "name": "Капацитет на затворите и брой лишени от свобода в България (2016–2024)",
+  "title": "Капацитет на затворите и брой лишени от свобода в България (2016–2024)",
+  "description": "Официален капацитет на местата за лишаване от свобода, действителен брой задържани лица (обвиняеми и осъдени), брой на 100 000 души население и запълненост на затворите (%) в България по години, по данни на Евростат.",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "official_capacity",
+      "label": "Official Capacity",
+      "type": "number"
+    },
+    {
+      "key": "prisoners",
+      "label": "Prisoners",
+      "type": "number"
+    },
+    {
+      "key": "prisoners_per_100k",
+      "label": "Prisoners Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "occupancy_pct",
+      "label": "Occupancy Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2016,
+      "official_capacity": 8491,
+      "prisoners": 7345,
+      "prisoners_per_100k": 102.7,
+      "occupancy_pct": 86.5
+    },
+    {
+      "year": 2017,
+      "official_capacity": 8491,
+      "prisoners": 6988,
+      "prisoners_per_100k": 98.4,
+      "occupancy_pct": 82.3
+    },
+    {
+      "year": 2018,
+      "official_capacity": 8241,
+      "prisoners": 6651,
+      "prisoners_per_100k": 94.3,
+      "occupancy_pct": 80.7
+    },
+    {
+      "year": 2019,
+      "official_capacity": 8105,
+      "prisoners": 6448,
+      "prisoners_per_100k": 92.1,
+      "occupancy_pct": 79.6
+    },
+    {
+      "year": 2020,
+      "official_capacity": 8161,
+      "prisoners": 6251,
+      "prisoners_per_100k": 89.9,
+      "occupancy_pct": 76.6
+    },
+    {
+      "year": 2021,
+      "official_capacity": 8105,
+      "prisoners": 5873,
+      "prisoners_per_100k": 84.9,
+      "occupancy_pct": 72.5
+    },
+    {
+      "year": 2022,
+      "official_capacity": 8161,
+      "prisoners": 5577,
+      "prisoners_per_100k": 81.5,
+      "occupancy_pct": 68.3
+    },
+    {
+      "year": 2023,
+      "official_capacity": 8161,
+      "prisoners": 5526,
+      "prisoners_per_100k": 85.7,
+      "occupancy_pct": 67.7
+    },
+    {
+      "year": 2024,
+      "official_capacity": 8040,
+      "prisoners": 5440,
+      "prisoners_per_100k": 84.4,
+      "occupancy_pct": 67.7
+    }
+  ],
+  "meta": {
+    "title": "Капацитет на затворите и брой лишени от свобода в България (2016–2024) - Free Download",
+    "description": "Официален капацитет на местата за лишаване от свобода, действителен брой задържани лица (обвиняеми и осъдени), брой на 100 000 души население и запълненост на затворите (%) в България по години, по данни на Евростат. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Капацитет на затворите и брой лишени от свобода в България (2016–2024) | ListBase",
+    "seo_description": "Download Капацитет на затворите и брой лишени от свобода в България (2016–2024) — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table"
+    ]
+  }
+}

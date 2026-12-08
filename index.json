@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-08T02:09:49.484Z",
-  "total_datasets": 572,
-  "total_records": 200982,
+  "generated": "2026-12-08T02:23:41.012Z",
+  "total_datasets": 573,
+  "total_records": 200991,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -6440,6 +6440,32 @@
         "xlsx": {
           "name": "bg-glavni-prokurori_BG.xlsx",
           "size": 7870
+        }
+      }
+    },
+    {
+      "id": "bg-kapatsitet-na-zatvorite-i-broy-lishenite-ot-svoboda-po-godini",
+      "name": "Капацитет на затворите и брой лишени от свобода в България (2016–2024)",
+      "category": "law",
+      "record_count": 9,
+      "columns": [
+        "year",
+        "official_capacity",
+        "prisoners",
+        "prisoners_per_100k",
+        "occupancy_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+      "updated": "2026-12",
+      "size": 4135,
+      "files": {
+        "csv": {
+          "name": "bg-kapatsitet-na-zatvorite-i-broy-lishenite-ot-svoboda-po-godini_BG.csv",
+          "size": 394
+        },
+        "xlsx": {
+          "name": "bg-kapatsitet-na-zatvorite-i-broy-lishenite-ot-svoboda-po-godini_BG.xlsx",
+          "size": 7031
         }
       }
     },
