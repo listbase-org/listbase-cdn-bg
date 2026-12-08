@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-08T02:09:37.274Z",
-  "total_datasets": 571,
-  "total_records": 200962,
+  "generated": "2026-12-08T02:09:49.484Z",
+  "total_datasets": 572,
+  "total_records": 200982,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "finance",
@@ -2775,6 +2775,39 @@
         "xlsx": {
           "name": "bg-nay-starite-darveta_BG.xlsx",
           "size": 7822
+        }
+      }
+    },
+    {
+      "id": "bg-proizvodstvo-na-elektroenergiya-po-iztochnitsi-po-godini",
+      "name": "Брутно производство на електроенергия в България по източници (2005–2024)",
+      "category": "environment",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "total_gwh",
+        "solid_fossil_fuels_gwh",
+        "natural_gas_gwh",
+        "oil_products_gwh",
+        "nuclear_gwh",
+        "hydro_gwh",
+        "wind_gwh",
+        "solar_pv_gwh",
+        "bioenergy_gwh",
+        "renewables_total_gwh",
+        "renewables_share_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+      "updated": "2026-12",
+      "size": 11210,
+      "files": {
+        "csv": {
+          "name": "bg-proizvodstvo-na-elektroenergiya-po-iztochnitsi-po-godini_BG.csv",
+          "size": 2118
+        },
+        "xlsx": {
+          "name": "bg-proizvodstvo-na-elektroenergiya-po-iztochnitsi-po-godini_BG.xlsx",
+          "size": 8412
         }
       }
     },

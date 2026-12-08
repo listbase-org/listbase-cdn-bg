@@ -1,0 +1,366 @@
+{
+  "id": "bg-proizvodstvo-na-elektroenergiya-po-iztochnitsi-po-godini",
+  "name": "Брутно производство на електроенергия в България по източници (2005–2024)",
+  "title": "Брутно производство на електроенергия в България по източници (2005–2024)",
+  "description": "Брутно производство на електроенергия в България по години (GWh) — общо и по източници: твърди изкопаеми горива (въглища), природен газ, нефтопродукти, ядрена енергия, водна, вятърна и слънчева енергия, биоенергия, и дял на възобновяемите източници, по данни на Евростат.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_gwh",
+      "label": "Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solid_fossil_fuels_gwh",
+      "label": "Solid Fossil Fuels Gwh",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas_gwh",
+      "label": "Natural Gas Gwh",
+      "type": "number"
+    },
+    {
+      "key": "oil_products_gwh",
+      "label": "Oil Products Gwh",
+      "type": "number"
+    },
+    {
+      "key": "nuclear_gwh",
+      "label": "Nuclear Gwh",
+      "type": "number"
+    },
+    {
+      "key": "hydro_gwh",
+      "label": "Hydro Gwh",
+      "type": "number"
+    },
+    {
+      "key": "wind_gwh",
+      "label": "Wind Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solar_pv_gwh",
+      "label": "Solar Pv Gwh",
+      "type": "number"
+    },
+    {
+      "key": "bioenergy_gwh",
+      "label": "Bioenergy Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_total_gwh",
+      "label": "Renewables Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_share_pct",
+      "label": "Renewables Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "total_gwh": 44364.5,
+      "solid_fossil_fuels_gwh": 18458,
+      "natural_gas_gwh": 1729,
+      "oil_products_gwh": 606,
+      "nuclear_gwh": 18653,
+      "hydro_gwh": 4297.4,
+      "wind_gwh": 4.6,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 0,
+      "renewables_total_gwh": 4302,
+      "renewables_share_pct": 9.7
+    },
+    {
+      "year": 2006,
+      "total_gwh": 45843,
+      "solid_fossil_fuels_gwh": 19083,
+      "natural_gas_gwh": 2159,
+      "oil_products_gwh": 379,
+      "nuclear_gwh": 19493,
+      "hydro_gwh": 4213,
+      "wind_gwh": 20,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 0,
+      "renewables_total_gwh": 4233,
+      "renewables_share_pct": 9.2
+    },
+    {
+      "year": 2007,
+      "total_gwh": 43296.9,
+      "solid_fossil_fuels_gwh": 22368,
+      "natural_gas_gwh": 2336,
+      "oil_products_gwh": 568,
+      "nuclear_gwh": 14643,
+      "hydro_gwh": 2829.8,
+      "wind_gwh": 46.8,
+      "solar_pv_gwh": 0.1,
+      "bioenergy_gwh": 0,
+      "renewables_total_gwh": 2876.7,
+      "renewables_share_pct": 6.6
+    },
+    {
+      "year": 2008,
+      "total_gwh": 45036.2,
+      "solid_fossil_fuels_gwh": 23181,
+      "natural_gas_gwh": 2360,
+      "oil_products_gwh": 277,
+      "nuclear_gwh": 15765,
+      "hydro_gwh": 2792.7,
+      "wind_gwh": 121.8,
+      "solar_pv_gwh": 0.2,
+      "bioenergy_gwh": 15.5,
+      "renewables_total_gwh": 2930.2,
+      "renewables_share_pct": 6.5
+    },
+    {
+      "year": 2009,
+      "total_gwh": 42963.4,
+      "solid_fossil_fuels_gwh": 21103,
+      "natural_gas_gwh": 1961,
+      "oil_products_gwh": 328,
+      "nuclear_gwh": 15256,
+      "hydro_gwh": 3431.7,
+      "wind_gwh": 237,
+      "solar_pv_gwh": 3.3,
+      "bioenergy_gwh": 7.4,
+      "renewables_total_gwh": 3679.4,
+      "renewables_share_pct": 8.6
+    },
+    {
+      "year": 2010,
+      "total_gwh": 46652.6,
+      "solid_fossil_fuels_gwh": 22606,
+      "natural_gas_gwh": 1966.6,
+      "oil_products_gwh": 393,
+      "nuclear_gwh": 15249,
+      "hydro_gwh": 5031.3,
+      "wind_gwh": 681.4,
+      "solar_pv_gwh": 14.9,
+      "bioenergy_gwh": 35.2,
+      "renewables_total_gwh": 5762.8,
+      "renewables_share_pct": 12.4
+    },
+    {
+      "year": 2011,
+      "total_gwh": 50796.6,
+      "solid_fossil_fuels_gwh": 27537,
+      "natural_gas_gwh": 2077,
+      "oil_products_gwh": 137,
+      "nuclear_gwh": 16314,
+      "hydro_gwh": 2871.6,
+      "wind_gwh": 861.1,
+      "solar_pv_gwh": 100.9,
+      "bioenergy_gwh": 55.7,
+      "renewables_total_gwh": 3889.3,
+      "renewables_share_pct": 7.7
+    },
+    {
+      "year": 2012,
+      "total_gwh": 47293.1,
+      "solid_fossil_fuels_gwh": 22876,
+      "natural_gas_gwh": 2356,
+      "oil_products_gwh": 220,
+      "nuclear_gwh": 15785,
+      "hydro_gwh": 3177.6,
+      "wind_gwh": 1220.9,
+      "solar_pv_gwh": 778.7,
+      "bioenergy_gwh": 65.8,
+      "renewables_total_gwh": 5243.1,
+      "renewables_share_pct": 11.1
+    },
+    {
+      "year": 2013,
+      "total_gwh": 43815.9,
+      "solid_fossil_fuels_gwh": 19391.6,
+      "natural_gas_gwh": 2339,
+      "oil_products_gwh": 226,
+      "nuclear_gwh": 14171,
+      "hydro_gwh": 4036.1,
+      "wind_gwh": 1373.5,
+      "solar_pv_gwh": 1392,
+      "bioenergy_gwh": 111.7,
+      "renewables_total_gwh": 6913.4,
+      "renewables_share_pct": 15.8
+    },
+    {
+      "year": 2014,
+      "total_gwh": 47489.6,
+      "solid_fossil_fuels_gwh": 21305,
+      "natural_gas_gwh": 2142,
+      "oil_products_gwh": 211,
+      "nuclear_gwh": 15867,
+      "hydro_gwh": 4601.6,
+      "wind_gwh": 1330.6,
+      "solar_pv_gwh": 1256.7,
+      "bioenergy_gwh": 200.8,
+      "renewables_total_gwh": 7389.6,
+      "renewables_share_pct": 15.6
+    },
+    {
+      "year": 2015,
+      "total_gwh": 49223.9,
+      "solid_fossil_fuels_gwh": 22522,
+      "natural_gas_gwh": 1864,
+      "oil_products_gwh": 182,
+      "nuclear_gwh": 15383,
+      "hydro_gwh": 5654.5,
+      "wind_gwh": 1451.5,
+      "solar_pv_gwh": 1381.7,
+      "bioenergy_gwh": 270.2,
+      "renewables_total_gwh": 8757.9,
+      "renewables_share_pct": 17.8
+    },
+    {
+      "year": 2016,
+      "total_gwh": 45279.4,
+      "solid_fossil_fuels_gwh": 19364,
+      "natural_gas_gwh": 2053,
+      "oil_products_gwh": 318,
+      "nuclear_gwh": 15776,
+      "hydro_gwh": 3879.8,
+      "wind_gwh": 1425,
+      "solar_pv_gwh": 1388,
+      "bioenergy_gwh": 353.6,
+      "renewables_total_gwh": 7046.4,
+      "renewables_share_pct": 15.6
+    },
+    {
+      "year": 2017,
+      "total_gwh": 45612.8,
+      "solid_fossil_fuels_gwh": 20914.1,
+      "natural_gas_gwh": 1926.6,
+      "oil_products_gwh": 396.6,
+      "nuclear_gwh": 15545.5,
+      "hydro_gwh": 2828.1,
+      "wind_gwh": 1504.1,
+      "solar_pv_gwh": 1403,
+      "bioenergy_gwh": 396,
+      "renewables_total_gwh": 6131.1,
+      "renewables_share_pct": 13.4
+    },
+    {
+      "year": 2018,
+      "total_gwh": 46837.7,
+      "solid_fossil_fuels_gwh": 18659.5,
+      "natural_gas_gwh": 2022.8,
+      "oil_products_gwh": 332.1,
+      "nuclear_gwh": 16125.3,
+      "hydro_gwh": 5146.6,
+      "wind_gwh": 1318.1,
+      "solar_pv_gwh": 1342.8,
+      "bioenergy_gwh": 1573,
+      "renewables_total_gwh": 9380.5,
+      "renewables_share_pct": 20
+    },
+    {
+      "year": 2019,
+      "total_gwh": 44276.6,
+      "solid_fossil_fuels_gwh": 17202.1,
+      "natural_gas_gwh": 2152.9,
+      "oil_products_gwh": 364.3,
+      "nuclear_gwh": 16555.3,
+      "hydro_gwh": 2929.5,
+      "wind_gwh": 1317,
+      "solar_pv_gwh": 1417.3,
+      "bioenergy_gwh": 1820.8,
+      "renewables_total_gwh": 7484.6,
+      "renewables_share_pct": 16.9
+    },
+    {
+      "year": 2020,
+      "total_gwh": 40754.4,
+      "solid_fossil_fuels_gwh": 13510.7,
+      "natural_gas_gwh": 2292.3,
+      "oil_products_gwh": 298.9,
+      "nuclear_gwh": 16625.8,
+      "hydro_gwh": 2820.4,
+      "wind_gwh": 1477.1,
+      "solar_pv_gwh": 1468.7,
+      "bioenergy_gwh": 1699.3,
+      "renewables_total_gwh": 7465.6,
+      "renewables_share_pct": 18.3
+    },
+    {
+      "year": 2021,
+      "total_gwh": 47568.1,
+      "solid_fossil_fuels_gwh": 17085.9,
+      "natural_gas_gwh": 3045.7,
+      "oil_products_gwh": 358.2,
+      "nuclear_gwh": 16486.9,
+      "hydro_gwh": 4819.2,
+      "wind_gwh": 1433.6,
+      "solar_pv_gwh": 1466.6,
+      "bioenergy_gwh": 2588.9,
+      "renewables_total_gwh": 10308.3,
+      "renewables_share_pct": 21.7
+    },
+    {
+      "year": 2022,
+      "total_gwh": 50499.3,
+      "solid_fossil_fuels_gwh": 21785.5,
+      "natural_gas_gwh": 2053.4,
+      "oil_products_gwh": 500.8,
+      "nuclear_gwh": 16462,
+      "hydro_gwh": 3803.3,
+      "wind_gwh": 1499.1,
+      "solar_pv_gwh": 2093.8,
+      "bioenergy_gwh": 2243.6,
+      "renewables_total_gwh": 9639.8,
+      "renewables_share_pct": 19.1
+    },
+    {
+      "year": 2023,
+      "total_gwh": 40255.5,
+      "solid_fossil_fuels_gwh": 11728.2,
+      "natural_gas_gwh": 1942,
+      "oil_products_gwh": 281.4,
+      "nuclear_gwh": 16163.3,
+      "hydro_gwh": 3080.1,
+      "wind_gwh": 1583.9,
+      "solar_pv_gwh": 3520.7,
+      "bioenergy_gwh": 1874,
+      "renewables_total_gwh": 10058.7,
+      "renewables_share_pct": 25
+    },
+    {
+      "year": 2024,
+      "total_gwh": 38535.2,
+      "solid_fossil_fuels_gwh": 8758,
+      "natural_gas_gwh": 2040.4,
+      "oil_products_gwh": 361.5,
+      "nuclear_gwh": 15777.1,
+      "hydro_gwh": 2787.1,
+      "wind_gwh": 1377.1,
+      "solar_pv_gwh": 5489.1,
+      "bioenergy_gwh": 1716.4,
+      "renewables_total_gwh": 11369.8,
+      "renewables_share_pct": 29.5
+    }
+  ],
+  "meta": {
+    "title": "Брутно производство на електроенергия в България по източници (2005–2024) - Free Download",
+    "description": "Брутно производство на електроенергия в България по години (GWh) — общо и по източници: твърди изкопаеми горива (въглища), природен газ, нефтопродукти, ядрена енергия, водна, вятърна и слънчева енергия, биоенергия, и дял на възобновяемите източници, по данни на Евростат. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Брутно производство на електроенергия в България по източници (2005–2024) | ListBase",
+    "seo_description": "Download Брутно производство на електроенергия в България по източници (2005–2024) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table"
+    ]
+  }
+}
