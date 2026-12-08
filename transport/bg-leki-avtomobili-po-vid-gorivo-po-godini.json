@@ -1,0 +1,181 @@
+{
+  "id": "bg-leki-avtomobili-po-vid-gorivo-po-godini",
+  "name": "Регистрирани леки автомобили в България по вид гориво (2016–2025)",
+  "title": "Регистрирани леки автомобили в България по вид гориво (2016–2025)",
+  "description": "Брой регистрирани леки автомобили в България по години — общо и по вид гориво/задвижване: бензин, дизел, втечнен газ (LPG), природен газ (метан), електрически и хибридни (бензин-електричество, дизел-електричество), по данни на Евростат.",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cars_total",
+      "label": "Cars Total",
+      "type": "number"
+    },
+    {
+      "key": "petrol",
+      "label": "Petrol",
+      "type": "number"
+    },
+    {
+      "key": "diesel",
+      "label": "Diesel",
+      "type": "number"
+    },
+    {
+      "key": "lpg",
+      "label": "Lpg",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas",
+      "label": "Natural Gas",
+      "type": "number"
+    },
+    {
+      "key": "battery_electric",
+      "label": "Battery Electric",
+      "type": "number"
+    },
+    {
+      "key": "hybrid_petrol_electric",
+      "label": "Hybrid Petrol Electric",
+      "type": "number"
+    },
+    {
+      "key": "hybrid_diesel_electric",
+      "label": "Hybrid Diesel Electric",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2016,
+      "cars_total": 3143568,
+      "petrol": 1674119,
+      "diesel": 1237910,
+      "lpg": 141205,
+      "natural_gas": 1240,
+      "battery_electric": 215,
+      "hybrid_petrol_electric": 1985,
+      "hybrid_diesel_electric": 64
+    },
+    {
+      "year": 2017,
+      "cars_total": 2770615,
+      "petrol": 1399723,
+      "diesel": 1168083,
+      "lpg": 142984,
+      "natural_gas": 1653,
+      "battery_electric": 384,
+      "hybrid_petrol_electric": 3388,
+      "hybrid_diesel_electric": 99
+    },
+    {
+      "year": 2018,
+      "cars_total": 2773325,
+      "petrol": 1345174,
+      "diesel": 1218434,
+      "lpg": 157440,
+      "natural_gas": 2218,
+      "battery_electric": 710,
+      "hybrid_petrol_electric": 5355,
+      "hybrid_diesel_electric": 223
+    },
+    {
+      "year": 2019,
+      "cars_total": 2829946,
+      "petrol": 1320397,
+      "diesel": 1289077,
+      "lpg": 170707,
+      "natural_gas": 2928,
+      "battery_electric": 1185,
+      "hybrid_petrol_electric": 7735,
+      "hybrid_diesel_electric": 662
+    },
+    {
+      "year": 2020,
+      "cars_total": 2866763,
+      "petrol": 1180829,
+      "diesel": 1333446,
+      "lpg": 300137,
+      "natural_gas": 4245,
+      "battery_electric": 1933,
+      "hybrid_petrol_electric": 10565,
+      "hybrid_diesel_electric": 1302
+    },
+    {
+      "year": 2021,
+      "cars_total": 2830464,
+      "petrol": 1100508,
+      "diesel": 1355862,
+      "lpg": 322369,
+      "natural_gas": 4820,
+      "battery_electric": 3369,
+      "hybrid_petrol_electric": 17029,
+      "hybrid_diesel_electric": 2784
+    },
+    {
+      "year": 2022,
+      "cars_total": 2896777,
+      "petrol": 1092156,
+      "diesel": 1404607,
+      "lpg": 348366,
+      "natural_gas": 4248,
+      "battery_electric": 6293,
+      "hybrid_petrol_electric": 26096,
+      "hybrid_diesel_electric": 4669
+    },
+    {
+      "year": 2023,
+      "cars_total": 3006215,
+      "petrol": 1111175,
+      "diesel": 1464587,
+      "lpg": 374686,
+      "natural_gas": 4354,
+      "battery_electric": 11472,
+      "hybrid_petrol_electric": 36343,
+      "hybrid_diesel_electric": 7742
+    },
+    {
+      "year": 2024,
+      "cars_total": 3116742,
+      "petrol": 1138681,
+      "diesel": 1529021,
+      "lpg": 389462,
+      "natural_gas": 4490,
+      "battery_electric": 17826,
+      "hybrid_petrol_electric": 56281,
+      "hybrid_diesel_electric": 11758
+    },
+    {
+      "year": 2025,
+      "cars_total": 3254325,
+      "petrol": 1181074,
+      "diesel": 1604366,
+      "lpg": 397010,
+      "natural_gas": 32117,
+      "battery_electric": 25587,
+      "hybrid_petrol_electric": 82109,
+      "hybrid_diesel_electric": 15071
+    }
+  ],
+  "meta": {
+    "title": "Регистрирани леки автомобили в България по вид гориво (2016–2025) - Free Download",
+    "description": "Брой регистрирани леки автомобили в България по години — общо и по вид гориво/задвижване: бензин, дизел, втечнен газ (LPG), природен газ (метан), електрически и хибридни (бензин-електричество, дизел-електричество), по данни на Евростат. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Регистрирани леки автомобили в България по вид гориво (2016–2025) | ListBase",
+    "seo_description": "Download Регистрирани леки автомобили в България по вид гориво (2016–2025) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table"
+    ]
+  }
+}

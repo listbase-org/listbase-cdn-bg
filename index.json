@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-08T02:09:25.630Z",
-  "total_datasets": 570,
-  "total_records": 200952,
+  "generated": "2026-12-08T02:09:37.274Z",
+  "total_datasets": 571,
+  "total_records": 200962,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 76
+      "dataset_count": 77
     },
     {
       "id": "units",
@@ -15484,6 +15484,36 @@
         "xlsx": {
           "name": "bg-kyustendil-zhelezopatni-gari_BG.xlsx",
           "size": 7638
+        }
+      }
+    },
+    {
+      "id": "bg-leki-avtomobili-po-vid-gorivo-po-godini",
+      "name": "Регистрирани леки автомобили в България по вид гориво (2016–2025)",
+      "category": "transport",
+      "record_count": 10,
+      "columns": [
+        "year",
+        "cars_total",
+        "petrol",
+        "diesel",
+        "lpg",
+        "natural_gas",
+        "battery_electric",
+        "hybrid_petrol_electric",
+        "hybrid_diesel_electric"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+      "updated": "2026-12",
+      "size": 5828,
+      "files": {
+        "csv": {
+          "name": "bg-leki-avtomobili-po-vid-gorivo-po-godini_BG.csv",
+          "size": 872
+        },
+        "xlsx": {
+          "name": "bg-leki-avtomobili-po-vid-gorivo-po-godini_BG.xlsx",
+          "size": 7432
         }
       }
     },
