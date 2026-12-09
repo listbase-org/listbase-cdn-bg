@@ -1,0 +1,200 @@
+{
+  "id": "bg-parlamentarni-izbori-dati-i-izbiratelna-aktivnost",
+  "name": "Парламентарни избори в България след 1990 г. — дати, укази и избирателна активност",
+  "title": "Парламентарни избори в България след 1990 г. — дати, укази и избирателна активност",
+  "description": "Всички избори за Велико и обикновено Народно събрание в България от 1990 до 2026 г.: дата на изборите, указ за насрочване, брой на „Държавен вестник“, в който е обнародван, кой ги е насрочил, и национална избирателна активност (%).",
+  "category": "politics",
+  "source": "https://bg.wikipedia.org/wiki/Парламентарни_избори_в_България",
+  "source_url": "https://bg.wikipedia.org/wiki/Парламентарни_избори_в_България",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "narodno_sabranie",
+      "label": "Narodno Sabranie",
+      "type": "string"
+    },
+    {
+      "key": "data_na_izborite",
+      "label": "Data Na Izborite",
+      "type": "string"
+    },
+    {
+      "key": "ukaz_za_nasrochvane",
+      "label": "Ukaz Za Nasrochvane",
+      "type": "string"
+    },
+    {
+      "key": "obnarodvan_v_dv",
+      "label": "Obnarodvan V Dv",
+      "type": "string"
+    },
+    {
+      "key": "nasrocheni_ot",
+      "label": "Nasrocheni Ot",
+      "type": "string"
+    },
+    {
+      "key": "izbiratelna_aktivnost_pct",
+      "label": "Izbiratelna Aktivnost Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "narodno_sabranie": "VII Велико народно събрание",
+      "data_na_izborite": "10.06.1990",
+      "ukaz_za_nasrochvane": "Указ № 1/03.04.1990",
+      "obnarodvan_v_dv": "ДВ, бр. 28/06.04.1990",
+      "nasrocheni_ot": "Президент",
+      "izbiratelna_aktivnost_pct": 90.3
+    },
+    {
+      "narodno_sabranie": "XXXVI Народно събрание",
+      "data_na_izborite": "13.10.1991",
+      "ukaz_za_nasrochvane": "Указ № 257/23.08.1991",
+      "obnarodvan_v_dv": "ДВ, бр. 70/27.8.1991",
+      "nasrocheni_ot": "Президент Желю Желев",
+      "izbiratelna_aktivnost_pct": 83.9
+    },
+    {
+      "narodno_sabranie": "XXXVII Народно събрание",
+      "data_na_izborite": "18.12.1994",
+      "ukaz_za_nasrochvane": "Указ № 209/17.10.1994",
+      "obnarodvan_v_dv": "ДВ, бр. 85/18.10.1994",
+      "nasrocheni_ot": "Президент Желю Желев",
+      "izbiratelna_aktivnost_pct": 75.3
+    },
+    {
+      "narodno_sabranie": "XXXVIII Народно събрание",
+      "data_na_izborite": "19.04.1997",
+      "ukaz_za_nasrochvane": "Указ № 101/12.02.1997",
+      "obnarodvan_v_dv": "ДВ, бр. 15/18.02.1997",
+      "nasrocheni_ot": "Президент Петър Стоянов",
+      "izbiratelna_aktivnost_pct": 62.4
+    },
+    {
+      "narodno_sabranie": "XXXIX Народно събрание",
+      "data_na_izborite": "17.06.2001",
+      "ukaz_za_nasrochvane": "Указ № 65/29.03.2001",
+      "obnarodvan_v_dv": "ДВ, бр. 33/04.04.2001",
+      "nasrocheni_ot": "Президент Петър Стоянов",
+      "izbiratelna_aktivnost_pct": 67
+    },
+    {
+      "narodno_sabranie": "XL Народно събрание",
+      "data_na_izborite": "25.06.2005",
+      "ukaz_za_nasrochvane": "Указ № 77/13.04.2005",
+      "obnarodvan_v_dv": "ДВ, бр. 33/15.04.2005",
+      "nasrocheni_ot": "Президент Георги Първанов",
+      "izbiratelna_aktivnost_pct": 55.76
+    },
+    {
+      "narodno_sabranie": "XLI Народно събрание",
+      "data_na_izborite": "05.07.2009",
+      "ukaz_za_nasrochvane": "Указ № 110/28.04.2009",
+      "obnarodvan_v_dv": "ДВ, бр. 33/30.04.2009",
+      "nasrocheni_ot": "Президент Георги Първанов",
+      "izbiratelna_aktivnost_pct": 60.2
+    },
+    {
+      "narodno_sabranie": "XLII Народно събрание",
+      "data_na_izborite": "12.05.2013",
+      "ukaz_za_nasrochvane": "Указ № 57/13.03.2013",
+      "obnarodvan_v_dv": "ДВ, бр. 25/13.03.2013",
+      "nasrocheni_ot": "Президент Росен Плевнелиев",
+      "izbiratelna_aktivnost_pct": 51.33
+    },
+    {
+      "narodno_sabranie": "XLIII Народно събрание",
+      "data_na_izborite": "05.10.2014",
+      "ukaz_za_nasrochvane": "Указ № 201/05.08.2014",
+      "obnarodvan_v_dv": "ДВ, бр. 65/06.08.2014",
+      "nasrocheni_ot": "Президент Росен Плевнелиев",
+      "izbiratelna_aktivnost_pct": 48.66
+    },
+    {
+      "narodno_sabranie": "XLIV Народно събрание",
+      "data_na_izborite": "26.03.2017",
+      "ukaz_za_nasrochvane": "Указ № 59/24.01.2017",
+      "obnarodvan_v_dv": "ДВ, бр. 9/26.01.2017",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 54.07
+    },
+    {
+      "narodno_sabranie": "XLV Народно събрание",
+      "data_na_izborite": "04.04.2021",
+      "ukaz_za_nasrochvane": "Указ № 9/14.01.2021",
+      "obnarodvan_v_dv": "ДВ, бр. 5/19.01.2021",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 49.1
+    },
+    {
+      "narodno_sabranie": "XLVI Народно събрание",
+      "data_na_izborite": "11.07.2021",
+      "ukaz_za_nasrochvane": "Указ № 130/10.05.2021",
+      "obnarodvan_v_dv": "ДВ, бр. 39/12.05.2021",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 42.19
+    },
+    {
+      "narodno_sabranie": "XLVII Народно събрание",
+      "data_na_izborite": "14.11.2021",
+      "ukaz_za_nasrochvane": "Указ № 245/14.09.2021",
+      "obnarodvan_v_dv": "ДВ, бр. 77/16.09.2021",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 40.23
+    },
+    {
+      "narodno_sabranie": "XLVIII Народно събрание",
+      "data_na_izborite": "02.10.2022",
+      "ukaz_za_nasrochvane": "",
+      "obnarodvan_v_dv": "",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 39.41
+    },
+    {
+      "narodno_sabranie": "XLIX Народно събрание",
+      "data_na_izborite": "02.04.2023",
+      "ukaz_za_nasrochvane": "",
+      "obnarodvan_v_dv": "",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 40.69
+    },
+    {
+      "narodno_sabranie": "L Народно събрание",
+      "data_na_izborite": "09.06.2024",
+      "ukaz_za_nasrochvane": "",
+      "obnarodvan_v_dv": "",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 34.41
+    },
+    {
+      "narodno_sabranie": "LI Народно събрание",
+      "data_na_izborite": "27.10.2024",
+      "ukaz_za_nasrochvane": "",
+      "obnarodvan_v_dv": "",
+      "nasrocheni_ot": "Президент Румен Радев",
+      "izbiratelna_aktivnost_pct": 38.91
+    },
+    {
+      "narodno_sabranie": "LII Народно събрание",
+      "data_na_izborite": "19.04.2026",
+      "ukaz_za_nasrochvane": "Указ № 58/19.02.2026",
+      "obnarodvan_v_dv": "ДВ, бр. 19 от 19.02.2026",
+      "nasrocheni_ot": "Президент Илияна Йотова",
+      "izbiratelna_aktivnost_pct": 51.11
+    }
+  ],
+  "meta": {
+    "title": "Парламентарни избори в България след 1990 г. — дати, укази и избирателна активност - Free Download",
+    "description": "Всички избори за Велико и обикновено Народно събрание в България от 1990 до 2026 г.: дата на изборите, указ за насрочване, брой на „Държавен вестник“, в който е обнародван, кой ги е насрочил, и национална избирателна активност (%). Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Парламентарни избори в България след 1990 г. — дати, укази и избирателна активност | ListBase",
+    "seo_description": "Download Парламентарни избори в България след 1990 г. — дати, укази и избирателна активност — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/Парламентарни_избори_в_България"
+    ]
+  }
+}

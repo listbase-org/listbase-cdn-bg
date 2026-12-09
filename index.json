@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-09T02:16:40.649Z",
-  "total_datasets": 574,
-  "total_records": 201016,
+  "generated": "2026-12-09T02:16:53.026Z",
+  "total_datasets": 575,
+  "total_records": 201034,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -7038,6 +7038,33 @@
         "xlsx": {
           "name": "bg-ministri-vatreshni-raboti_BG.xlsx",
           "size": 12226
+        }
+      }
+    },
+    {
+      "id": "bg-parlamentarni-izbori-dati-i-izbiratelna-aktivnost",
+      "name": "Парламентарни избори в България след 1990 г. — дати, укази и избирателна активност",
+      "category": "politics",
+      "record_count": 18,
+      "columns": [
+        "narodno_sabranie",
+        "data_na_izborite",
+        "ukaz_za_nasrochvane",
+        "obnarodvan_v_dv",
+        "nasrocheni_ot",
+        "izbiratelna_aktivnost_pct"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Парламентарни_избори_в_България",
+      "updated": "2026-12",
+      "size": 9084,
+      "files": {
+        "csv": {
+          "name": "bg-parlamentarni-izbori-dati-i-izbiratelna-aktivnost_BG.csv",
+          "size": 2833
+        },
+        "xlsx": {
+          "name": "bg-parlamentarni-izbori-dati-i-izbiratelna-aktivnost_BG.xlsx",
+          "size": 8003
         }
       }
     },
