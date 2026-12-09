@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-08T02:23:41.012Z",
-  "total_datasets": 573,
-  "total_records": 200991,
+  "generated": "2026-12-09T02:16:40.649Z",
+  "total_datasets": 574,
+  "total_records": 201016,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -13532,6 +13532,35 @@
         "xlsx": {
           "name": "bg-gradove-nastoyasht-postoyanen-adres_BG.xlsx",
           "size": 14009
+        }
+      }
+    },
+    {
+      "id": "bg-molbi-za-mezhdunarodna-zakrila-po-grazhdanstvo",
+      "name": "Молби за международна закрила (убежище) в България по гражданство на кандидатите (2019–2025)",
+      "category": "society",
+      "record_count": 25,
+      "columns": [
+        "darzhava_na_grazhdanstvo",
+        "applicants_2019",
+        "applicants_2020",
+        "applicants_2021",
+        "applicants_2022",
+        "applicants_2023",
+        "applicants_2024",
+        "applicants_2025"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+      "updated": "2026-12",
+      "size": 10036,
+      "files": {
+        "csv": {
+          "name": "bg-molbi-za-mezhdunarodna-zakrila-po-grazhdanstvo_BG.csv",
+          "size": 1433
+        },
+        "xlsx": {
+          "name": "bg-molbi-za-mezhdunarodna-zakrila-po-grazhdanstvo_BG.xlsx",
+          "size": 7908
         }
       }
     },

@@ -1,0 +1,316 @@
+{
+  "id": "bg-molbi-za-mezhdunarodna-zakrila-po-grazhdanstvo",
+  "name": "Молби за международна закрила (убежище) в България по гражданство на кандидатите (2019–2025)",
+  "title": "Молби за международна закрила (убежище) в България по гражданство на кандидатите (2019–2025)",
+  "description": "Брой лица, подали молба за международна закрила (убежище) в България, по държава на гражданство — 25-те най-чести гражданства за 2019–2025 г. Общо кандидати: 2019 — 2150, 2022 — 20390, 2023 — 22510, 2025 — 3895. Данни на Евростат (migr_asyappctza), закръглени до 5.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "darzhava_na_grazhdanstvo",
+      "label": "Darzhava Na Grazhdanstvo",
+      "type": "string"
+    },
+    {
+      "key": "applicants_2019",
+      "label": "Applicants 2019",
+      "type": "number"
+    },
+    {
+      "key": "applicants_2020",
+      "label": "Applicants 2020",
+      "type": "number"
+    },
+    {
+      "key": "applicants_2021",
+      "label": "Applicants 2021",
+      "type": "number"
+    },
+    {
+      "key": "applicants_2022",
+      "label": "Applicants 2022",
+      "type": "number"
+    },
+    {
+      "key": "applicants_2023",
+      "label": "Applicants 2023",
+      "type": "number"
+    },
+    {
+      "key": "applicants_2024",
+      "label": "Applicants 2024",
+      "type": "number"
+    },
+    {
+      "key": "applicants_2025",
+      "label": "Applicants 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "darzhava_na_grazhdanstvo": "Сирия",
+      "applicants_2019": 485,
+      "applicants_2020": 1090,
+      "applicants_2021": 3760,
+      "applicants_2022": 8600,
+      "applicants_2023": 12410,
+      "applicants_2024": 7655,
+      "applicants_2025": 820
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Афганистан",
+      "applicants_2019": 995,
+      "applicants_2020": 1735,
+      "applicants_2021": 6025,
+      "applicants_2022": 7165,
+      "applicants_2023": 5905,
+      "applicants_2024": 1980,
+      "applicants_2025": 945
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Мароко",
+      "applicants_2019": 20,
+      "applicants_2020": 115,
+      "applicants_2021": 205,
+      "applicants_2022": 1720,
+      "applicants_2023": 2580,
+      "applicants_2024": 870,
+      "applicants_2025": 965
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Ирак",
+      "applicants_2019": 305,
+      "applicants_2020": 240,
+      "applicants_2021": 480,
+      "applicants_2022": 655,
+      "applicants_2023": 695,
+      "applicants_2024": 540,
+      "applicants_2025": 545
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Украйна",
+      "applicants_2019": 5,
+      "applicants_2020": 5,
+      "applicants_2021": 10,
+      "applicants_2022": 1295,
+      "applicants_2023": 15,
+      "applicants_2024": 0,
+      "applicants_2025": 0
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Египет",
+      "applicants_2019": 5,
+      "applicants_2020": 15,
+      "applicants_2021": 5,
+      "applicants_2022": 60,
+      "applicants_2023": 185,
+      "applicants_2024": 655,
+      "applicants_2025": 100
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Пакистан",
+      "applicants_2019": 95,
+      "applicants_2020": 85,
+      "applicants_2021": 175,
+      "applicants_2022": 165,
+      "applicants_2023": 105,
+      "applicants_2024": 90,
+      "applicants_2025": 95
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Алжир",
+      "applicants_2019": 20,
+      "applicants_2020": 40,
+      "applicants_2021": 45,
+      "applicants_2022": 150,
+      "applicants_2023": 130,
+      "applicants_2024": 85,
+      "applicants_2025": 60
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Иран",
+      "applicants_2019": 95,
+      "applicants_2020": 45,
+      "applicants_2021": 55,
+      "applicants_2022": 80,
+      "applicants_2023": 80,
+      "applicants_2024": 45,
+      "applicants_2025": 100
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Русия",
+      "applicants_2019": 15,
+      "applicants_2020": 5,
+      "applicants_2021": 5,
+      "applicants_2022": 170,
+      "applicants_2023": 75,
+      "applicants_2024": 40,
+      "applicants_2025": 15
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Турция",
+      "applicants_2019": 10,
+      "applicants_2020": 10,
+      "applicants_2021": 25,
+      "applicants_2022": 40,
+      "applicants_2023": 30,
+      "applicants_2024": 40,
+      "applicants_2025": 65
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Тунис",
+      "applicants_2019": 0,
+      "applicants_2020": 15,
+      "applicants_2021": 30,
+      "applicants_2022": 35,
+      "applicants_2023": 65,
+      "applicants_2024": 25,
+      "applicants_2025": 20
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Бангладеш",
+      "applicants_2019": 10,
+      "applicants_2020": 20,
+      "applicants_2021": 30,
+      "applicants_2022": 5,
+      "applicants_2023": 10,
+      "applicants_2024": 25,
+      "applicants_2025": 5
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Ливан",
+      "applicants_2019": 10,
+      "applicants_2020": 10,
+      "applicants_2021": 5,
+      "applicants_2022": 10,
+      "applicants_2023": 25,
+      "applicants_2024": 15,
+      "applicants_2025": 5
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Йемен",
+      "applicants_2019": 5,
+      "applicants_2020": 10,
+      "applicants_2021": 10,
+      "applicants_2022": 35,
+      "applicants_2023": 10,
+      "applicants_2024": 0,
+      "applicants_2025": 0
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Сомалия",
+      "applicants_2019": 0,
+      "applicants_2020": 5,
+      "applicants_2021": 5,
+      "applicants_2022": 30,
+      "applicants_2023": 0,
+      "applicants_2024": 5,
+      "applicants_2025": 0
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Либия",
+      "applicants_2019": 5,
+      "applicants_2020": 15,
+      "applicants_2021": 5,
+      "applicants_2022": 5,
+      "applicants_2023": 5,
+      "applicants_2024": 5,
+      "applicants_2025": 0
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Нигерия",
+      "applicants_2019": 10,
+      "applicants_2020": 5,
+      "applicants_2021": 0,
+      "applicants_2022": 0,
+      "applicants_2023": 10,
+      "applicants_2024": 0,
+      "applicants_2025": 5
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Армения",
+      "applicants_2019": 0,
+      "applicants_2020": 0,
+      "applicants_2021": 5,
+      "applicants_2022": 5,
+      "applicants_2023": 5,
+      "applicants_2024": 5,
+      "applicants_2025": 10
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Судан",
+      "applicants_2019": 0,
+      "applicants_2020": 0,
+      "applicants_2021": 0,
+      "applicants_2022": 5,
+      "applicants_2023": 10,
+      "applicants_2024": 5,
+      "applicants_2025": 5
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Грузия",
+      "applicants_2019": 0,
+      "applicants_2020": 5,
+      "applicants_2021": 5,
+      "applicants_2022": 5,
+      "applicants_2023": 10,
+      "applicants_2024": 0,
+      "applicants_2025": 0
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Конго (Бразавил)",
+      "applicants_2019": 0,
+      "applicants_2020": 5,
+      "applicants_2021": 0,
+      "applicants_2022": 0,
+      "applicants_2023": 5,
+      "applicants_2024": 5,
+      "applicants_2025": 5
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Доминиканска република",
+      "applicants_2019": 0,
+      "applicants_2020": 0,
+      "applicants_2021": 0,
+      "applicants_2022": 5,
+      "applicants_2023": 0,
+      "applicants_2024": 5,
+      "applicants_2025": 5
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Камерун",
+      "applicants_2019": 0,
+      "applicants_2020": 0,
+      "applicants_2021": 5,
+      "applicants_2022": 0,
+      "applicants_2023": 0,
+      "applicants_2024": 0,
+      "applicants_2025": 10
+    },
+    {
+      "darzhava_na_grazhdanstvo": "Виетнам",
+      "applicants_2019": 0,
+      "applicants_2020": 0,
+      "applicants_2021": 5,
+      "applicants_2022": 0,
+      "applicants_2023": 0,
+      "applicants_2024": 0,
+      "applicants_2025": 5
+    }
+  ],
+  "meta": {
+    "title": "Молби за международна закрила (убежище) в България по гражданство на кандидатите (2019–2025) - Free Download",
+    "description": "Брой лица, подали молба за международна закрила (убежище) в България, по държава на гражданство — 25-те най-чести гражданства за 2019–2025 г. Общо кандидати: 2019 — 2150, 2022 — 20390, 2023 — 22510, 2025 — 3895. Данни на Евростат (migr_asyappctza), закръглени до 5. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Молби за международна закрила (убежище) в България по гражданство на кандидатите (2019–2025) | ListBase",
+    "seo_description": "Download Молби за международна закрила (убежище) в България по гражданство на кандидатите (2019–2025) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table"
+    ]
+  }
+}
