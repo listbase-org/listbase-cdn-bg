@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-09T02:16:53.026Z",
-  "total_datasets": 575,
-  "total_records": 201034,
+  "generated": "2026-12-09T02:17:04.249Z",
+  "total_datasets": 576,
+  "total_records": 201050,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -14645,6 +14645,32 @@
         "xlsx": {
           "name": "bg-noshtuvki-v-mesta-za-nastanyavane-po-oblasti_BG.xlsx",
           "size": 9128
+        }
+      }
+    },
+    {
+      "id": "bg-patnikopotok-na-letishtata-po-godini",
+      "name": "Пътникопоток на летищата София, Бургас и Варна по години (2010–2025)",
+      "category": "tourism",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "sofia",
+        "burgas",
+        "varna",
+        "total_three_airports"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+      "updated": "2026-12",
+      "size": 4917,
+      "files": {
+        "csv": {
+          "name": "bg-patnikopotok-na-letishtata-po-godini_BG.csv",
+          "size": 812
+        },
+        "xlsx": {
+          "name": "bg-patnikopotok-na-letishtata-po-godini_BG.xlsx",
+          "size": 7366
         }
       }
     },

@@ -1,0 +1,163 @@
+{
+  "id": "bg-patnikopotok-na-letishtata-po-godini",
+  "name": "Пътникопоток на летищата София, Бургас и Варна по години (2010–2025)",
+  "title": "Пътникопоток на летищата София, Бургас и Варна по години (2010–2025)",
+  "description": "Брой обслужени (превозени) пътници на трите най-големи летища в България — София, Бургас и Варна — по години, и общо за трите летища, по данни на Евростат (статистика на въздушния транспорт, avia_paoa).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "sofia",
+      "label": "Sofia",
+      "type": "number"
+    },
+    {
+      "key": "burgas",
+      "label": "Burgas",
+      "type": "number"
+    },
+    {
+      "key": "varna",
+      "label": "Varna",
+      "type": "number"
+    },
+    {
+      "key": "total_three_airports",
+      "label": "Total Three Airports",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2010,
+      "sofia": 3277678,
+      "burgas": 1871803,
+      "varna": 1200335,
+      "total_three_airports": 6349816
+    },
+    {
+      "year": 2011,
+      "sofia": 3465823,
+      "burgas": 2227430,
+      "varna": 1164805,
+      "total_three_airports": 6858058
+    },
+    {
+      "year": 2012,
+      "sofia": 3456347,
+      "burgas": 2356667,
+      "varna": 1210487,
+      "total_three_airports": 7023501
+    },
+    {
+      "year": 2013,
+      "sofia": 3497301,
+      "burgas": 2460612,
+      "varna": 1302269,
+      "total_three_airports": 7260182
+    },
+    {
+      "year": 2014,
+      "sofia": 3807903,
+      "burgas": 2508444,
+      "varna": 1372113,
+      "total_three_airports": 7688460
+    },
+    {
+      "year": 2015,
+      "sofia": 4057094,
+      "burgas": 2334255,
+      "varna": 1381932,
+      "total_three_airports": 7773281
+    },
+    {
+      "year": 2016,
+      "sofia": 4964477,
+      "burgas": 2853533,
+      "varna": 1668753,
+      "total_three_airports": 9486763
+    },
+    {
+      "year": 2017,
+      "sofia": 6478219,
+      "burgas": 2949802,
+      "varna": 1946685,
+      "total_three_airports": 11374706
+    },
+    {
+      "year": 2018,
+      "sofia": 6931820,
+      "burgas": 3255556,
+      "varna": 2263927,
+      "total_three_airports": 12451303
+    },
+    {
+      "year": 2019,
+      "sofia": 7078183,
+      "burgas": 2858020,
+      "varna": 2068556,
+      "total_three_airports": 12004759
+    },
+    {
+      "year": 2020,
+      "sofia": 2830630,
+      "burgas": 413624,
+      "varna": 617532,
+      "total_three_airports": 3861786
+    },
+    {
+      "year": 2021,
+      "sofia": 3245074,
+      "burgas": 952928,
+      "varna": 1055962,
+      "total_three_airports": 5253964
+    },
+    {
+      "year": 2022,
+      "sofia": 5945182,
+      "burgas": 1626280,
+      "varna": 1474203,
+      "total_three_airports": 9045665
+    },
+    {
+      "year": 2023,
+      "sofia": 7162356,
+      "burgas": 1826972,
+      "varna": 1822138,
+      "total_three_airports": 10811466
+    },
+    {
+      "year": 2024,
+      "sofia": 7884976,
+      "burgas": 1781239,
+      "varna": 1534753,
+      "total_three_airports": 11200968
+    },
+    {
+      "year": 2025,
+      "sofia": 8382684,
+      "burgas": 1824539,
+      "varna": 1851453,
+      "total_three_airports": 12058676
+    }
+  ],
+  "meta": {
+    "title": "Пътникопоток на летищата София, Бургас и Варна по години (2010–2025) - Free Download",
+    "description": "Брой обслужени (превозени) пътници на трите най-големи летища в България — София, Бургас и Варна — по години, и общо за трите летища, по данни на Евростат (статистика на въздушния транспорт, avia_paoa). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Пътникопоток на летищата София, Бургас и Варна по години (2010–2025) | ListBase",
+    "seo_description": "Download Пътникопоток на летищата София, Бургас и Варна по години (2010–2025) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table"
+    ]
+  }
+}
