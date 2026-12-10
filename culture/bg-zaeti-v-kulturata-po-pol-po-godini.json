@@ -1,0 +1,196 @@
+{
+  "id": "bg-zaeti-v-kulturata-po-pol-po-godini",
+  "name": "Заети в сферата на културата в България по пол по години (2011–2025)",
+  "title": "Заети в сферата на културата в България по пол по години (2011–2025)",
+  "description": "Брой заети лица в културни професии и културни дейности в България (хиляди) – общо, мъже и жени – и техният дял от всички заети (%) по години. Данни на Евростат (cult_emp_sex), по Наблюдението на работната сила; от 2021 г. има прекъсване в редицата поради методологични промени.",
+  "category": "culture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "zaeti_v_kulturata_hil",
+      "label": "Zaeti V Kulturata Hil",
+      "type": "number"
+    },
+    {
+      "key": "zaeti_mazhe_hil",
+      "label": "Zaeti Mazhe Hil",
+      "type": "number"
+    },
+    {
+      "key": "zaeti_zheni_hil",
+      "label": "Zaeti Zheni Hil",
+      "type": "number"
+    },
+    {
+      "key": "dyal_ot_zaetite_pct",
+      "label": "Dyal Ot Zaetite Pct",
+      "type": "number"
+    },
+    {
+      "key": "dyal_mazhe_pct",
+      "label": "Dyal Mazhe Pct",
+      "type": "number"
+    },
+    {
+      "key": "dyal_zheni_pct",
+      "label": "Dyal Zheni Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 2011,
+      "zaeti_v_kulturata_hil": 86.8,
+      "zaeti_mazhe_hil": 39.2,
+      "zaeti_zheni_hil": 47.6,
+      "dyal_ot_zaetite_pct": 2.9,
+      "dyal_mazhe_pct": 2.5,
+      "dyal_zheni_pct": 3.4
+    },
+    {
+      "godina": 2012,
+      "zaeti_v_kulturata_hil": 91.2,
+      "zaeti_mazhe_hil": 42.6,
+      "zaeti_zheni_hil": 48.7,
+      "dyal_ot_zaetite_pct": 3.1,
+      "dyal_mazhe_pct": 2.8,
+      "dyal_zheni_pct": 3.5
+    },
+    {
+      "godina": 2013,
+      "zaeti_v_kulturata_hil": 95.4,
+      "zaeti_mazhe_hil": 42.8,
+      "zaeti_zheni_hil": 52.6,
+      "dyal_ot_zaetite_pct": 3.3,
+      "dyal_mazhe_pct": 2.8,
+      "dyal_zheni_pct": 3.8
+    },
+    {
+      "godina": 2014,
+      "zaeti_v_kulturata_hil": 92.2,
+      "zaeti_mazhe_hil": 42,
+      "zaeti_zheni_hil": 50.2,
+      "dyal_ot_zaetite_pct": 3.1,
+      "dyal_mazhe_pct": 2.7,
+      "dyal_zheni_pct": 3.6
+    },
+    {
+      "godina": 2015,
+      "zaeti_v_kulturata_hil": 98.4,
+      "zaeti_mazhe_hil": 47.5,
+      "zaeti_zheni_hil": 50.8,
+      "dyal_ot_zaetite_pct": 3.2,
+      "dyal_mazhe_pct": 3,
+      "dyal_zheni_pct": 3.6
+    },
+    {
+      "godina": 2016,
+      "zaeti_v_kulturata_hil": 97.4,
+      "zaeti_mazhe_hil": 45,
+      "zaeti_zheni_hil": 52.4,
+      "dyal_ot_zaetite_pct": 3.2,
+      "dyal_mazhe_pct": 2.8,
+      "dyal_zheni_pct": 3.7
+    },
+    {
+      "godina": 2017,
+      "zaeti_v_kulturata_hil": 97.9,
+      "zaeti_mazhe_hil": 43,
+      "zaeti_zheni_hil": 54.8,
+      "dyal_ot_zaetite_pct": 3.1,
+      "dyal_mazhe_pct": 2.6,
+      "dyal_zheni_pct": 3.7
+    },
+    {
+      "godina": 2018,
+      "zaeti_v_kulturata_hil": 95.8,
+      "zaeti_mazhe_hil": 40.6,
+      "zaeti_zheni_hil": 55.1,
+      "dyal_ot_zaetite_pct": 3,
+      "dyal_mazhe_pct": 2.4,
+      "dyal_zheni_pct": 3.8
+    },
+    {
+      "godina": 2019,
+      "zaeti_v_kulturata_hil": 92.7,
+      "zaeti_mazhe_hil": 42.3,
+      "zaeti_zheni_hil": 50.4,
+      "dyal_ot_zaetite_pct": 3,
+      "dyal_mazhe_pct": 2.6,
+      "dyal_zheni_pct": 3.5
+    },
+    {
+      "godina": 2020,
+      "zaeti_v_kulturata_hil": 99.8,
+      "zaeti_mazhe_hil": 47.6,
+      "zaeti_zheni_hil": 52.1,
+      "dyal_ot_zaetite_pct": 3.4,
+      "dyal_mazhe_pct": 3,
+      "dyal_zheni_pct": 3.8
+    },
+    {
+      "godina": 2021,
+      "zaeti_v_kulturata_hil": 98.6,
+      "zaeti_mazhe_hil": 45.6,
+      "zaeti_zheni_hil": 53,
+      "dyal_ot_zaetite_pct": 3.4,
+      "dyal_mazhe_pct": 3,
+      "dyal_zheni_pct": 4
+    },
+    {
+      "godina": 2022,
+      "zaeti_v_kulturata_hil": 92.5,
+      "zaeti_mazhe_hil": 40.4,
+      "zaeti_zheni_hil": 52.1,
+      "dyal_ot_zaetite_pct": 3.1,
+      "dyal_mazhe_pct": 2.6,
+      "dyal_zheni_pct": 3.8
+    },
+    {
+      "godina": 2023,
+      "zaeti_v_kulturata_hil": 93.6,
+      "zaeti_mazhe_hil": 40.5,
+      "zaeti_zheni_hil": 53.1,
+      "dyal_ot_zaetite_pct": 3.2,
+      "dyal_mazhe_pct": 2.6,
+      "dyal_zheni_pct": 3.9
+    },
+    {
+      "godina": 2024,
+      "zaeti_v_kulturata_hil": 96.5,
+      "zaeti_mazhe_hil": 42.5,
+      "zaeti_zheni_hil": 54,
+      "dyal_ot_zaetite_pct": 3.3,
+      "dyal_mazhe_pct": 2.7,
+      "dyal_zheni_pct": 3.9
+    },
+    {
+      "godina": 2025,
+      "zaeti_v_kulturata_hil": 106.7,
+      "zaeti_mazhe_hil": 48,
+      "zaeti_zheni_hil": 58.7,
+      "dyal_ot_zaetite_pct": 3.6,
+      "dyal_mazhe_pct": 3.1,
+      "dyal_zheni_pct": 4.3
+    }
+  ],
+  "meta": {
+    "title": "Заети в сферата на културата в България по пол по години (2011–2025) - Free Download",
+    "description": "Брой заети лица в културни професии и културни дейности в България (хиляди) – общо, мъже и жени – и техният дял от всички заети (%) по години. Данни на Евростат (cult_emp_sex), по Наблюдението на работната сила; от 2021 г. има прекъсване в редицата поради методологични промени. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Заети в сферата на културата в България по пол по години (2011–2025) | ListBase",
+    "seo_description": "Download Заети в сферата на културата в България по пол по години (2011–2025) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table"
+    ]
+  }
+}
