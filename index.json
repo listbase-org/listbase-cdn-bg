@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-09T02:17:04.249Z",
-  "total_datasets": 576,
-  "total_records": 201050,
+  "generated": "2026-12-10T02:17:13.167Z",
+  "total_datasets": 577,
+  "total_records": 201070,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 77
+      "dataset_count": 78
     },
     {
       "id": "units",
@@ -16044,6 +16044,31 @@
         "xlsx": {
           "name": "bg-montana-zhelezopatni-gari_BG.xlsx",
           "size": 8593
+        }
+      }
+    },
+    {
+      "id": "bg-patnitsi-prevozeni-s-zhelezopaten-transport-po-godini",
+      "name": "Пътници, превозени с железопътен транспорт в България по години (2006–2025)",
+      "category": "transport",
+      "record_count": 20,
+      "columns": [
+        "godina",
+        "patnitsi_hilyadi",
+        "patnikokilometri_mln",
+        "sredno_razstoyanie_km"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+      "updated": "2026-12",
+      "size": 5495,
+      "files": {
+        "csv": {
+          "name": "bg-patnitsi-prevozeni-s-zhelezopaten-transport-po-godini_BG.csv",
+          "size": 653
+        },
+        "xlsx": {
+          "name": "bg-patnitsi-prevozeni-s-zhelezopaten-transport-po-godini_BG.xlsx",
+          "size": 7270
         }
       }
     },
