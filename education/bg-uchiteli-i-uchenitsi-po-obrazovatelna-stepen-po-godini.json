@@ -1,0 +1,288 @@
+{
+  "id": "bg-uchiteli-i-uchenitsi-po-obrazovatelna-stepen-po-godini",
+  "name": "Учители и ученици в България по образователна степен (2013–2024)",
+  "title": "Учители и ученици в България по образователна степен (2013–2024)",
+  "description": "Брой учители (предучилищно, начално, прогимназиално, гимназиално образование и преподаватели във висшето образование), брой деца и ученици по степени, общ брой учащи се на всички степени и съотношение ученици на един учител в България по години 2013–2024. Степените са по класификацията ISCED 2011 (0, 1, 2, 3, 5–8). Данни на Евростат (UOE).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "godina",
+      "label": "Godina",
+      "type": "number"
+    },
+    {
+      "key": "uchiteli_preduchilishtno",
+      "label": "Uchiteli Preduchilishtno",
+      "type": "number"
+    },
+    {
+      "key": "uchiteli_nachalno",
+      "label": "Uchiteli Nachalno",
+      "type": "number"
+    },
+    {
+      "key": "uchiteli_progimnazialno",
+      "label": "Uchiteli Progimnazialno",
+      "type": "number"
+    },
+    {
+      "key": "uchiteli_gimnazialno",
+      "label": "Uchiteli Gimnazialno",
+      "type": "number"
+    },
+    {
+      "key": "prepodavateli_visshe",
+      "label": "Prepodavateli Visshe",
+      "type": "number"
+    },
+    {
+      "key": "detsa_preduchilishtno",
+      "label": "Detsa Preduchilishtno",
+      "type": "number"
+    },
+    {
+      "key": "uchenitsi_nachalno",
+      "label": "Uchenitsi Nachalno",
+      "type": "number"
+    },
+    {
+      "key": "uchenitsi_progimnazialno",
+      "label": "Uchenitsi Progimnazialno",
+      "type": "number"
+    },
+    {
+      "key": "uchenitsi_gimnazialno",
+      "label": "Uchenitsi Gimnazialno",
+      "type": "number"
+    },
+    {
+      "key": "obshto_uchashti_vsichki_stepeni",
+      "label": "Obshto Uchashti Vsichki Stepeni",
+      "type": "number"
+    },
+    {
+      "key": "uchenitsi_na_uchitel_nachalno",
+      "label": "Uchenitsi Na Uchitel Nachalno",
+      "type": "number"
+    },
+    {
+      "key": "uchenitsi_na_uchitel_progimnazialno",
+      "label": "Uchenitsi Na Uchitel Progimnazialno",
+      "type": "number"
+    },
+    {
+      "key": "uchenitsi_na_uchitel_gimnazialno",
+      "label": "Uchenitsi Na Uchitel Gimnazialno",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "godina": 2013,
+      "uchiteli_preduchilishtno": 18509,
+      "uchiteli_nachalno": 14388,
+      "uchiteli_progimnazialno": 17330,
+      "uchiteli_gimnazialno": 22513,
+      "prepodavateli_visshe": 23456,
+      "detsa_preduchilishtno": 235015,
+      "uchenitsi_nachalno": 253675,
+      "uchenitsi_progimnazialno": 235476,
+      "uchenitsi_gimnazialno": 284093,
+      "obshto_uchashti_vsichki_stepeni": 1294682,
+      "uchenitsi_na_uchitel_nachalno": 17.7,
+      "uchenitsi_na_uchitel_progimnazialno": 13,
+      "uchenitsi_na_uchitel_gimnazialno": 12.2
+    },
+    {
+      "godina": 2014,
+      "uchiteli_preduchilishtno": 18769,
+      "uchiteli_nachalno": 14596,
+      "uchiteli_progimnazialno": 17278,
+      "uchiteli_gimnazialno": 21946,
+      "prepodavateli_visshe": 23012,
+      "detsa_preduchilishtno": 240622,
+      "uchenitsi_nachalno": 258840,
+      "uchenitsi_progimnazialno": 232110,
+      "uchenitsi_gimnazialno": 286804,
+      "obshto_uchashti_vsichki_stepeni": 1303836,
+      "uchenitsi_na_uchitel_nachalno": 17.8,
+      "uchenitsi_na_uchitel_progimnazialno": 13,
+      "uchenitsi_na_uchitel_gimnazialno": 12.2
+    },
+    {
+      "godina": 2015,
+      "uchiteli_preduchilishtno": 18982,
+      "uchiteli_nachalno": 14769,
+      "uchiteli_progimnazialno": 17170,
+      "uchiteli_gimnazialno": 21803,
+      "prepodavateli_visshe": 23743,
+      "detsa_preduchilishtno": 241123,
+      "uchenitsi_nachalno": 261793,
+      "uchenitsi_progimnazialno": 223664,
+      "uchenitsi_gimnazialno": 277734,
+      "obshto_uchashti_vsichki_stepeni": 1284910,
+      "uchenitsi_na_uchitel_nachalno": 17.8,
+      "uchenitsi_na_uchitel_progimnazialno": 12.8,
+      "uchenitsi_na_uchitel_gimnazialno": 12.2
+    },
+    {
+      "godina": 2016,
+      "uchiteli_preduchilishtno": 18857,
+      "uchiteli_nachalno": 14876,
+      "uchiteli_progimnazialno": 17096,
+      "uchiteli_gimnazialno": 21450,
+      "prepodavateli_visshe": 22604,
+      "detsa_preduchilishtno": 232025,
+      "uchenitsi_nachalno": 261969,
+      "uchenitsi_progimnazialno": 221044,
+      "uchenitsi_gimnazialno": 266043,
+      "obshto_uchashti_vsichki_stepeni": 1249109,
+      "uchenitsi_na_uchitel_nachalno": 17.7,
+      "uchenitsi_na_uchitel_progimnazialno": 12.9,
+      "uchenitsi_na_uchitel_gimnazialno": 12.1
+    },
+    {
+      "godina": 2017,
+      "uchiteli_preduchilishtno": 18344,
+      "uchiteli_nachalno": 17393,
+      "uchiteli_progimnazialno": 17564,
+      "uchiteli_gimnazialno": 20646,
+      "prepodavateli_visshe": 22223,
+      "detsa_preduchilishtno": 224380,
+      "uchenitsi_nachalno": 264503,
+      "uchenitsi_progimnazialno": 223404,
+      "uchenitsi_gimnazialno": 262182,
+      "obshto_uchashti_vsichki_stepeni": 1225703,
+      "uchenitsi_na_uchitel_nachalno": 15.3,
+      "uchenitsi_na_uchitel_progimnazialno": 12.5,
+      "uchenitsi_na_uchitel_gimnazialno": 12.4
+    },
+    {
+      "godina": 2018,
+      "uchiteli_preduchilishtno": 18029,
+      "uchiteli_nachalno": 19225,
+      "uchiteli_progimnazialno": 17318,
+      "uchiteli_gimnazialno": 21467,
+      "prepodavateli_visshe": 21914,
+      "detsa_preduchilishtno": 220877,
+      "uchenitsi_nachalno": 262735,
+      "uchenitsi_progimnazialno": 200538,
+      "uchenitsi_gimnazialno": 289127,
+      "obshto_uchashti_vsichki_stepeni": 1210704,
+      "uchenitsi_na_uchitel_nachalno": 13.7,
+      "uchenitsi_na_uchitel_progimnazialno": 11.4,
+      "uchenitsi_na_uchitel_gimnazialno": 13
+    },
+    {
+      "godina": 2019,
+      "uchiteli_preduchilishtno": 18132,
+      "uchiteli_nachalno": 20668,
+      "uchiteli_progimnazialno": 17417,
+      "uchiteli_gimnazialno": 21768,
+      "prepodavateli_visshe": 21756,
+      "detsa_preduchilishtno": 218767,
+      "uchenitsi_nachalno": 256857,
+      "uchenitsi_progimnazialno": 199394,
+      "uchenitsi_gimnazialno": 281563,
+      "obshto_uchashti_vsichki_stepeni": 1186933,
+      "uchenitsi_na_uchitel_nachalno": 12.5,
+      "uchenitsi_na_uchitel_progimnazialno": 11.2,
+      "uchenitsi_na_uchitel_gimnazialno": 12.5
+    },
+    {
+      "godina": 2020,
+      "uchiteli_preduchilishtno": 18806,
+      "uchiteli_nachalno": 22340,
+      "uchiteli_progimnazialno": 18227,
+      "uchiteli_gimnazialno": 22187,
+      "prepodavateli_visshe": 20894,
+      "detsa_preduchilishtno": 217867,
+      "uchenitsi_nachalno": 248354,
+      "uchenitsi_progimnazialno": 198514,
+      "uchenitsi_gimnazialno": 274024,
+      "obshto_uchashti_vsichki_stepeni": 1166128,
+      "uchenitsi_na_uchitel_nachalno": 11.2,
+      "uchenitsi_na_uchitel_progimnazialno": 10.8,
+      "uchenitsi_na_uchitel_gimnazialno": 12.1
+    },
+    {
+      "godina": 2021,
+      "uchiteli_preduchilishtno": 18185,
+      "uchiteli_nachalno": 22885,
+      "uchiteli_progimnazialno": 18831,
+      "uchiteli_gimnazialno": 22922,
+      "prepodavateli_visshe": 20716,
+      "detsa_preduchilishtno": 215666,
+      "uchenitsi_nachalno": 237737,
+      "uchenitsi_progimnazialno": 198501,
+      "uchenitsi_gimnazialno": 277674,
+      "obshto_uchashti_vsichki_stepeni": 1156555,
+      "uchenitsi_na_uchitel_nachalno": 10.4,
+      "uchenitsi_na_uchitel_progimnazialno": 10.5,
+      "uchenitsi_na_uchitel_gimnazialno": 12.1
+    },
+    {
+      "godina": 2022,
+      "uchiteli_preduchilishtno": 18726,
+      "uchiteli_nachalno": 23200,
+      "uchiteli_progimnazialno": 18640,
+      "uchiteli_gimnazialno": 23182,
+      "prepodavateli_visshe": 20695,
+      "detsa_preduchilishtno": 214847,
+      "uchenitsi_nachalno": 233548,
+      "uchenitsi_progimnazialno": 198489,
+      "uchenitsi_gimnazialno": 285027,
+      "obshto_uchashti_vsichki_stepeni": 1159605,
+      "uchenitsi_na_uchitel_nachalno": 10.2,
+      "uchenitsi_na_uchitel_progimnazialno": 10.6,
+      "uchenitsi_na_uchitel_gimnazialno": 11.9
+    },
+    {
+      "godina": 2023,
+      "uchiteli_preduchilishtno": 18830,
+      "uchiteli_nachalno": 23192,
+      "uchiteli_progimnazialno": 20140,
+      "uchiteli_gimnazialno": 22363,
+      "prepodavateli_visshe": 20882,
+      "detsa_preduchilishtno": 216481,
+      "uchenitsi_nachalno": 232742,
+      "uchenitsi_progimnazialno": 193490,
+      "uchenitsi_gimnazialno": 291334,
+      "obshto_uchashti_vsichki_stepeni": 1155980,
+      "uchenitsi_na_uchitel_nachalno": 10.2,
+      "uchenitsi_na_uchitel_progimnazialno": 9.6,
+      "uchenitsi_na_uchitel_gimnazialno": 12.7
+    },
+    {
+      "godina": 2024,
+      "uchiteli_preduchilishtno": 19236,
+      "uchiteli_nachalno": 22710,
+      "uchiteli_progimnazialno": 20464,
+      "uchiteli_gimnazialno": 23370,
+      "prepodavateli_visshe": 21098,
+      "detsa_preduchilishtno": 216857,
+      "uchenitsi_nachalno": 234521,
+      "uchenitsi_progimnazialno": 186155,
+      "uchenitsi_gimnazialno": 299071,
+      "obshto_uchashti_vsichki_stepeni": 1132983,
+      "uchenitsi_na_uchitel_nachalno": 10.4,
+      "uchenitsi_na_uchitel_progimnazialno": 9.1,
+      "uchenitsi_na_uchitel_gimnazialno": 12.4
+    }
+  ],
+  "meta": {
+    "title": "Учители и ученици в България по образователна степен (2013–2024) - Free Download",
+    "description": "Брой учители (предучилищно, начално, прогимназиално, гимназиално образование и преподаватели във висшето образование), брой деца и ученици по степени, общ брой учащи се на всички степени и съотношение ученици на един учител в България по години 2013–2024. Степените са по класификацията ISCED 2011 (0, 1, 2, 3, 5–8). Данни на Евростат (UOE). Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Учители и ученици в България по образователна степен (2013–2024) | ListBase",
+    "seo_description": "Download Учители и ученици в България по образователна степен (2013–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table"
+    ]
+  }
+}

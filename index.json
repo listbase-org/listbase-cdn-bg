@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-10T02:17:13.167Z",
-  "total_datasets": 577,
-  "total_records": 201070,
+  "generated": "2026-12-10T02:17:26.174Z",
+  "total_datasets": 578,
+  "total_records": 201082,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 34
+      "dataset_count": 35
     },
     {
       "id": "entertainment",
@@ -2036,6 +2036,41 @@
         "xlsx": {
           "name": "bg-uchilishta-registar_BG.xlsx",
           "size": 200384
+        }
+      }
+    },
+    {
+      "id": "bg-uchiteli-i-uchenitsi-po-obrazovatelna-stepen-po-godini",
+      "name": "Учители и ученици в България по образователна степен (2013–2024)",
+      "category": "education",
+      "record_count": 12,
+      "columns": [
+        "godina",
+        "uchiteli_preduchilishtno",
+        "uchiteli_nachalno",
+        "uchiteli_progimnazialno",
+        "uchiteli_gimnazialno",
+        "prepodavateli_visshe",
+        "detsa_preduchilishtno",
+        "uchenitsi_nachalno",
+        "uchenitsi_progimnazialno",
+        "uchenitsi_gimnazialno",
+        "obshto_uchashti_vsichki_stepeni",
+        "uchenitsi_na_uchitel_nachalno",
+        "uchenitsi_na_uchitel_progimnazialno",
+        "uchenitsi_na_uchitel_gimnazialno"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+      "updated": "2026-12",
+      "size": 11165,
+      "files": {
+        "csv": {
+          "name": "bg-uchiteli-i-uchenitsi-po-obrazovatelna-stepen-po-godini_BG.csv",
+          "size": 1725
+        },
+        "xlsx": {
+          "name": "bg-uchiteli-i-uchenitsi-po-obrazovatelna-stepen-po-godini_BG.xlsx",
+          "size": 7987
         }
       }
     },
