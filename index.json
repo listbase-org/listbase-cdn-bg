@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-11T02:17:13.060Z",
-  "total_datasets": 580,
-  "total_records": 201144,
+  "generated": "2026-12-11T02:17:24.957Z",
+  "total_datasets": 581,
+  "total_records": 201192,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -14391,6 +14391,33 @@
         "xlsx": {
           "name": "bg-imeni-dni-kalendar_BG.xlsx",
           "size": 14441
+        }
+      }
+    },
+    {
+      "id": "bg-lyatno-chasovo-vreme-dati-na-prehod-po-godini",
+      "name": "Лятно часово време в България – дати на преминаване по години (1979–2026)",
+      "category": "time",
+      "record_count": 48,
+      "columns": [
+        "year",
+        "start_date",
+        "start_clock_change",
+        "end_date",
+        "end_clock_change",
+        "summer_time_days"
+      ],
+      "source": "https://github.com/eggert/tz/blob/main/europe",
+      "updated": "2026-12",
+      "size": 13707,
+      "files": {
+        "csv": {
+          "name": "bg-lyatno-chasovo-vreme-dati-na-prehod-po-godini_BG.csv",
+          "size": 3692
+        },
+        "xlsx": {
+          "name": "bg-lyatno-chasovo-vreme-dati-na-prehod-po-godini_BG.xlsx",
+          "size": 8600
         }
       }
     },

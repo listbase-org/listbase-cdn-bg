@@ -1,0 +1,440 @@
+{
+  "id": "bg-lyatno-chasovo-vreme-dati-na-prehod-po-godini",
+  "name": "Лятно часово време в България – дати на преминаване по години (1979–2026)",
+  "title": "Лятно часово време в България – дати на преминаване по години (1979–2026)",
+  "description": "Дати и часове на преминаване към лятно часово време и обратно в България за всяка година от 1979 до 2026 г., с местния час на преместване на стрелките и продължителността на лятното време в дни (лятно време EEST = UTC+3, стандартно EET = UTC+2). Данните са изведени от базата данни за часовите зони IANA tz (зона Europe/Sofia).",
+  "category": "time",
+  "source": "https://github.com/eggert/tz/blob/main/europe",
+  "source_url": "https://github.com/eggert/tz/blob/main/europe",
+  "updated": "2026-12",
+  "record_count": 48,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "start_date",
+      "label": "Start Date",
+      "type": "date"
+    },
+    {
+      "key": "start_clock_change",
+      "label": "Start Clock Change",
+      "type": "string"
+    },
+    {
+      "key": "end_date",
+      "label": "End Date",
+      "type": "date"
+    },
+    {
+      "key": "end_clock_change",
+      "label": "End Clock Change",
+      "type": "string"
+    },
+    {
+      "key": "summer_time_days",
+      "label": "Summer Time Days",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1979,
+      "start_date": "1979-04-01",
+      "start_clock_change": "23:00 → 00:00",
+      "end_date": "1979-10-01",
+      "end_clock_change": "01:00 → 00:00",
+      "summer_time_days": 183
+    },
+    {
+      "year": 1980,
+      "start_date": "1980-04-06",
+      "start_clock_change": "23:00 → 00:00",
+      "end_date": "1980-09-29",
+      "end_clock_change": "01:00 → 00:00",
+      "summer_time_days": 176
+    },
+    {
+      "year": 1981,
+      "start_date": "1981-04-05",
+      "start_clock_change": "23:00 → 00:00",
+      "end_date": "1981-09-27",
+      "end_clock_change": "02:00 → 01:00",
+      "summer_time_days": 175
+    },
+    {
+      "year": 1982,
+      "start_date": "1982-04-04",
+      "start_clock_change": "23:00 → 00:00",
+      "end_date": "1982-09-26",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 175
+    },
+    {
+      "year": 1983,
+      "start_date": "1983-03-27",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1983-09-25",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 182
+    },
+    {
+      "year": 1984,
+      "start_date": "1984-03-25",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1984-09-30",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 189
+    },
+    {
+      "year": 1985,
+      "start_date": "1985-03-31",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1985-09-29",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 182
+    },
+    {
+      "year": 1986,
+      "start_date": "1986-03-30",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1986-09-28",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 182
+    },
+    {
+      "year": 1987,
+      "start_date": "1987-03-29",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1987-09-27",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 182
+    },
+    {
+      "year": 1988,
+      "start_date": "1988-03-27",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1988-09-25",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 182
+    },
+    {
+      "year": 1989,
+      "start_date": "1989-03-26",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1989-09-24",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 182
+    },
+    {
+      "year": 1990,
+      "start_date": "1990-03-25",
+      "start_clock_change": "02:00 → 03:00",
+      "end_date": "1990-09-30",
+      "end_clock_change": "03:00 → 02:00",
+      "summer_time_days": 189
+    },
+    {
+      "year": 1991,
+      "start_date": "1991-03-31",
+      "start_clock_change": "00:00 → 01:00",
+      "end_date": "1991-09-28",
+      "end_clock_change": "00:00 → 23:00",
+      "summer_time_days": 181
+    },
+    {
+      "year": 1992,
+      "start_date": "1992-03-29",
+      "start_clock_change": "00:00 → 01:00",
+      "end_date": "1992-09-26",
+      "end_clock_change": "00:00 → 23:00",
+      "summer_time_days": 181
+    },
+    {
+      "year": 1993,
+      "start_date": "1993-03-28",
+      "start_clock_change": "00:00 → 01:00",
+      "end_date": "1993-09-25",
+      "end_clock_change": "00:00 → 23:00",
+      "summer_time_days": 181
+    },
+    {
+      "year": 1994,
+      "start_date": "1994-03-27",
+      "start_clock_change": "00:00 → 01:00",
+      "end_date": "1994-09-24",
+      "end_clock_change": "00:00 → 23:00",
+      "summer_time_days": 181
+    },
+    {
+      "year": 1995,
+      "start_date": "1995-03-26",
+      "start_clock_change": "00:00 → 01:00",
+      "end_date": "1995-09-23",
+      "end_clock_change": "00:00 → 23:00",
+      "summer_time_days": 181
+    },
+    {
+      "year": 1996,
+      "start_date": "1996-03-31",
+      "start_clock_change": "00:00 → 01:00",
+      "end_date": "1996-10-26",
+      "end_clock_change": "00:00 → 23:00",
+      "summer_time_days": 209
+    },
+    {
+      "year": 1997,
+      "start_date": "1997-03-30",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "1997-10-26",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 1998,
+      "start_date": "1998-03-29",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "1998-10-25",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 1999,
+      "start_date": "1999-03-28",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "1999-10-31",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2000,
+      "start_date": "2000-03-26",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2000-10-29",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2001,
+      "start_date": "2001-03-25",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2001-10-28",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2002,
+      "start_date": "2002-03-31",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2002-10-27",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2003,
+      "start_date": "2003-03-30",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2003-10-26",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2004,
+      "start_date": "2004-03-28",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2004-10-31",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2005,
+      "start_date": "2005-03-27",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2005-10-30",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2006,
+      "start_date": "2006-03-26",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2006-10-29",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2007,
+      "start_date": "2007-03-25",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2007-10-28",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2008,
+      "start_date": "2008-03-30",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2008-10-26",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2009,
+      "start_date": "2009-03-29",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2009-10-25",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2010,
+      "start_date": "2010-03-28",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2010-10-31",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2011,
+      "start_date": "2011-03-27",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2011-10-30",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2012,
+      "start_date": "2012-03-25",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2012-10-28",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2013,
+      "start_date": "2013-03-31",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2013-10-27",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2014,
+      "start_date": "2014-03-30",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2014-10-26",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2015,
+      "start_date": "2015-03-29",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2015-10-25",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2016,
+      "start_date": "2016-03-27",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2016-10-30",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2017,
+      "start_date": "2017-03-26",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2017-10-29",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2018,
+      "start_date": "2018-03-25",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2018-10-28",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2019,
+      "start_date": "2019-03-31",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2019-10-27",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2020,
+      "start_date": "2020-03-29",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2020-10-25",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2021,
+      "start_date": "2021-03-28",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2021-10-31",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2022,
+      "start_date": "2022-03-27",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2022-10-30",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2023,
+      "start_date": "2023-03-26",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2023-10-29",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 217
+    },
+    {
+      "year": 2024,
+      "start_date": "2024-03-31",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2024-10-27",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2025,
+      "start_date": "2025-03-30",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2025-10-26",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    },
+    {
+      "year": 2026,
+      "start_date": "2026-03-29",
+      "start_clock_change": "03:00 → 04:00",
+      "end_date": "2026-10-25",
+      "end_clock_change": "04:00 → 03:00",
+      "summer_time_days": 210
+    }
+  ],
+  "meta": {
+    "title": "Лятно часово време в България – дати на преминаване по години (1979–2026) - Free Download",
+    "description": "Дати и часове на преминаване към лятно часово време и обратно в България за всяка година от 1979 до 2026 г., с местния час на преместване на стрелките и продължителността на лятното време в дни (лятно време EEST = UTC+3, стандартно EET = UTC+2). Данните са изведени от базата данни за часовите зони IANA tz (зона Europe/Sofia). Contains 48 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Лятно часово време в България – дати на преминаване по години (1979–2026) | ListBase",
+    "seo_description": "Download Лятно часово време в България – дати на преминаване по години (1979–2026) — 48 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 48 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://github.com/eggert/tz/blob/main/europe"
+    ]
+  }
+}
