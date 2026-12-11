@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-10T02:39:45.072Z",
-  "total_datasets": 579,
-  "total_records": 201097,
+  "generated": "2026-12-11T02:17:13.060Z",
+  "total_datasets": 580,
+  "total_records": 201144,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -13377,6 +13377,30 @@
         "xlsx": {
           "name": "bg-gaskopodobni-ptitsi_BG.xlsx",
           "size": 8260
+        }
+      }
+    },
+    {
+      "id": "bg-instituti-na-ban-po-napravleniya",
+      "name": "Институти на Българската академия на науките по научни направления",
+      "category": "science",
+      "record_count": 47,
+      "columns": [
+        "name",
+        "research_area",
+        "origin_note"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Институти_на_БАН",
+      "updated": "2026-12",
+      "size": 17908,
+      "files": {
+        "csv": {
+          "name": "bg-instituti-na-ban-po-napravleniya_BG.csv",
+          "size": 12001
+        },
+        "xlsx": {
+          "name": "bg-instituti-na-ban-po-napravleniya_BG.xlsx",
+          "size": 9317
         }
       }
     },
