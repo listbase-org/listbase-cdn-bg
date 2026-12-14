@@ -1,0 +1,1668 @@
+{
+  "id": "bg-balgarski-kompozitori",
+  "name": "Български композитори – години на раждане и смърт",
+  "title": "Български композитори – години на раждане и смърт",
+  "description": "Списък на български композитори (с гражданство България и статия в българската Уикипедия) с година на раждане, година на смърт и място на раждане. Данни от Уикиданни (CC0).",
+  "category": "music",
+  "source": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ36834%3B%20wdt%3AP27%20wd%3AQ219%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27bg%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27bg%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Fbg.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+  "source_url": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ36834%3B%20wdt%3AP27%20wd%3AQ219%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27bg%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27bg%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Fbg.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+  "updated": "2026-12",
+  "record_count": 231,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    },
+    {
+      "key": "birth_place",
+      "label": "Birth Place",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Добри Чинтулов",
+      "birth_year": 1822,
+      "death_year": 1886,
+      "birth_place": "Сливен",
+      "wikidata": "Q5286719"
+    },
+    {
+      "name": "Янко Мустаков (музикант)",
+      "birth_year": 1842,
+      "death_year": 1881,
+      "birth_place": "Трявна",
+      "wikidata": "Q12299756"
+    },
+    {
+      "name": "Анастас Стоянов",
+      "birth_year": 1854,
+      "death_year": 1930,
+      "birth_place": "Шумен",
+      "wikidata": "Q23024165"
+    },
+    {
+      "name": "Емануил Манолов",
+      "birth_year": 1858,
+      "death_year": 1902,
+      "birth_place": "Габрово",
+      "wikidata": "Q5369218"
+    },
+    {
+      "name": "Атанас Бадев",
+      "birth_year": 1860,
+      "death_year": 1908,
+      "birth_place": "Прилеп",
+      "wikidata": "Q3398755"
+    },
+    {
+      "name": "Цветан Радославов",
+      "birth_year": 1863,
+      "death_year": 1931,
+      "birth_place": "Свищов",
+      "wikidata": "Q721642"
+    },
+    {
+      "name": "Петър Дънов",
+      "birth_year": 1864,
+      "death_year": 1944,
+      "birth_place": "Николаевка",
+      "wikidata": "Q2073176"
+    },
+    {
+      "name": "Руси Коджаманов",
+      "birth_year": 1866,
+      "death_year": 1933,
+      "birth_place": "Вардун",
+      "wikidata": "Q19810263"
+    },
+    {
+      "name": "Ангел Букорещлиев",
+      "birth_year": 1870,
+      "death_year": 1950,
+      "birth_place": "Плевня",
+      "wikidata": "Q12271838"
+    },
+    {
+      "name": "Панайот Пипков",
+      "birth_year": 1871,
+      "death_year": 1942,
+      "birth_place": "Пловдив",
+      "wikidata": "Q2048895"
+    },
+    {
+      "name": "Георги Шагунов",
+      "birth_year": 1873,
+      "death_year": 1948,
+      "birth_place": "Пловдив",
+      "wikidata": "Q1509248"
+    },
+    {
+      "name": "Димитър Хаджигеоргиев",
+      "birth_year": 1873,
+      "death_year": 1932,
+      "birth_place": "Стара Загора",
+      "wikidata": "Q12278662"
+    },
+    {
+      "name": "Добри Христов",
+      "birth_year": 1875,
+      "death_year": 1941,
+      "birth_place": "Варна",
+      "wikidata": "Q1233402"
+    },
+    {
+      "name": "Камен Луков",
+      "birth_year": 1875,
+      "death_year": 1949,
+      "birth_place": "Копиловци",
+      "wikidata": "Q12282484"
+    },
+    {
+      "name": "Велико Дюкмеджиев",
+      "birth_year": 1877,
+      "death_year": 1958,
+      "birth_place": "Шумен",
+      "wikidata": "Q65132025"
+    },
+    {
+      "name": "Богдана Гюзелева-Вулпе",
+      "birth_year": 1878,
+      "death_year": 1932,
+      "birth_place": "Велико Търново",
+      "wikidata": "Q12273452"
+    },
+    {
+      "name": "Михаил Кочев",
+      "birth_year": 1878,
+      "death_year": 1940,
+      "birth_place": "Чирпан",
+      "wikidata": "Q12287087"
+    },
+    {
+      "name": "Тодор Пъндев",
+      "birth_year": 1878,
+      "death_year": 1946,
+      "birth_place": "Стара Загора",
+      "wikidata": "Q66499241"
+    },
+    {
+      "name": "Александър Кръстев",
+      "birth_year": 1879,
+      "death_year": 1945,
+      "birth_place": "Видин",
+      "wikidata": "Q19826030"
+    },
+    {
+      "name": "Иван Скордев",
+      "birth_year": 1879,
+      "death_year": 1953,
+      "birth_place": "Казанлък",
+      "wikidata": "Q56117180"
+    },
+    {
+      "name": "Петко Наумов",
+      "birth_year": 1879,
+      "death_year": 1933,
+      "birth_place": "Берковица",
+      "wikidata": "Q20671120"
+    },
+    {
+      "name": "Александър Морфов",
+      "birth_year": 1880,
+      "death_year": 1934,
+      "birth_place": "Пловдив",
+      "wikidata": "Q12077611"
+    },
+    {
+      "name": "Тодор Наумов",
+      "birth_year": 1883,
+      "death_year": 1941,
+      "birth_place": "Велес",
+      "wikidata": "Q60169608"
+    },
+    {
+      "name": "Милан Митов",
+      "birth_year": 1884,
+      "death_year": 1972,
+      "birth_place": "Лом",
+      "wikidata": "Q96277813"
+    },
+    {
+      "name": "Апостол Николаев-Струмски",
+      "birth_year": 1886,
+      "death_year": 1971,
+      "birth_place": "София",
+      "wikidata": "Q18274785"
+    },
+    {
+      "name": "Драгия Тумангелов",
+      "birth_year": 1886,
+      "death_year": 1961,
+      "birth_place": "Копривщица",
+      "wikidata": "Q22696431"
+    },
+    {
+      "name": "Никола Атанасов",
+      "birth_year": 1886,
+      "death_year": 1969,
+      "birth_place": "Кюстендил",
+      "wikidata": "Q1990569"
+    },
+    {
+      "name": "Васил Божинов",
+      "birth_year": 1888,
+      "death_year": 1966,
+      "birth_place": "Хасково",
+      "wikidata": "Q2552035"
+    },
+    {
+      "name": "Людмила Прокопова",
+      "birth_year": 1888,
+      "death_year": 1959,
+      "birth_place": "Храдец Кралове",
+      "wikidata": "Q4380347"
+    },
+    {
+      "name": "Андрей Стоянов",
+      "birth_year": 1890,
+      "death_year": 1969,
+      "birth_place": "Шумен",
+      "wikidata": "Q503066"
+    },
+    {
+      "name": "Мишо Тодоров",
+      "birth_year": 1890,
+      "death_year": 1967,
+      "birth_place": "Сливен",
+      "wikidata": "Q26932318"
+    },
+    {
+      "name": "Георги Спасов",
+      "birth_year": 1891,
+      "death_year": 1953,
+      "birth_place": "Лом",
+      "wikidata": "Q12276703"
+    },
+    {
+      "name": "Обретен Евстатиев",
+      "birth_year": 1891,
+      "death_year": 1946,
+      "birth_place": "Лом",
+      "wikidata": "Q108898136"
+    },
+    {
+      "name": "Асен Карастоянов",
+      "birth_year": 1893,
+      "death_year": 1976,
+      "birth_place": "Самоков",
+      "wikidata": "Q723655"
+    },
+    {
+      "name": "Венедикт Бобчевски",
+      "birth_year": 1895,
+      "death_year": 1957,
+      "birth_place": "Варна",
+      "wikidata": "Q12275037"
+    },
+    {
+      "name": "Петко Стайнов",
+      "birth_year": 1896,
+      "death_year": 1977,
+      "birth_place": "Казанлък",
+      "wikidata": "Q2002568"
+    },
+    {
+      "name": "Хераклит Несторов",
+      "birth_year": 1896,
+      "death_year": 1940,
+      "birth_place": "",
+      "wikidata": "Q44387082"
+    },
+    {
+      "name": "Дико Илиев",
+      "birth_year": 1898,
+      "death_year": 1984,
+      "birth_place": "Карлуково",
+      "wikidata": "Q12278093"
+    },
+    {
+      "name": "Панчо Владигеров",
+      "birth_year": 1899,
+      "death_year": 1978,
+      "birth_place": "Цюрих",
+      "wikidata": "Q528781"
+    },
+    {
+      "name": "Боян Икономов",
+      "birth_year": 1900,
+      "death_year": 1973,
+      "birth_place": "Никопол",
+      "wikidata": "Q891136"
+    },
+    {
+      "name": "Димитър Ненов",
+      "birth_year": 1901,
+      "death_year": 1953,
+      "birth_place": "Разград",
+      "wikidata": "Q1225831"
+    },
+    {
+      "name": "Борис Левиев",
+      "birth_year": 1902,
+      "death_year": 1968,
+      "birth_place": "София",
+      "wikidata": "Q19826038"
+    },
+    {
+      "name": "Веселин Стоянов",
+      "birth_year": 1902,
+      "death_year": 1969,
+      "birth_place": "Шумен",
+      "wikidata": "Q1953561"
+    },
+    {
+      "name": "Филип Кутев",
+      "birth_year": 1903,
+      "death_year": 1982,
+      "birth_place": "Айтос",
+      "wikidata": "Q5448494"
+    },
+    {
+      "name": "Георги Димитров",
+      "birth_year": 1904,
+      "death_year": 1979,
+      "birth_place": "Белоградчик",
+      "wikidata": "Q12276400"
+    },
+    {
+      "name": "Любомир Пипков",
+      "birth_year": 1904,
+      "death_year": 1974,
+      "birth_place": "Ловеч",
+      "wikidata": "Q1866762"
+    },
+    {
+      "name": "Георги Златев-Черкин",
+      "birth_year": 1905,
+      "death_year": 1977,
+      "birth_place": "Русе",
+      "wikidata": "Q1509255"
+    },
+    {
+      "name": "Асен Овчаров",
+      "birth_year": 1906,
+      "death_year": 1972,
+      "birth_place": "Харманли",
+      "wikidata": "Q21023260"
+    },
+    {
+      "name": "Стефан Сугарев",
+      "birth_year": 1907,
+      "death_year": 1958,
+      "birth_place": "Самоков",
+      "wikidata": "Q12295309"
+    },
+    {
+      "name": "Марин Големинов",
+      "birth_year": 1908,
+      "death_year": 2000,
+      "birth_place": "Кюстендил",
+      "wikidata": "Q1356380"
+    },
+    {
+      "name": "Йосиф Йосифов (диригент)",
+      "birth_year": 1911,
+      "death_year": 2001,
+      "birth_place": "Казанлък",
+      "wikidata": "Q4206030"
+    },
+    {
+      "name": "Йосиф Цанков",
+      "birth_year": 1911,
+      "death_year": 1971,
+      "birth_place": "Русе",
+      "wikidata": "Q12282258"
+    },
+    {
+      "name": "Димитър Домузчиев",
+      "birth_year": 1912,
+      "death_year": 1972,
+      "birth_place": "Сливен",
+      "wikidata": "Q12278331"
+    },
+    {
+      "name": "Парашкев Хаджиев",
+      "birth_year": 1912,
+      "death_year": 1992,
+      "birth_place": "София",
+      "wikidata": "Q2051861"
+    },
+    {
+      "name": "Асен Диамандиев",
+      "birth_year": 1915,
+      "death_year": 2009,
+      "birth_place": "Пловдив",
+      "wikidata": "Q24007777"
+    },
+    {
+      "name": "Димитър Сагаев",
+      "birth_year": 1915,
+      "death_year": 2003,
+      "birth_place": "Пловдив",
+      "wikidata": "Q5277445"
+    },
+    {
+      "name": "Найден Геров",
+      "birth_year": 1916,
+      "death_year": 1989,
+      "birth_place": "Пловдив",
+      "wikidata": "Q17409275"
+    },
+    {
+      "name": "Петър Христосков",
+      "birth_year": 1917,
+      "death_year": 2006,
+      "birth_place": "София",
+      "wikidata": "Q19826074"
+    },
+    {
+      "name": "Виктор Райчев",
+      "birth_year": 1920,
+      "death_year": 1999,
+      "birth_place": "София",
+      "wikidata": "Q12275267"
+    },
+    {
+      "name": "Коста Колев",
+      "birth_year": 1921,
+      "death_year": 2010,
+      "birth_place": "Кортен",
+      "wikidata": "Q12283788"
+    },
+    {
+      "name": "Мара Петрова",
+      "birth_year": 1921,
+      "death_year": 1997,
+      "birth_place": "Сливен",
+      "wikidata": "Q12285869"
+    },
+    {
+      "name": "Тодор Попов",
+      "birth_year": 1921,
+      "death_year": 2000,
+      "birth_place": "Дряново",
+      "wikidata": "Q2764198"
+    },
+    {
+      "name": "Александър Райчев",
+      "birth_year": 1922,
+      "death_year": 2003,
+      "birth_place": "Лом",
+      "wikidata": "Q16015959"
+    },
+    {
+      "name": "Лазар Николов",
+      "birth_year": 1922,
+      "death_year": 2005,
+      "birth_place": "Бургас",
+      "wikidata": "Q1806499"
+    },
+    {
+      "name": "Веселин Ненов",
+      "birth_year": 1923,
+      "death_year": 2022,
+      "birth_place": "Варна",
+      "wikidata": "Q130554331"
+    },
+    {
+      "name": "Петър Ступел",
+      "birth_year": 1923,
+      "death_year": 1997,
+      "birth_place": "София",
+      "wikidata": "Q4803869"
+    },
+    {
+      "name": "Стефан Ременков",
+      "birth_year": 1923,
+      "death_year": 1988,
+      "birth_place": "Силистра",
+      "wikidata": "Q15706525"
+    },
+    {
+      "name": "Трифон Силяновски",
+      "birth_year": 1923,
+      "death_year": 2005,
+      "birth_place": "София",
+      "wikidata": "Q7843286"
+    },
+    {
+      "name": "Георги Тутев",
+      "birth_year": 1924,
+      "death_year": 1994,
+      "birth_place": "София",
+      "wikidata": "Q5547245"
+    },
+    {
+      "name": "Константин Илиев (диригент)",
+      "birth_year": 1924,
+      "death_year": 1988,
+      "birth_place": "София",
+      "wikidata": "Q12283550"
+    },
+    {
+      "name": "Здравко Манолов",
+      "birth_year": 1925,
+      "death_year": 1983,
+      "birth_place": "Пловдив",
+      "wikidata": "Q20804007"
+    },
+    {
+      "name": "Лилчо Борисов",
+      "birth_year": 1925,
+      "death_year": 1996,
+      "birth_place": "София",
+      "wikidata": "Q19825982"
+    },
+    {
+      "name": "Николай Кауфман",
+      "birth_year": 1925,
+      "death_year": 2018,
+      "birth_place": "Русе",
+      "wikidata": "Q1656381"
+    },
+    {
+      "name": "Арам Берберян-Датев",
+      "birth_year": 1926,
+      "death_year": 2011,
+      "birth_place": "Варна",
+      "wikidata": "Q60484196"
+    },
+    {
+      "name": "Атанас Бояджиев (композитор)",
+      "birth_year": 1926,
+      "death_year": 2017,
+      "birth_place": "София",
+      "wikidata": "Q12272549"
+    },
+    {
+      "name": "Георги Ганев",
+      "birth_year": 1927,
+      "death_year": 2007,
+      "birth_place": "Асеновград",
+      "wikidata": "Q23928675"
+    },
+    {
+      "name": "Драгомир Ненов",
+      "birth_year": 1927,
+      "death_year": 2016,
+      "birth_place": "Варна",
+      "wikidata": "Q25252209"
+    },
+    {
+      "name": "Иван Димов",
+      "birth_year": 1927,
+      "death_year": 2009,
+      "birth_place": "Казанлък",
+      "wikidata": "Q136029987"
+    },
+    {
+      "name": "Кирил Цибулка",
+      "birth_year": 1927,
+      "death_year": 1997,
+      "birth_place": "София",
+      "wikidata": "Q1743443"
+    },
+    {
+      "name": "Симеон Пиронков",
+      "birth_year": 1927,
+      "death_year": 2000,
+      "birth_place": "Лом",
+      "wikidata": "Q5159669"
+    },
+    {
+      "name": "Александър Танев (композитор)",
+      "birth_year": 1928,
+      "death_year": 1996,
+      "birth_place": "Будапеща",
+      "wikidata": "Q12271577"
+    },
+    {
+      "name": "Анастас Наумов",
+      "birth_year": 1928,
+      "death_year": 2015,
+      "birth_place": "Варна",
+      "wikidata": "Q26205738"
+    },
+    {
+      "name": "Добри Палиев",
+      "birth_year": 1928,
+      "death_year": 1997,
+      "birth_place": "Перник",
+      "wikidata": "Q12278868"
+    },
+    {
+      "name": "Зорница Попова",
+      "birth_year": 1928,
+      "death_year": 1994,
+      "birth_place": "София",
+      "wikidata": "Q12280600"
+    },
+    {
+      "name": "Иван Маринов",
+      "birth_year": 1928,
+      "death_year": 2003,
+      "birth_place": "София",
+      "wikidata": "Q6096901"
+    },
+    {
+      "name": "Алексис Вайсенберг",
+      "birth_year": 1929,
+      "death_year": 2012,
+      "birth_place": "София",
+      "wikidata": "Q712128"
+    },
+    {
+      "name": "Димитър Вълчев",
+      "birth_year": 1929,
+      "death_year": 1995,
+      "birth_place": "Асеновград",
+      "wikidata": "Q23894933"
+    },
+    {
+      "name": "Димитър Тъпков",
+      "birth_year": 1929,
+      "death_year": 2011,
+      "birth_place": "София",
+      "wikidata": "Q12278654"
+    },
+    {
+      "name": "Филип Аврамов (композитор)",
+      "birth_year": 1929,
+      "death_year": 1997,
+      "birth_place": "Градево",
+      "wikidata": "Q28532496"
+    },
+    {
+      "name": "Вера Баева",
+      "birth_year": 1930,
+      "death_year": 2017,
+      "birth_place": "Бургас",
+      "wikidata": "Q7920737"
+    },
+    {
+      "name": "Жул Леви",
+      "birth_year": 1930,
+      "death_year": 2006,
+      "birth_place": "Солун",
+      "wikidata": "Q12280205"
+    },
+    {
+      "name": "Стефан Кънев",
+      "birth_year": 1930,
+      "death_year": 1991,
+      "birth_place": "София",
+      "wikidata": "Q96804881"
+    },
+    {
+      "name": "Ангел Заберски",
+      "birth_year": 1931,
+      "death_year": 2011,
+      "birth_place": "Малко Търново",
+      "wikidata": "Q12271864"
+    },
+    {
+      "name": "Иван Стайков",
+      "birth_year": 1931,
+      "death_year": 2020,
+      "birth_place": "София",
+      "wikidata": "Q12281204"
+    },
+    {
+      "name": "Ивелин Димитров",
+      "birth_year": 1931,
+      "death_year": 2008,
+      "birth_place": "Силистра",
+      "wikidata": "Q12281350"
+    },
+    {
+      "name": "Пенчо Стоянов",
+      "birth_year": 1931,
+      "death_year": 2020,
+      "birth_place": "София",
+      "wikidata": "Q19707436"
+    },
+    {
+      "name": "Цветан Цветанов",
+      "birth_year": 1931,
+      "death_year": 1982,
+      "birth_place": "София",
+      "wikidata": "Q24034136"
+    },
+    {
+      "name": "Морис Аладжем",
+      "birth_year": 1932,
+      "death_year": 2004,
+      "birth_place": "София",
+      "wikidata": "Q12287370"
+    },
+    {
+      "name": "Тончо Русев",
+      "birth_year": 1932,
+      "death_year": 2018,
+      "birth_place": "Бургас",
+      "wikidata": "Q12296723"
+    },
+    {
+      "name": "Александър Владигеров",
+      "birth_year": 1933,
+      "death_year": 1993,
+      "birth_place": "София",
+      "wikidata": "Q12271433"
+    },
+    {
+      "name": "Борис Карадимчев",
+      "birth_year": 1933,
+      "death_year": 2014,
+      "birth_place": "Ямбол",
+      "wikidata": "Q4803853"
+    },
+    {
+      "name": "Димитър Христов",
+      "birth_year": 1933,
+      "death_year": 2017,
+      "birth_place": "София",
+      "wikidata": "Q12278674"
+    },
+    {
+      "name": "Луис Бакалов",
+      "birth_year": 1933,
+      "death_year": 2017,
+      "birth_place": "Буенос Айрес",
+      "wikidata": "Q1332599"
+    },
+    {
+      "name": "Светозар Русинов",
+      "birth_year": 1933,
+      "death_year": 2000,
+      "birth_place": "София",
+      "wikidata": "Q23678487"
+    },
+    {
+      "name": "Атанас Косев",
+      "birth_year": 1934,
+      "death_year": 2021,
+      "birth_place": "Русе",
+      "wikidata": "Q12272602"
+    },
+    {
+      "name": "Васил Казанджиев",
+      "birth_year": 1934,
+      "death_year": 2026,
+      "birth_place": "Русе",
+      "wikidata": "Q7916938"
+    },
+    {
+      "name": "Вили Казасян",
+      "birth_year": 1934,
+      "death_year": 2008,
+      "birth_place": "София",
+      "wikidata": "Q12275282"
+    },
+    {
+      "name": "Иван Спасов",
+      "birth_year": 1934,
+      "death_year": 1996,
+      "birth_place": "София",
+      "wikidata": "Q12281201"
+    },
+    {
+      "name": "Лальо Аврамов",
+      "birth_year": 1934,
+      "death_year": 1995,
+      "birth_place": "София",
+      "wikidata": "Q12284650"
+    },
+    {
+      "name": "Петър Крумов",
+      "birth_year": 1934,
+      "death_year": 2021,
+      "birth_place": "Стара Загора",
+      "wikidata": "Q7171718"
+    },
+    {
+      "name": "Александър Абаджиев",
+      "birth_year": 1935,
+      "death_year": 2024,
+      "birth_place": "Плевен",
+      "wikidata": "Q24529657"
+    },
+    {
+      "name": "Божидар Абрашев",
+      "birth_year": 1936,
+      "death_year": 2006,
+      "birth_place": "София",
+      "wikidata": "Q12273494"
+    },
+    {
+      "name": "Йордан Колев",
+      "birth_year": 1936,
+      "death_year": 2017,
+      "birth_place": "Полски Тръмбеш",
+      "wikidata": "Q63281320"
+    },
+    {
+      "name": "Кирил Дончев",
+      "birth_year": 1936,
+      "death_year": "",
+      "birth_place": "Бургас",
+      "wikidata": "Q4845838"
+    },
+    {
+      "name": "Красимир Кюркчийски",
+      "birth_year": 1936,
+      "death_year": 2011,
+      "birth_place": "Троян",
+      "wikidata": "Q12284015"
+    },
+    {
+      "name": "Петър Льондев",
+      "birth_year": 1936,
+      "death_year": 2018,
+      "birth_place": "Харманли",
+      "wikidata": "Q94626439"
+    },
+    {
+      "name": "Милчо Левиев",
+      "birth_year": 1937,
+      "death_year": 2019,
+      "birth_place": "Пловдив",
+      "wikidata": "Q358753"
+    },
+    {
+      "name": "Валентин Бобевски",
+      "birth_year": 1938,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q108602870"
+    },
+    {
+      "name": "Стефан Чапкънов",
+      "birth_year": 1938,
+      "death_year": 2020,
+      "birth_place": "Бургас",
+      "wikidata": "Q108610199"
+    },
+    {
+      "name": "Ангел Михайлов",
+      "birth_year": 1939,
+      "death_year": 1998,
+      "birth_place": "София",
+      "wikidata": "Q10823675"
+    },
+    {
+      "name": "Георги Минчев",
+      "birth_year": 1939,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q5547194"
+    },
+    {
+      "name": "Хачо Мисакян",
+      "birth_year": 1939,
+      "death_year": "",
+      "birth_place": "Варна",
+      "wikidata": "Q25475187"
+    },
+    {
+      "name": "Александър Йосифов",
+      "birth_year": 1940,
+      "death_year": 2016,
+      "birth_place": "София",
+      "wikidata": "Q1259915"
+    },
+    {
+      "name": "Божидар Петков",
+      "birth_year": 1940,
+      "death_year": 2015,
+      "birth_place": "Габрово",
+      "wikidata": "Q4982225"
+    },
+    {
+      "name": "Недялко Йорданов",
+      "birth_year": 1940,
+      "death_year": "",
+      "birth_place": "Бургас",
+      "wikidata": "Q530538"
+    },
+    {
+      "name": "Георги Костов",
+      "birth_year": 1941,
+      "death_year": 2024,
+      "birth_place": "София",
+      "wikidata": "Q12276527"
+    },
+    {
+      "name": "Михаил Пеков",
+      "birth_year": 1941,
+      "death_year": 2022,
+      "birth_place": "Видин",
+      "wikidata": "Q20804134"
+    },
+    {
+      "name": "Хетко Николов",
+      "birth_year": 1941,
+      "death_year": 1988,
+      "birth_place": "Силистра",
+      "wikidata": "Q47462242"
+    },
+    {
+      "name": "Александър Текелиев",
+      "birth_year": 1942,
+      "death_year": "",
+      "birth_place": "Свиленград",
+      "wikidata": "Q50097869"
+    },
+    {
+      "name": "Бисер Киров",
+      "birth_year": 1942,
+      "death_year": 2016,
+      "birth_place": "София",
+      "wikidata": "Q4221531"
+    },
+    {
+      "name": "Стефан Мутафчиев",
+      "birth_year": 1942,
+      "death_year": 1997,
+      "birth_place": "Търговище",
+      "wikidata": "Q12295249"
+    },
+    {
+      "name": "Александър Бръзицов",
+      "birth_year": 1943,
+      "death_year": 2016,
+      "birth_place": "София",
+      "wikidata": "Q12271421"
+    },
+    {
+      "name": "Александър Лашков",
+      "birth_year": 1943,
+      "death_year": "",
+      "birth_place": "Монтана",
+      "wikidata": "Q12271508"
+    },
+    {
+      "name": "Артин Потурлян",
+      "birth_year": 1943,
+      "death_year": 2022,
+      "birth_place": "Харманли",
+      "wikidata": "Q4801172"
+    },
+    {
+      "name": "Георги Минчев",
+      "birth_year": 1943,
+      "death_year": 2001,
+      "birth_place": "София",
+      "wikidata": "Q12276576"
+    },
+    {
+      "name": "Панайот Славчев",
+      "birth_year": 1943,
+      "death_year": 1992,
+      "birth_place": "Габрово",
+      "wikidata": "Q12289792"
+    },
+    {
+      "name": "Янко Миладинов",
+      "birth_year": 1943,
+      "death_year": 2026,
+      "birth_place": "София",
+      "wikidata": "Q19826045"
+    },
+    {
+      "name": "Атанас Стоев",
+      "birth_year": 1944,
+      "death_year": "",
+      "birth_place": "Чирпан",
+      "wikidata": "Q87722537"
+    },
+    {
+      "name": "Кирил Маричков",
+      "birth_year": 1944,
+      "death_year": 2024,
+      "birth_place": "София",
+      "wikidata": "Q2855973"
+    },
+    {
+      "name": "Константин Казански",
+      "birth_year": 1945,
+      "death_year": "",
+      "birth_place": "Свищов",
+      "wikidata": "Q18243019"
+    },
+    {
+      "name": "Мария Нейкова",
+      "birth_year": 1945,
+      "death_year": 2002,
+      "birth_place": "Пловдив",
+      "wikidata": "Q12286011"
+    },
+    {
+      "name": "Стефан Диомов",
+      "birth_year": 1945,
+      "death_year": "",
+      "birth_place": "Бургас",
+      "wikidata": "Q12295192"
+    },
+    {
+      "name": "Виктор Чучков",
+      "birth_year": 1946,
+      "death_year": "",
+      "birth_place": "Горна Оряховица",
+      "wikidata": "Q7925803"
+    },
+    {
+      "name": "Нева Кръстева",
+      "birth_year": 1946,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q7003281"
+    },
+    {
+      "name": "Румен Байрактаров",
+      "birth_year": 1946,
+      "death_year": "",
+      "birth_place": "Бургас",
+      "wikidata": "Q31193471"
+    },
+    {
+      "name": "Стефан Илиев (композитор)",
+      "birth_year": 1946,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q19826019"
+    },
+    {
+      "name": "Анатолий Вапиров",
+      "birth_year": 1947,
+      "death_year": 2025,
+      "birth_place": "Бердянск",
+      "wikidata": "Q487972"
+    },
+    {
+      "name": "Емил Табаков",
+      "birth_year": 1947,
+      "death_year": "",
+      "birth_place": "Русе",
+      "wikidata": "Q3724222"
+    },
+    {
+      "name": "Иван Коларов",
+      "birth_year": 1948,
+      "death_year": 1987,
+      "birth_place": "Бургас",
+      "wikidata": "Q12280974"
+    },
+    {
+      "name": "Симо Лазаров",
+      "birth_year": 1948,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12293793"
+    },
+    {
+      "name": "Стефан Драгостинов",
+      "birth_year": 1948,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q25483392"
+    },
+    {
+      "name": "Юлия Ценова",
+      "birth_year": 1948,
+      "death_year": 2010,
+      "birth_place": "София",
+      "wikidata": "Q545162"
+    },
+    {
+      "name": "Асен Гаргов",
+      "birth_year": 1949,
+      "death_year": 2017,
+      "birth_place": "",
+      "wikidata": "Q25484415"
+    },
+    {
+      "name": "Валентин Стамов",
+      "birth_year": 1949,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q81627860"
+    },
+    {
+      "name": "Виктор Пасков",
+      "birth_year": 1949,
+      "death_year": 2009,
+      "birth_place": "София",
+      "wikidata": "Q929665"
+    },
+    {
+      "name": "Пламен Джуров",
+      "birth_year": 1949,
+      "death_year": "",
+      "birth_place": "Плевен",
+      "wikidata": "Q12290760"
+    },
+    {
+      "name": "Румен Бальозов",
+      "birth_year": 1949,
+      "death_year": 2019,
+      "birth_place": "София",
+      "wikidata": "Q110622151"
+    },
+    {
+      "name": "Руси Търмъков",
+      "birth_year": 1949,
+      "death_year": 2011,
+      "birth_place": "Малко Търново",
+      "wikidata": "Q18380539"
+    },
+    {
+      "name": "Андрей Дреников",
+      "birth_year": 1950,
+      "death_year": 2023,
+      "birth_place": "София",
+      "wikidata": "Q38223231"
+    },
+    {
+      "name": "Вячеслав Кушев",
+      "birth_year": 1950,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q23978711"
+    },
+    {
+      "name": "Любомир Дамянов",
+      "birth_year": 1950,
+      "death_year": "",
+      "birth_place": "Плевен",
+      "wikidata": "Q136221661"
+    },
+    {
+      "name": "Тенко Славов",
+      "birth_year": 1950,
+      "death_year": "",
+      "birth_place": "Стара Загора",
+      "wikidata": "Q17409515"
+    },
+    {
+      "name": "Валди Тотев",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12274490"
+    },
+    {
+      "name": "Велислав Заимов",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q19826016"
+    },
+    {
+      "name": "Георги Станчев",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12276708"
+    },
+    {
+      "name": "Любомир Георгиев",
+      "birth_year": 1951,
+      "death_year": 2005,
+      "birth_place": "Варна",
+      "wikidata": "Q12285401"
+    },
+    {
+      "name": "Любомир Денев",
+      "birth_year": 1951,
+      "death_year": "",
+      "birth_place": "Видин",
+      "wikidata": "Q43357659"
+    },
+    {
+      "name": "Сашо Касиянов",
+      "birth_year": 1951,
+      "death_year": 2012,
+      "birth_place": "Велинград",
+      "wikidata": "Q124684171"
+    },
+    {
+      "name": "Валентин Пензов",
+      "birth_year": 1953,
+      "death_year": 2019,
+      "birth_place": "Сандански",
+      "wikidata": "Q63169642"
+    },
+    {
+      "name": "Хайгашод Агасян",
+      "birth_year": 1953,
+      "death_year": "",
+      "birth_place": "Варна",
+      "wikidata": "Q12297879"
+    },
+    {
+      "name": "Юри Ступел",
+      "birth_year": 1953,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12299573"
+    },
+    {
+      "name": "Владимир Джамбазов",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Севлиево",
+      "wikidata": "Q7938311"
+    },
+    {
+      "name": "Владимир Наумов",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Варна",
+      "wikidata": "Q105637428"
+    },
+    {
+      "name": "Илка Александрова",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "Малево",
+      "wikidata": "Q99440302"
+    },
+    {
+      "name": "Кристиян Бояджиев",
+      "birth_year": 1954,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12284098"
+    },
+    {
+      "name": "Кирил Илиевски",
+      "birth_year": 1955,
+      "death_year": 2019,
+      "birth_place": "София",
+      "wikidata": "Q25478765"
+    },
+    {
+      "name": "Кирил Ламбов",
+      "birth_year": 1955,
+      "death_year": 2019,
+      "birth_place": "Лясковец",
+      "wikidata": "Q6415182"
+    },
+    {
+      "name": "Иван Лечев",
+      "birth_year": 1956,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12281019"
+    },
+    {
+      "name": "Иван Милев",
+      "birth_year": 1956,
+      "death_year": "",
+      "birth_place": "Дълбок извор",
+      "wikidata": "Q17409417"
+    },
+    {
+      "name": "Георги Арнаудов",
+      "birth_year": 1957,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q302469"
+    },
+    {
+      "name": "Асен Масларски",
+      "birth_year": 1959,
+      "death_year": "",
+      "birth_place": "Студена",
+      "wikidata": "Q28006812"
+    },
+    {
+      "name": "Владимир Стоянов (писател)",
+      "birth_year": 1959,
+      "death_year": "",
+      "birth_place": "Варна",
+      "wikidata": "Q26215008"
+    },
+    {
+      "name": "Нелко Коларов",
+      "birth_year": 1959,
+      "death_year": "",
+      "birth_place": "Варна",
+      "wikidata": "Q6989994"
+    },
+    {
+      "name": "Анна-Мария Равнополска-Дийн",
+      "birth_year": 1960,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q107467"
+    },
+    {
+      "name": "Асен Драгнев",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q19826009"
+    },
+    {
+      "name": "Георги Петков",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "Габрово",
+      "wikidata": "Q28192364"
+    },
+    {
+      "name": "Красимир Гюлмезов",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "Бургас",
+      "wikidata": "Q28312373"
+    },
+    {
+      "name": "Николо Коцев",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "Пазарджик",
+      "wikidata": "Q2708757"
+    },
+    {
+      "name": "Теодосий Спасов",
+      "birth_year": 1961,
+      "death_year": "",
+      "birth_place": "Исперих",
+      "wikidata": "Q983270"
+    },
+    {
+      "name": "Емил Наумов",
+      "birth_year": 1962,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q2082436"
+    },
+    {
+      "name": "Валентин Спасов",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "Сапарева баня",
+      "wikidata": "Q12274507"
+    },
+    {
+      "name": "Георги Христов",
+      "birth_year": 1964,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12276786"
+    },
+    {
+      "name": "Албена Врачанска-Петрович",
+      "birth_year": 1965,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q3247710"
+    },
+    {
+      "name": "Борислава Танева",
+      "birth_year": 1965,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q90803256"
+    },
+    {
+      "name": "Драгомир Драганов",
+      "birth_year": 1965,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q3715009"
+    },
+    {
+      "name": "Атанас Гунов",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q107581207"
+    },
+    {
+      "name": "Димитър Семов",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "Варна",
+      "wikidata": "Q26877303"
+    },
+    {
+      "name": "Дони",
+      "birth_year": 1967,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12279008"
+    },
+    {
+      "name": "Милен Панайотов",
+      "birth_year": 1967,
+      "death_year": 2022,
+      "birth_place": "Варна",
+      "wikidata": "Q12286720"
+    },
+    {
+      "name": "Кирил Божков",
+      "birth_year": 1968,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12282986"
+    },
+    {
+      "name": "Росен Балкански",
+      "birth_year": 1968,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12292550"
+    },
+    {
+      "name": "Христо Намлиев",
+      "birth_year": 1968,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q31191363"
+    },
+    {
+      "name": "Георги Андреев",
+      "birth_year": 1969,
+      "death_year": "",
+      "birth_place": "Хасково",
+      "wikidata": "Q12276257"
+    },
+    {
+      "name": "Костадин Генчев",
+      "birth_year": 1969,
+      "death_year": "",
+      "birth_place": "Габрово",
+      "wikidata": "Q24576813"
+    },
+    {
+      "name": "Петър Дундаков",
+      "birth_year": 1970,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q77711722"
+    },
+    {
+      "name": "Стефан Вълдобрев",
+      "birth_year": 1970,
+      "death_year": "",
+      "birth_place": "Стара Загора",
+      "wikidata": "Q2337867"
+    },
+    {
+      "name": "Георги Корназов",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "Севлиево",
+      "wikidata": "Q17409368"
+    },
+    {
+      "name": "Росен Захариев",
+      "birth_year": 1971,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q25423314"
+    },
+    {
+      "name": "Ради Радев",
+      "birth_year": 1972,
+      "death_year": "",
+      "birth_place": "Добрич",
+      "wikidata": "Q106521651"
+    },
+    {
+      "name": "Ефтим Чакъров",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "Асеновград",
+      "wikidata": "Q25483557"
+    },
+    {
+      "name": "Найден Тодоров",
+      "birth_year": 1974,
+      "death_year": "",
+      "birth_place": "Пловдив",
+      "wikidata": "Q1963895"
+    },
+    {
+      "name": "Мирослав Иванов",
+      "birth_year": 1975,
+      "death_year": "",
+      "birth_place": "Русе",
+      "wikidata": "Q16215318"
+    },
+    {
+      "name": "Петър Славов-син",
+      "birth_year": 1975,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q28105513"
+    },
+    {
+      "name": "Иво Димчев",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q52185770"
+    },
+    {
+      "name": "Люси Дяковска",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Плевен",
+      "wikidata": "Q453496"
+    },
+    {
+      "name": "Мартин Пантелеев",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q21474595"
+    },
+    {
+      "name": "Миро",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "Добрич",
+      "wikidata": "Q283203"
+    },
+    {
+      "name": "Михаил Йосифов",
+      "birth_year": 1976,
+      "death_year": "",
+      "birth_place": "",
+      "wikidata": "Q29363949"
+    },
+    {
+      "name": "Виктор Стоянов",
+      "birth_year": 1977,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q116038802"
+    },
+    {
+      "name": "Графа",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q2370041"
+    },
+    {
+      "name": "Минко Ламбов",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q25484073"
+    },
+    {
+      "name": "Теди Кацарова",
+      "birth_year": 1978,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q92890610"
+    },
+    {
+      "name": "Илияна Бешкова",
+      "birth_year": 1979,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q142435170"
+    },
+    {
+      "name": "Добринка Табакова",
+      "birth_year": 1980,
+      "death_year": "",
+      "birth_place": "Пловдив",
+      "wikidata": "Q4449195"
+    },
+    {
+      "name": "Александра Фол",
+      "birth_year": 1981,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q2833270"
+    },
+    {
+      "name": "Калин Николов",
+      "birth_year": 1982,
+      "death_year": "",
+      "birth_place": "София",
+      "wikidata": "Q12282387"
+    },
+    {
+      "name": "Васил Гарванлиев",
+      "birth_year": 1984,
+      "death_year": "",
+      "birth_place": "Струмица",
+      "wikidata": "Q65295873"
+    },
+    {
+      "name": "Евгени Божанов",
+      "birth_year": 1984,
+      "death_year": "",
+      "birth_place": "Русе",
+      "wikidata": "Q3655898"
+    },
+    {
+      "name": "Иван Георгиев",
+      "birth_year": 1985,
+      "death_year": "",
+      "birth_place": "Сливен",
+      "wikidata": "Q6096292"
+    },
+    {
+      "name": "Калина Василева",
+      "birth_year": 1989,
+      "death_year": "",
+      "birth_place": "Шумен",
+      "wikidata": "Q126960575"
+    },
+    {
+      "name": "Божидара Симеонова",
+      "birth_year": 1998,
+      "death_year": "",
+      "birth_place": "Троян",
+      "wikidata": "Q140998717"
+    }
+  ],
+  "meta": {
+    "title": "Български композитори – години на раждане и смърт - Free Download",
+    "description": "Списък на български композитори (с гражданство България и статия в българската Уикипедия) с година на раждане, година на смърт и място на раждане. Данни от Уикиданни (CC0). Contains 231 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Български композитори – години на раждане и смърт | ListBase",
+    "seo_description": "Download Български композитори – години на раждане и смърт — 231 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 231 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ36834%3B%20wdt%3AP27%20wd%3AQ219%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27bg%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27bg%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Fbg.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl"
+    ]
+  }
+}

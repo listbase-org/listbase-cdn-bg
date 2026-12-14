@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-11T02:17:36.191Z",
-  "total_datasets": 582,
-  "total_records": 201288,
+  "generated": "2026-12-14T02:17:19.646Z",
+  "total_datasets": 583,
+  "total_records": 201519,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -6767,6 +6767,32 @@
         "xlsx": {
           "name": "bg-vidove-sadilishta_BG.xlsx",
           "size": 7738
+        }
+      }
+    },
+    {
+      "id": "bg-balgarski-kompozitori",
+      "name": "Български композитори – години на раждане и смърт",
+      "category": "music",
+      "record_count": 231,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year",
+        "birth_place",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/#SELECT%20%3Fp%20%3Fpl%20%28YEAR%28MIN%28%3Fb%29%29%20AS%20%3Fby%29%20%28YEAR%28MIN%28%3Fd%29%29%20AS%20%3Fdy%29%20%28SAMPLE%28%3Fbpl%29%20AS%20%3Fbp%29%20WHERE%20%7B%0A%3Fp%20wdt%3AP106%20wd%3AQ36834%3B%20wdt%3AP27%20wd%3AQ219%3B%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27bg%27%29%0AOPTIONAL%7B%3Fp%20wdt%3AP569%20%3Fb%7D%20OPTIONAL%7B%3Fp%20wdt%3AP570%20%3Fd%7D%0AOPTIONAL%7B%3Fp%20wdt%3AP19%20%3Fbpi.%20%3Fbpi%20rdfs%3Alabel%20%3Fbpl%20FILTER%28lang%28%3Fbpl%29%3D%27bg%27%29%7D%0A%3Fa%20schema%3Aabout%20%3Fp%3B%20schema%3AisPartOf%20%3Chttps%3A%2F%2Fbg.wikipedia.org%2F%3E.%0A%7D%20GROUP%20BY%20%3Fp%20%3Fpl",
+      "updated": "2026-12",
+      "size": 45063,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-kompozitori_BG.csv",
+          "size": 16339
+        },
+        "xlsx": {
+          "name": "bg-balgarski-kompozitori_BG.xlsx",
+          "size": 17246
         }
       }
     },
