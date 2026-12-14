@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-14T02:17:31.588Z",
-  "total_datasets": 584,
-  "total_records": 201561,
+  "generated": "2026-12-14T02:17:43.602Z",
+  "total_datasets": 585,
+  "total_records": 201594,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -6529,6 +6529,38 @@
         "xlsx": {
           "name": "bg-toponimi-ot-balgari_BG.xlsx",
           "size": 11182
+        }
+      }
+    },
+    {
+      "id": "bg-transliteratsiya-na-balgarskite-bukvi-s-latinitsa",
+      "name": "Транслитерация на българските букви с латиница – сравнение на системите",
+      "category": "language",
+      "record_count": 33,
+      "columns": [
+        "letter",
+        "bgn_pcgn_1952",
+        "ala_lc",
+        "standard_1956",
+        "bds_1596_1973",
+        "un_1977_andreychin",
+        "bds_iso_9_2001",
+        "danchev",
+        "streamlined_official_2009",
+        "google_translate_2019",
+        "historical_letter"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Транслитерация_на_българските_букви_с_латински",
+      "updated": "2026-12",
+      "size": 15091,
+      "files": {
+        "csv": {
+          "name": "bg-transliteratsiya-na-balgarskite-bukvi-s-latinitsa_BG.csv",
+          "size": 1974
+        },
+        "xlsx": {
+          "name": "bg-transliteratsiya-na-balgarskite-bukvi-s-latinitsa_BG.xlsx",
+          "size": 8545
         }
       }
     },
