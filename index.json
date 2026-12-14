@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-14T02:17:19.646Z",
-  "total_datasets": 583,
-  "total_records": 201519,
+  "generated": "2026-12-14T02:17:31.588Z",
+  "total_datasets": 584,
+  "total_records": 201561,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -6095,6 +6095,32 @@
         "xlsx": {
           "name": "bg-balgarski-vladeteli_BG.xlsx",
           "size": 12418
+        }
+      }
+    },
+    {
+      "id": "bg-balgarski-vladetelski-saprugi",
+      "name": "Български владетелски съпруги (ханши, царици и княгини)",
+      "category": "history",
+      "record_count": 42,
+      "columns": [
+        "name",
+        "start",
+        "end",
+        "ruler",
+        "state"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Списък_на_български_владетелски_съпруги",
+      "updated": "2026-12",
+      "size": 11741,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-vladetelski-saprugi_BG.csv",
+          "size": 5437
+        },
+        "xlsx": {
+          "name": "bg-balgarski-vladetelski-saprugi_BG.xlsx",
+          "size": 8878
         }
       }
     },
