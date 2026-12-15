@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-14T02:17:43.602Z",
-  "total_datasets": 585,
-  "total_records": 201594,
+  "generated": "2026-12-15T02:18:27.386Z",
+  "total_datasets": 586,
+  "total_records": 201608,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -15004,6 +15004,35 @@
         "xlsx": {
           "name": "bg-turisticheski-atraktsii_BG.xlsx",
           "size": 34558
+        }
+      }
+    },
+    {
+      "id": "bg-turisticheski-patuvaniya-na-zhitelite-po-godini",
+      "name": "Туристически пътувания на жителите на България по години (2012–2025)",
+      "category": "tourism",
+      "record_count": 14,
+      "columns": [
+        "year",
+        "trips_total",
+        "domestic_trips",
+        "outbound_trips",
+        "personal_trips",
+        "business_trips",
+        "short_trips_1_3_nights",
+        "long_trips_4_plus_nights"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table",
+      "updated": "2026-12",
+      "size": 6852,
+      "files": {
+        "csv": {
+          "name": "bg-turisticheski-patuvaniya-na-zhitelite-po-godini_BG.csv",
+          "size": 1195
+        },
+        "xlsx": {
+          "name": "bg-turisticheski-patuvaniya-na-zhitelite-po-godini_BG.xlsx",
+          "size": 7667
         }
       }
     },

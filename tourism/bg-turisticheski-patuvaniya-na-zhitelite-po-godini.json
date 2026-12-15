@@ -1,0 +1,206 @@
+{
+  "id": "bg-turisticheski-patuvaniya-na-zhitelite-po-godini",
+  "name": "Туристически пътувания на жителите на България по години (2012–2025)",
+  "title": "Туристически пътувания на жителите на България по години (2012–2025)",
+  "description": "Брой туристически пътувания (с поне една нощувка) на жителите на България: общо, в страната и в чужбина, лични и служебни, кратки (1–3 нощувки) и дълги (4+ нощувки). Данни от Евростат (tour_dem_tttot).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "trips_total",
+      "label": "Trips Total",
+      "type": "number"
+    },
+    {
+      "key": "domestic_trips",
+      "label": "Domestic Trips",
+      "type": "number"
+    },
+    {
+      "key": "outbound_trips",
+      "label": "Outbound Trips",
+      "type": "number"
+    },
+    {
+      "key": "personal_trips",
+      "label": "Personal Trips",
+      "type": "number"
+    },
+    {
+      "key": "business_trips",
+      "label": "Business Trips",
+      "type": "number"
+    },
+    {
+      "key": "short_trips_1_3_nights",
+      "label": "Short Trips 1 3 Nights",
+      "type": "number"
+    },
+    {
+      "key": "long_trips_4_plus_nights",
+      "label": "Long Trips 4 Plus Nights",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "trips_total": 3576205,
+      "domestic_trips": 3106970,
+      "outbound_trips": 469236,
+      "personal_trips": 3423764,
+      "business_trips": 152442,
+      "short_trips_1_3_nights": 2167433,
+      "long_trips_4_plus_nights": 1408772
+    },
+    {
+      "year": 2013,
+      "trips_total": 3965714,
+      "domestic_trips": 3413263,
+      "outbound_trips": 552451,
+      "personal_trips": 3742658,
+      "business_trips": 223055,
+      "short_trips_1_3_nights": 2178661,
+      "long_trips_4_plus_nights": 1787052
+    },
+    {
+      "year": 2014,
+      "trips_total": 3773793,
+      "domestic_trips": 3170122,
+      "outbound_trips": 603672,
+      "personal_trips": 3578596,
+      "business_trips": 195198,
+      "short_trips_1_3_nights": 2196028,
+      "long_trips_4_plus_nights": 1577765
+    },
+    {
+      "year": 2015,
+      "trips_total": 3070561,
+      "domestic_trips": 2539380,
+      "outbound_trips": 531182,
+      "personal_trips": 2914114,
+      "business_trips": 156447,
+      "short_trips_1_3_nights": 1660690,
+      "long_trips_4_plus_nights": 1409871
+    },
+    {
+      "year": 2016,
+      "trips_total": 3588993,
+      "domestic_trips": 2988779,
+      "outbound_trips": 600214,
+      "personal_trips": 3419777,
+      "business_trips": 169216,
+      "short_trips_1_3_nights": 1866761,
+      "long_trips_4_plus_nights": 1722233
+    },
+    {
+      "year": 2017,
+      "trips_total": 5463567,
+      "domestic_trips": 4704827,
+      "outbound_trips": 758740,
+      "personal_trips": 5267997,
+      "business_trips": 195570,
+      "short_trips_1_3_nights": 3054789,
+      "long_trips_4_plus_nights": 2408777
+    },
+    {
+      "year": 2018,
+      "trips_total": 5090305,
+      "domestic_trips": 4149976,
+      "outbound_trips": 940329,
+      "personal_trips": 4888958,
+      "business_trips": 201347,
+      "short_trips_1_3_nights": 2747570,
+      "long_trips_4_plus_nights": 2342735
+    },
+    {
+      "year": 2019,
+      "trips_total": 4944599,
+      "domestic_trips": 3815682,
+      "outbound_trips": 1128917,
+      "personal_trips": 4738598,
+      "business_trips": 206002,
+      "short_trips_1_3_nights": 2691512,
+      "long_trips_4_plus_nights": 2253088
+    },
+    {
+      "year": 2020,
+      "trips_total": 2497903,
+      "domestic_trips": 2303932,
+      "outbound_trips": 193971,
+      "personal_trips": 2411954,
+      "business_trips": 85949,
+      "short_trips_1_3_nights": 1327535,
+      "long_trips_4_plus_nights": 1170369
+    },
+    {
+      "year": 2021,
+      "trips_total": 3148114,
+      "domestic_trips": 2960691,
+      "outbound_trips": 187423,
+      "personal_trips": 3061759,
+      "business_trips": 86355,
+      "short_trips_1_3_nights": 1787495,
+      "long_trips_4_plus_nights": 1360619
+    },
+    {
+      "year": 2022,
+      "trips_total": 4314168,
+      "domestic_trips": 3434713,
+      "outbound_trips": 879455,
+      "personal_trips": 4140706,
+      "business_trips": 173462,
+      "short_trips_1_3_nights": 2296911,
+      "long_trips_4_plus_nights": 2017257
+    },
+    {
+      "year": 2023,
+      "trips_total": 4810387,
+      "domestic_trips": 3717494,
+      "outbound_trips": 1092893,
+      "personal_trips": 4625663,
+      "business_trips": 184725,
+      "short_trips_1_3_nights": 2491241,
+      "long_trips_4_plus_nights": 2319146
+    },
+    {
+      "year": 2024,
+      "trips_total": 5314870,
+      "domestic_trips": 3949691,
+      "outbound_trips": 1365178,
+      "personal_trips": 5140846,
+      "business_trips": 174024,
+      "short_trips_1_3_nights": 2932793,
+      "long_trips_4_plus_nights": 2382076
+    },
+    {
+      "year": 2025,
+      "trips_total": 5427162,
+      "domestic_trips": 3938040,
+      "outbound_trips": 1489122,
+      "personal_trips": 5140794,
+      "business_trips": 286367,
+      "short_trips_1_3_nights": 2768572,
+      "long_trips_4_plus_nights": 2658590
+    }
+  ],
+  "meta": {
+    "title": "Туристически пътувания на жителите на България по години (2012–2025) - Free Download",
+    "description": "Брой туристически пътувания (с поне една нощувка) на жителите на България: общо, в страната и в чужбина, лични и служебни, кратки (1–3 нощувки) и дълги (4+ нощувки). Данни от Евростат (tour_dem_tttot). Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Туристически пътувания на жителите на България по години (2012–2025) | ListBase",
+    "seo_description": "Download Туристически пътувания на жителите на България по години (2012–2025) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table"
+    ]
+  }
+}
