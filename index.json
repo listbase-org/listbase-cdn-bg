@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-15T02:18:27.386Z",
-  "total_datasets": 586,
-  "total_records": 201608,
+  "generated": "2026-12-16T02:15:47.891Z",
+  "total_datasets": 587,
+  "total_records": 201634,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -14678,6 +14678,33 @@
         "xlsx": {
           "name": "bg-praznitsi-multiezikov_BG.xlsx",
           "size": 22738
+        }
+      }
+    },
+    {
+      "id": "bg-sredna-rabotna-sedmitsa-chasove-po-godini",
+      "name": "Средна продължителност на работната седмица в България по години (2000–2025)",
+      "category": "time",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_employed",
+        "men",
+        "women",
+        "employees",
+        "self_employed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+      "updated": "2026-12",
+      "size": 6713,
+      "files": {
+        "csv": {
+          "name": "bg-sredna-rabotna-sedmitsa-chasove-po-godini_BG.csv",
+          "size": 1138
+        },
+        "xlsx": {
+          "name": "bg-sredna-rabotna-sedmitsa-chasove-po-godini_BG.xlsx",
+          "size": 7517
         }
       }
     },

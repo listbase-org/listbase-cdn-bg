@@ -1,0 +1,264 @@
+{
+  "id": "bg-sredna-rabotna-sedmitsa-chasove-po-godini",
+  "name": "Средна продължителност на работната седмица в България по години (2000–2025)",
+  "title": "Средна продължителност на работната седмица в България по години (2000–2025)",
+  "description": "Средна обичайна продължителност на работната седмица (часове) на заетите лица на възраст 15–64 г. в България: общо, мъже, жени, наети и самостоятелно заети. Данни от Евростат (lfsa_ewhuis).",
+  "category": "time",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "all_employed",
+      "label": "All Employed",
+      "type": "number"
+    },
+    {
+      "key": "men",
+      "label": "Men",
+      "type": "number"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "type": "number"
+    },
+    {
+      "key": "employees",
+      "label": "Employees",
+      "type": "number"
+    },
+    {
+      "key": "self_employed",
+      "label": "Self Employed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "all_employed": 40.7,
+      "men": 41.3,
+      "women": 40.1,
+      "employees": 40.4,
+      "self_employed": 43
+    },
+    {
+      "year": 2001,
+      "all_employed": 41.1,
+      "men": 41.8,
+      "women": 40.4,
+      "employees": 40.6,
+      "self_employed": 45
+    },
+    {
+      "year": 2002,
+      "all_employed": 41.2,
+      "men": 41.8,
+      "women": 40.5,
+      "employees": 40.8,
+      "self_employed": 44.9
+    },
+    {
+      "year": 2003,
+      "all_employed": 40.9,
+      "men": 41.4,
+      "women": 40.5,
+      "employees": 40.6,
+      "self_employed": 44
+    },
+    {
+      "year": 2004,
+      "all_employed": 41.4,
+      "men": 41.9,
+      "women": 40.8,
+      "employees": 41,
+      "self_employed": 44.5
+    },
+    {
+      "year": 2005,
+      "all_employed": 41.1,
+      "men": 41.5,
+      "women": 40.7,
+      "employees": 40.8,
+      "self_employed": 44.4
+    },
+    {
+      "year": 2006,
+      "all_employed": 41.4,
+      "men": 41.9,
+      "women": 40.9,
+      "employees": 41.1,
+      "self_employed": 45.4
+    },
+    {
+      "year": 2007,
+      "all_employed": 41.6,
+      "men": 42.1,
+      "women": 41.1,
+      "employees": 41.2,
+      "self_employed": 45.8
+    },
+    {
+      "year": 2008,
+      "all_employed": 41.7,
+      "men": 42.3,
+      "women": 41.1,
+      "employees": 41.3,
+      "self_employed": 45.7
+    },
+    {
+      "year": 2009,
+      "all_employed": 41.4,
+      "men": 41.9,
+      "women": 40.9,
+      "employees": 41.1,
+      "self_employed": 44.9
+    },
+    {
+      "year": 2010,
+      "all_employed": 41.2,
+      "men": 41.6,
+      "women": 40.8,
+      "employees": 40.9,
+      "self_employed": 44.2
+    },
+    {
+      "year": 2011,
+      "all_employed": 40.9,
+      "men": 41.2,
+      "women": 40.6,
+      "employees": 40.6,
+      "self_employed": 43.9
+    },
+    {
+      "year": 2012,
+      "all_employed": 40.8,
+      "men": 41.1,
+      "women": 40.4,
+      "employees": 40.4,
+      "self_employed": 44
+    },
+    {
+      "year": 2013,
+      "all_employed": 40.7,
+      "men": 41.1,
+      "women": 40.4,
+      "employees": 40.4,
+      "self_employed": 43.8
+    },
+    {
+      "year": 2014,
+      "all_employed": 40.8,
+      "men": 41.2,
+      "women": 40.5,
+      "employees": 40.6,
+      "self_employed": 43.5
+    },
+    {
+      "year": 2015,
+      "all_employed": 40.9,
+      "men": 41.2,
+      "women": 40.5,
+      "employees": 40.7,
+      "self_employed": 43.1
+    },
+    {
+      "year": 2016,
+      "all_employed": 40.8,
+      "men": 41.1,
+      "women": 40.5,
+      "employees": 40.7,
+      "self_employed": 42.7
+    },
+    {
+      "year": 2017,
+      "all_employed": 40.8,
+      "men": 41.1,
+      "women": 40.5,
+      "employees": 40.6,
+      "self_employed": 42.7
+    },
+    {
+      "year": 2018,
+      "all_employed": 40.7,
+      "men": 41,
+      "women": 40.4,
+      "employees": 40.6,
+      "self_employed": 42.5
+    },
+    {
+      "year": 2019,
+      "all_employed": 40.5,
+      "men": 40.8,
+      "women": 40.2,
+      "employees": 40.4,
+      "self_employed": 42.3
+    },
+    {
+      "year": 2020,
+      "all_employed": 40.4,
+      "men": 40.7,
+      "women": 40.1,
+      "employees": 40.3,
+      "self_employed": 42.1
+    },
+    {
+      "year": 2021,
+      "all_employed": 40.4,
+      "men": 40.6,
+      "women": 40.2,
+      "employees": 40.3,
+      "self_employed": 42.2
+    },
+    {
+      "year": 2022,
+      "all_employed": 40.2,
+      "men": 40.4,
+      "women": 40,
+      "employees": 40.1,
+      "self_employed": 41.6
+    },
+    {
+      "year": 2023,
+      "all_employed": 40.1,
+      "men": 40.2,
+      "women": 39.9,
+      "employees": 40,
+      "self_employed": 41.2
+    },
+    {
+      "year": 2024,
+      "all_employed": 40,
+      "men": 40.1,
+      "women": 39.9,
+      "employees": 39.9,
+      "self_employed": 40.8
+    },
+    {
+      "year": 2025,
+      "all_employed": 39.9,
+      "men": 40,
+      "women": 39.8,
+      "employees": 39.9,
+      "self_employed": 40.4
+    }
+  ],
+  "meta": {
+    "title": "Средна продължителност на работната седмица в България по години (2000–2025) - Free Download",
+    "description": "Средна обичайна продължителност на работната седмица (часове) на заетите лица на възраст 15–64 г. в България: общо, мъже, жени, наети и самостоятелно заети. Данни от Евростат (lfsa_ewhuis). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Средна продължителност на работната седмица в България по години (2000–2025) | ListBase",
+    "seo_description": "Download Средна продължителност на работната седмица в България по години (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table"
+    ]
+  }
+}
