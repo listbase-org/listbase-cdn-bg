@@ -1,0 +1,344 @@
+{
+  "id": "bg-indeksi-na-demokratsiyata-v-dem-po-godini",
+  "name": "Индекси на демокрацията V-Dem за България по години (1990–2025)",
+  "title": "Индекси на демокрацията V-Dem за България по години (1990–2025)",
+  "description": "Годишни индекси на проекта V-Dem за България (скала 0–1): изборна и либерална демокрация, свобода на изразяване, върховенство на закона и политическа корупция. Данни от V-Dem чрез Our World in Data.",
+  "category": "politics",
+  "source": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "source_url": "https://ourworldindata.org/grapher/electoral-democracy-index",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "electoral_democracy",
+      "label": "Electoral Democracy",
+      "type": "number"
+    },
+    {
+      "key": "liberal_democracy",
+      "label": "Liberal Democracy",
+      "type": "number"
+    },
+    {
+      "key": "freedom_of_expression",
+      "label": "Freedom Of Expression",
+      "type": "number"
+    },
+    {
+      "key": "rule_of_law",
+      "label": "Rule Of Law",
+      "type": "number"
+    },
+    {
+      "key": "political_corruption",
+      "label": "Political Corruption",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "electoral_democracy": 0.572,
+      "liberal_democracy": 0.454,
+      "freedom_of_expression": 0.885,
+      "rule_of_law": 0.692,
+      "political_corruption": 0.327
+    },
+    {
+      "year": 1991,
+      "electoral_democracy": 0.622,
+      "liberal_democracy": 0.508,
+      "freedom_of_expression": 0.867,
+      "rule_of_law": 0.729,
+      "political_corruption": 0.323
+    },
+    {
+      "year": 1992,
+      "electoral_democracy": 0.698,
+      "liberal_democracy": 0.598,
+      "freedom_of_expression": 0.888,
+      "rule_of_law": 0.756,
+      "political_corruption": 0.355
+    },
+    {
+      "year": 1993,
+      "electoral_democracy": 0.693,
+      "liberal_democracy": 0.593,
+      "freedom_of_expression": 0.877,
+      "rule_of_law": 0.744,
+      "political_corruption": 0.374
+    },
+    {
+      "year": 1994,
+      "electoral_democracy": 0.692,
+      "liberal_democracy": 0.593,
+      "freedom_of_expression": 0.875,
+      "rule_of_law": 0.744,
+      "political_corruption": 0.374
+    },
+    {
+      "year": 1995,
+      "electoral_democracy": 0.691,
+      "liberal_democracy": 0.588,
+      "freedom_of_expression": 0.866,
+      "rule_of_law": 0.744,
+      "political_corruption": 0.374
+    },
+    {
+      "year": 1996,
+      "electoral_democracy": 0.698,
+      "liberal_democracy": 0.597,
+      "freedom_of_expression": 0.876,
+      "rule_of_law": 0.747,
+      "political_corruption": 0.368
+    },
+    {
+      "year": 1997,
+      "electoral_democracy": 0.712,
+      "liberal_democracy": 0.609,
+      "freedom_of_expression": 0.861,
+      "rule_of_law": 0.762,
+      "political_corruption": 0.348
+    },
+    {
+      "year": 1998,
+      "electoral_democracy": 0.707,
+      "liberal_democracy": 0.609,
+      "freedom_of_expression": 0.849,
+      "rule_of_law": 0.796,
+      "political_corruption": 0.33
+    },
+    {
+      "year": 1999,
+      "electoral_democracy": 0.716,
+      "liberal_democracy": 0.616,
+      "freedom_of_expression": 0.873,
+      "rule_of_law": 0.796,
+      "political_corruption": 0.33
+    },
+    {
+      "year": 2000,
+      "electoral_democracy": 0.717,
+      "liberal_democracy": 0.617,
+      "freedom_of_expression": 0.875,
+      "rule_of_law": 0.796,
+      "political_corruption": 0.33
+    },
+    {
+      "year": 2001,
+      "electoral_democracy": 0.692,
+      "liberal_democracy": 0.595,
+      "freedom_of_expression": 0.869,
+      "rule_of_law": 0.776,
+      "political_corruption": 0.38
+    },
+    {
+      "year": 2002,
+      "electoral_democracy": 0.721,
+      "liberal_democracy": 0.619,
+      "freedom_of_expression": 0.873,
+      "rule_of_law": 0.776,
+      "political_corruption": 0.38
+    },
+    {
+      "year": 2003,
+      "electoral_democracy": 0.721,
+      "liberal_democracy": 0.621,
+      "freedom_of_expression": 0.873,
+      "rule_of_law": 0.776,
+      "political_corruption": 0.38
+    },
+    {
+      "year": 2004,
+      "electoral_democracy": 0.721,
+      "liberal_democracy": 0.623,
+      "freedom_of_expression": 0.869,
+      "rule_of_law": 0.776,
+      "political_corruption": 0.38
+    },
+    {
+      "year": 2005,
+      "electoral_democracy": 0.701,
+      "liberal_democracy": 0.604,
+      "freedom_of_expression": 0.858,
+      "rule_of_law": 0.776,
+      "political_corruption": 0.38
+    },
+    {
+      "year": 2006,
+      "electoral_democracy": 0.706,
+      "liberal_democracy": 0.61,
+      "freedom_of_expression": 0.865,
+      "rule_of_law": 0.785,
+      "political_corruption": 0.378
+    },
+    {
+      "year": 2007,
+      "electoral_democracy": 0.705,
+      "liberal_democracy": 0.611,
+      "freedom_of_expression": 0.858,
+      "rule_of_law": 0.79,
+      "political_corruption": 0.348
+    },
+    {
+      "year": 2008,
+      "electoral_democracy": 0.711,
+      "liberal_democracy": 0.617,
+      "freedom_of_expression": 0.871,
+      "rule_of_law": 0.784,
+      "political_corruption": 0.352
+    },
+    {
+      "year": 2009,
+      "electoral_democracy": 0.691,
+      "liberal_democracy": 0.587,
+      "freedom_of_expression": 0.847,
+      "rule_of_law": 0.713,
+      "political_corruption": 0.5
+    },
+    {
+      "year": 2010,
+      "electoral_democracy": 0.674,
+      "liberal_democracy": 0.568,
+      "freedom_of_expression": 0.838,
+      "rule_of_law": 0.696,
+      "political_corruption": 0.511
+    },
+    {
+      "year": 2011,
+      "electoral_democracy": 0.672,
+      "liberal_democracy": 0.565,
+      "freedom_of_expression": 0.821,
+      "rule_of_law": 0.697,
+      "political_corruption": 0.511
+    },
+    {
+      "year": 2012,
+      "electoral_democracy": 0.664,
+      "liberal_democracy": 0.561,
+      "freedom_of_expression": 0.814,
+      "rule_of_law": 0.708,
+      "political_corruption": 0.498
+    },
+    {
+      "year": 2013,
+      "electoral_democracy": 0.657,
+      "liberal_democracy": 0.542,
+      "freedom_of_expression": 0.78,
+      "rule_of_law": 0.728,
+      "political_corruption": 0.412
+    },
+    {
+      "year": 2014,
+      "electoral_democracy": 0.673,
+      "liberal_democracy": 0.561,
+      "freedom_of_expression": 0.787,
+      "rule_of_law": 0.738,
+      "political_corruption": 0.406
+    },
+    {
+      "year": 2015,
+      "electoral_democracy": 0.671,
+      "liberal_democracy": 0.566,
+      "freedom_of_expression": 0.773,
+      "rule_of_law": 0.713,
+      "political_corruption": 0.527
+    },
+    {
+      "year": 2016,
+      "electoral_democracy": 0.667,
+      "liberal_democracy": 0.561,
+      "freedom_of_expression": 0.774,
+      "rule_of_law": 0.698,
+      "political_corruption": 0.527
+    },
+    {
+      "year": 2017,
+      "electoral_democracy": 0.624,
+      "liberal_democracy": 0.521,
+      "freedom_of_expression": 0.73,
+      "rule_of_law": 0.693,
+      "political_corruption": 0.539
+    },
+    {
+      "year": 2018,
+      "electoral_democracy": 0.612,
+      "liberal_democracy": 0.508,
+      "freedom_of_expression": 0.723,
+      "rule_of_law": 0.668,
+      "political_corruption": 0.54
+    },
+    {
+      "year": 2019,
+      "electoral_democracy": 0.609,
+      "liberal_democracy": 0.506,
+      "freedom_of_expression": 0.712,
+      "rule_of_law": 0.633,
+      "political_corruption": 0.561
+    },
+    {
+      "year": 2020,
+      "electoral_democracy": 0.607,
+      "liberal_democracy": 0.501,
+      "freedom_of_expression": 0.695,
+      "rule_of_law": 0.635,
+      "political_corruption": 0.565
+    },
+    {
+      "year": 2021,
+      "electoral_democracy": 0.665,
+      "liberal_democracy": 0.549,
+      "freedom_of_expression": 0.775,
+      "rule_of_law": 0.633,
+      "political_corruption": 0.54
+    },
+    {
+      "year": 2022,
+      "electoral_democracy": 0.679,
+      "liberal_democracy": 0.602,
+      "freedom_of_expression": 0.805,
+      "rule_of_law": 0.791,
+      "political_corruption": 0.301
+    },
+    {
+      "year": 2023,
+      "electoral_democracy": 0.659,
+      "liberal_democracy": 0.58,
+      "freedom_of_expression": 0.782,
+      "rule_of_law": 0.775,
+      "political_corruption": 0.336
+    },
+    {
+      "year": 2024,
+      "electoral_democracy": 0.645,
+      "liberal_democracy": 0.533,
+      "freedom_of_expression": 0.817,
+      "rule_of_law": 0.628,
+      "political_corruption": 0.579
+    },
+    {
+      "year": 2025,
+      "electoral_democracy": 0.599,
+      "liberal_democracy": 0.499,
+      "freedom_of_expression": 0.754,
+      "rule_of_law": 0.56,
+      "political_corruption": 0.643
+    }
+  ],
+  "meta": {
+    "title": "Индекси на демокрацията V-Dem за България по години (1990–2025) - Free Download",
+    "description": "Годишни индекси на проекта V-Dem за България (скала 0–1): изборна и либерална демокрация, свобода на изразяване, върховенство на закона и политическа корупция. Данни от V-Dem чрез Our World in Data. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Индекси на демокрацията V-Dem за България по години (1990–2025) | ListBase",
+    "seo_description": "Download Индекси на демокрацията V-Dem за България по години (1990–2025) — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ourworldindata.org/grapher/electoral-democracy-index"
+    ]
+  }
+}

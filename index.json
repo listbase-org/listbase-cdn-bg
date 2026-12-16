@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-16T02:15:47.891Z",
-  "total_datasets": 587,
-  "total_records": 201634,
+  "generated": "2026-12-16T02:29:31.628Z",
+  "total_datasets": 588,
+  "total_records": 201670,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -7084,6 +7084,33 @@
         "xlsx": {
           "name": "bg-zlatniyat-orfey-nagradi-za-pesen_BG.xlsx",
           "size": 9887
+        }
+      }
+    },
+    {
+      "id": "bg-indeksi-na-demokratsiyata-v-dem-po-godini",
+      "name": "Индекси на демокрацията V-Dem за България по години (1990–2025)",
+      "category": "politics",
+      "record_count": 36,
+      "columns": [
+        "year",
+        "electoral_democracy",
+        "liberal_democracy",
+        "freedom_of_expression",
+        "rule_of_law",
+        "political_corruption"
+      ],
+      "source": "https://ourworldindata.org/grapher/electoral-democracy-index",
+      "updated": "2026-12",
+      "size": 10017,
+      "files": {
+        "csv": {
+          "name": "bg-indeksi-na-demokratsiyata-v-dem-po-godini_BG.csv",
+          "size": 1786
+        },
+        "xlsx": {
+          "name": "bg-indeksi-na-demokratsiyata-v-dem-po-godini_BG.xlsx",
+          "size": 7989
         }
       }
     },
