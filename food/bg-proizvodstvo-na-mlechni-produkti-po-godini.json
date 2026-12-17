@@ -1,0 +1,250 @@
+{
+  "id": "bg-proizvodstvo-na-mlechni-produkti-po-godini",
+  "name": "Производство на мляко и млечни продукти в млекопреработвателните предприятия в България (2005–2025)",
+  "title": "Производство на мляко и млечни продукти в млекопреработвателните предприятия в България (2005–2025)",
+  "description": "Годишно количество краве мляко, доставено на млекопреработвателните предприятия, и производство на питейно мляко, сметана, кисело мляко (ферментирали млека), масло и сирене в България, в хиляди тонове. Данни от Евростат (apro_mk_pobta).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cows_milk_delivered_to_dairies_kt",
+      "label": "Cows Milk Delivered To Dairies Kt",
+      "type": "number"
+    },
+    {
+      "key": "drinking_milk_kt",
+      "label": "Drinking Milk Kt",
+      "type": "number"
+    },
+    {
+      "key": "cream_kt",
+      "label": "Cream Kt",
+      "type": "number"
+    },
+    {
+      "key": "yoghurts_acidified_milk_kt",
+      "label": "Yoghurts Acidified Milk Kt",
+      "type": "number"
+    },
+    {
+      "key": "butter_kt",
+      "label": "Butter Kt",
+      "type": "number"
+    },
+    {
+      "key": "cheese_kt",
+      "label": "Cheese Kt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "cows_milk_delivered_to_dairies_kt": 803.1,
+      "drinking_milk_kt": 45.9,
+      "cream_kt": 1,
+      "yoghurts_acidified_milk_kt": 147.7,
+      "butter_kt": 1.1,
+      "cheese_kt": 85.8
+    },
+    {
+      "year": 2006,
+      "cows_milk_delivered_to_dairies_kt": 839.4,
+      "drinking_milk_kt": 50.42,
+      "cream_kt": 1.6,
+      "yoghurts_acidified_milk_kt": 143.3,
+      "butter_kt": 1.47,
+      "cheese_kt": 86.7
+    },
+    {
+      "year": 2007,
+      "cows_milk_delivered_to_dairies_kt": 745.5,
+      "drinking_milk_kt": 48.19,
+      "cream_kt": 1.79,
+      "yoghurts_acidified_milk_kt": 137.76,
+      "butter_kt": 2.05,
+      "cheese_kt": 77.56
+    },
+    {
+      "year": 2008,
+      "cows_milk_delivered_to_dairies_kt": 704.78,
+      "drinking_milk_kt": 55.93,
+      "cream_kt": 1.25,
+      "yoghurts_acidified_milk_kt": 131.45,
+      "butter_kt": 1.32,
+      "cheese_kt": 98.77
+    },
+    {
+      "year": 2009,
+      "cows_milk_delivered_to_dairies_kt": 599.88,
+      "drinking_milk_kt": 57.63,
+      "cream_kt": 1.4,
+      "yoghurts_acidified_milk_kt": 139.2,
+      "butter_kt": 1.15,
+      "cheese_kt": 72.33
+    },
+    {
+      "year": 2010,
+      "cows_milk_delivered_to_dairies_kt": 564.55,
+      "drinking_milk_kt": 61.95,
+      "cream_kt": 1.56,
+      "yoghurts_acidified_milk_kt": 145.01,
+      "butter_kt": 1.08,
+      "cheese_kt": 68.93
+    },
+    {
+      "year": 2011,
+      "cows_milk_delivered_to_dairies_kt": 549.13,
+      "drinking_milk_kt": 67.26,
+      "cream_kt": 2.47,
+      "yoghurts_acidified_milk_kt": 127.25,
+      "butter_kt": 1.13,
+      "cheese_kt": 68.56
+    },
+    {
+      "year": 2012,
+      "cows_milk_delivered_to_dairies_kt": 513.98,
+      "drinking_milk_kt": 72.07,
+      "cream_kt": 2.27,
+      "yoghurts_acidified_milk_kt": 131.69,
+      "butter_kt": 1.13,
+      "cheese_kt": 68.51
+    },
+    {
+      "year": 2013,
+      "cows_milk_delivered_to_dairies_kt": 510.99,
+      "drinking_milk_kt": 70.51,
+      "cream_kt": 2.14,
+      "yoghurts_acidified_milk_kt": 129.58,
+      "butter_kt": 1.11,
+      "cheese_kt": 67.62
+    },
+    {
+      "year": 2014,
+      "cows_milk_delivered_to_dairies_kt": 494.54,
+      "drinking_milk_kt": 66.55,
+      "cream_kt": 2.32,
+      "yoghurts_acidified_milk_kt": 128.36,
+      "butter_kt": 1,
+      "cheese_kt": 77.4
+    },
+    {
+      "year": 2015,
+      "cows_milk_delivered_to_dairies_kt": 488.5,
+      "drinking_milk_kt": 76.71,
+      "cream_kt": 2.42,
+      "yoghurts_acidified_milk_kt": 121.94,
+      "butter_kt": 0.97,
+      "cheese_kt": 76.8
+    },
+    {
+      "year": 2016,
+      "cows_milk_delivered_to_dairies_kt": 524.04,
+      "drinking_milk_kt": 67.25,
+      "cream_kt": 2.43,
+      "yoghurts_acidified_milk_kt": 126.17,
+      "butter_kt": 0.88,
+      "cheese_kt": 79.56
+    },
+    {
+      "year": 2017,
+      "cows_milk_delivered_to_dairies_kt": 578.79,
+      "drinking_milk_kt": 72.99,
+      "cream_kt": 2.53,
+      "yoghurts_acidified_milk_kt": 146.04,
+      "butter_kt": 1.05,
+      "cheese_kt": 89.4
+    },
+    {
+      "year": 2018,
+      "cows_milk_delivered_to_dairies_kt": 643,
+      "drinking_milk_kt": 73.9,
+      "cream_kt": 2.4,
+      "yoghurts_acidified_milk_kt": 129.9,
+      "butter_kt": 1.07,
+      "cheese_kt": 91.9
+    },
+    {
+      "year": 2019,
+      "cows_milk_delivered_to_dairies_kt": 651.51,
+      "drinking_milk_kt": 73.54,
+      "cream_kt": 1.03,
+      "yoghurts_acidified_milk_kt": 141.98,
+      "butter_kt": 1.09,
+      "cheese_kt": 99.95
+    },
+    {
+      "year": 2020,
+      "cows_milk_delivered_to_dairies_kt": 680.54,
+      "drinking_milk_kt": 77.08,
+      "cream_kt": 2.89,
+      "yoghurts_acidified_milk_kt": 146.73,
+      "butter_kt": 1.02,
+      "cheese_kt": 103.39
+    },
+    {
+      "year": 2021,
+      "cows_milk_delivered_to_dairies_kt": 664.87,
+      "drinking_milk_kt": 77.52,
+      "cream_kt": 3.55,
+      "yoghurts_acidified_milk_kt": 146.31,
+      "butter_kt": 1.25,
+      "cheese_kt": 101.46
+    },
+    {
+      "year": 2022,
+      "cows_milk_delivered_to_dairies_kt": 647.93,
+      "drinking_milk_kt": 68.14,
+      "cream_kt": 2.52,
+      "yoghurts_acidified_milk_kt": 141.03,
+      "butter_kt": 1.34,
+      "cheese_kt": 97.6
+    },
+    {
+      "year": 2023,
+      "cows_milk_delivered_to_dairies_kt": 652.47,
+      "drinking_milk_kt": 66.38,
+      "cream_kt": 2.28,
+      "yoghurts_acidified_milk_kt": 143.33,
+      "butter_kt": 0.94,
+      "cheese_kt": 98.3
+    },
+    {
+      "year": 2024,
+      "cows_milk_delivered_to_dairies_kt": 634.13,
+      "drinking_milk_kt": 70.68,
+      "cream_kt": 2.78,
+      "yoghurts_acidified_milk_kt": 146.16,
+      "butter_kt": 0.95,
+      "cheese_kt": 91.3
+    },
+    {
+      "year": 2025,
+      "cows_milk_delivered_to_dairies_kt": 640.94,
+      "drinking_milk_kt": 90.3,
+      "cream_kt": 3.18,
+      "yoghurts_acidified_milk_kt": 174.27,
+      "butter_kt": 1.02,
+      "cheese_kt": 90.73
+    }
+  ],
+  "meta": {
+    "title": "Производство на мляко и млечни продукти в млекопреработвателните предприятия в България (2005–2025) - Free Download",
+    "description": "Годишно количество краве мляко, доставено на млекопреработвателните предприятия, и производство на питейно мляко, сметана, кисело мляко (ферментирали млека), масло и сирене в България, в хиляди тонове. Данни от Евростат (apro_mk_pobta). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Производство на мляко и млечни продукти в млекопреработвателните предприятия в България (2005–2025) | ListBase",
+    "seo_description": "Download Производство на мляко и млечни продукти в млекопреработвателните предприятия в България (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-16T02:29:31.628Z",
-  "total_datasets": 588,
-  "total_records": 201670,
+  "generated": "2026-12-17T02:14:45.032Z",
+  "total_datasets": 589,
+  "total_records": 201691,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3588,6 +3588,34 @@
         "xlsx": {
           "name": "bg-proizvodstvo-na-meso-po-vidove_BG.xlsx",
           "size": 7121
+        }
+      }
+    },
+    {
+      "id": "bg-proizvodstvo-na-mlechni-produkti-po-godini",
+      "name": "Производство на мляко и млечни продукти в млекопреработвателните предприятия в България (2005–2025)",
+      "category": "food",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "cows_milk_delivered_to_dairies_kt",
+        "drinking_milk_kt",
+        "cream_kt",
+        "yoghurts_acidified_milk_kt",
+        "butter_kt",
+        "cheese_kt"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+      "updated": "2026-12",
+      "size": 8232,
+      "files": {
+        "csv": {
+          "name": "bg-proizvodstvo-na-mlechni-produkti-po-godini_BG.csv",
+          "size": 1252
+        },
+        "xlsx": {
+          "name": "bg-proizvodstvo-na-mlechni-produkti-po-godini_BG.xlsx",
+          "size": 7761
         }
       }
     },
