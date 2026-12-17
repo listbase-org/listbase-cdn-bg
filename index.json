@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-17T02:14:45.032Z",
-  "total_datasets": 589,
-  "total_records": 201691,
+  "generated": "2026-12-17T02:19:27.912Z",
+  "total_datasets": 590,
+  "total_records": 201704,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -6024,6 +6024,41 @@
         "xlsx": {
           "name": "bg-pochinali-po-oblasti_BG.xlsx",
           "size": 11195
+        }
+      }
+    },
+    {
+      "id": "bg-standartiziran-koeficient-na-smartnost-po-prichini",
+      "name": "Стандартизиран коефициент на смъртност по основни причини за смърт в България (2011–2023)",
+      "category": "health",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "all_causes",
+        "circulatory_diseases",
+        "malignant_neoplasms",
+        "respiratory_diseases",
+        "digestive_diseases",
+        "diabetes",
+        "mental_behavioural",
+        "external_causes",
+        "ischaemic_heart_diseases",
+        "cerebrovascular_diseases",
+        "pneumonia",
+        "intentional_self_harm",
+        "transport_accidents"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table",
+      "updated": "2026-12",
+      "size": 10893,
+      "files": {
+        "csv": {
+          "name": "bg-standartiziran-koeficient-na-smartnost-po-prichini_BG.csv",
+          "size": 1740
+        },
+        "xlsx": {
+          "name": "bg-standartiziran-koeficient-na-smartnost-po-prichini_BG.xlsx",
+          "size": 8143
         }
       }
     },
