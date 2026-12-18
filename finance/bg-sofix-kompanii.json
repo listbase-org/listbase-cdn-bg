@@ -1,0 +1,116 @@
+{
+  "id": "bg-sofix-kompanii",
+  "name": "Компании в борсовия индекс SOFIX (БФБ)",
+  "title": "Компании в борсовия индекс SOFIX (БФБ)",
+  "description": "Списък на компаниите, включени в основния индекс SOFIX на Българската фондова борса, със стопански сектор и борсов код.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "sector",
+      "label": "Sector",
+      "type": "string"
+    },
+    {
+      "key": "ticker",
+      "label": "Ticker",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "„Адванс Терафонд“ АДСИЦ",
+      "sector": "финансови и застрахователни дейности",
+      "ticker": "ATER"
+    },
+    {
+      "company": "„Агрия Груп Холдинг“ АД",
+      "sector": "",
+      "ticker": "AGH"
+    },
+    {
+      "company": "„ Българска фондова борса – София “ АД",
+      "sector": "финансови и застрахователни дейности",
+      "ticker": "BSE"
+    },
+    {
+      "company": "„Доверие Обединен Холдинг“ АД",
+      "sector": "",
+      "ticker": "DUH"
+    },
+    {
+      "company": "„Еврохолд България“ АД",
+      "sector": "финансови и застрахователни дейности",
+      "ticker": "EUBG"
+    },
+    {
+      "company": "„Елана Агрокредит“ АД",
+      "sector": "",
+      "ticker": "EAD"
+    },
+    {
+      "company": "„М+С Хидравлик“ АД",
+      "sector": "машиностроене",
+      "ticker": "5MH"
+    },
+    {
+      "company": "„ТБ Първа инвестиционна банка“ АД",
+      "sector": "финансови и банкови услуги",
+      "ticker": "FIB"
+    },
+    {
+      "company": "„Сирма Груп Холдинг“ АД",
+      "sector": "",
+      "ticker": "SGH"
+    },
+    {
+      "company": "Софарма АД",
+      "sector": "фармацевтично производство",
+      "ticker": "3JR"
+    },
+    {
+      "company": "„ТБ Централна кооперативна банка“ АД",
+      "sector": "финансови и банкови услуги",
+      "ticker": "CCB"
+    },
+    {
+      "company": "„Фонд за недвижими имоти България“ АДСИЦ",
+      "sector": "",
+      "ticker": "BREF"
+    },
+    {
+      "company": "„Химимпорт“ АД",
+      "sector": "финансови и инвестиционни дейности",
+      "ticker": "CHIM"
+    },
+    {
+      "company": "„Холдинг Варна“ AД",
+      "sector": "",
+      "ticker": "HVAR"
+    },
+    {
+      "company": "„Шелли груп“ АД",
+      "sector": "",
+      "ticker": "SLYG"
+    }
+  ],
+  "meta": {
+    "title": "Компании в борсовия индекс SOFIX (БФБ) - Free Download",
+    "description": "Списък на компаниите, включени в основния индекс SOFIX на Българската фондова борса, със стопански сектор и борсов код. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Компании в борсовия индекс SOFIX (БФБ) | ListBase",
+    "seo_description": "Download Компании в борсовия индекс SOFIX (БФБ) — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

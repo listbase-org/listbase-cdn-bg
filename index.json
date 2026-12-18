@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-17T02:19:27.912Z",
-  "total_datasets": 590,
-  "total_records": 201704,
+  "generated": "2026-12-18T02:19:51.438Z",
+  "total_datasets": 591,
+  "total_records": 201719,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -3284,6 +3284,30 @@
         "xlsx": {
           "name": "bg-plovdiv-banki_BG.xlsx",
           "size": 6967
+        }
+      }
+    },
+    {
+      "id": "bg-sofix-kompanii",
+      "name": "Компании в борсовия индекс SOFIX (БФБ)",
+      "category": "finance",
+      "record_count": 15,
+      "columns": [
+        "company",
+        "sector",
+        "ticker"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3953,
+      "files": {
+        "csv": {
+          "name": "bg-sofix-kompanii_BG.csv",
+          "size": 1373
+        },
+        "xlsx": {
+          "name": "bg-sofix-kompanii_BG.xlsx",
+          "size": 7466
         }
       }
     },
