@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-18T02:20:00.603Z",
-  "total_datasets": 592,
-  "total_records": 201734,
+  "generated": "2026-12-19T02:15:40.835Z",
+  "total_datasets": 593,
+  "total_records": 201898,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -14595,6 +14595,36 @@
         "xlsx": {
           "name": "bg-mobilni-operatori_BG.xlsx",
           "size": 7024
+        }
+      }
+    },
+    {
+      "id": "bg-podkasti-na-balgarski-ezik",
+      "name": "Подкасти на български език",
+      "category": "tech",
+      "record_count": 164,
+      "columns": [
+        "name",
+        "topic",
+        "episodes",
+        "active",
+        "last_episode",
+        "founded",
+        "duration",
+        "creators",
+        "hosts"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 65711,
+      "files": {
+        "csv": {
+          "name": "bg-podkasti-na-balgarski-ezik_BG.csv",
+          "size": 35175
+        },
+        "xlsx": {
+          "name": "bg-podkasti-na-balgarski-ezik_BG.xlsx",
+          "size": 21000
         }
       }
     },
