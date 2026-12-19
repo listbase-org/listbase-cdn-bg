@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-19T02:15:49.051Z",
-  "total_datasets": 594,
-  "total_records": 201927,
+  "generated": "2026-12-19T02:15:57.130Z",
+  "total_datasets": 595,
+  "total_records": 202134,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -6700,6 +6700,32 @@
         "xlsx": {
           "name": "bg-transliteratsiya-na-balgarskite-bukvi-s-latinitsa_BG.xlsx",
           "size": 8545
+        }
+      }
+    },
+    {
+      "id": "bg-chlenove-na-visshiya-sadeben-savet",
+      "name": "Членове на Висшия съдебен съвет на България (1991–2017)",
+      "category": "law",
+      "record_count": 207,
+      "columns": [
+        "mandate",
+        "name",
+        "college",
+        "quota",
+        "period"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 37443,
+      "files": {
+        "csv": {
+          "name": "bg-chlenove-na-visshiya-sadeben-savet_BG.csv",
+          "size": 15625
+        },
+        "xlsx": {
+          "name": "bg-chlenove-na-visshiya-sadeben-savet_BG.xlsx",
+          "size": 13158
         }
       }
     },
