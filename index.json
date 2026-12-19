@@ -1,12 +1,12 @@
 {
   "lang": "bg",
-  "generated": "2026-12-19T02:15:40.835Z",
-  "total_datasets": 593,
-  "total_records": 201898,
+  "generated": "2026-12-19T02:15:49.051Z",
+  "total_datasets": 594,
+  "total_records": 201927,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -102,6 +102,29 @@
     }
   ],
   "datasets": [
+    {
+      "id": "bg-balgarski-porodi-ovtse",
+      "name": "Български породи овце",
+      "category": "agriculture",
+      "record_count": 29,
+      "columns": [
+        "breed",
+        "species"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4239,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-porodi-ovtse_BG.csv",
+          "size": 1579
+        },
+        "xlsx": {
+          "name": "bg-balgarski-porodi-ovtse_BG.xlsx",
+          "size": 7405
+        }
+      }
+    },
     {
       "id": "bg-balgarski-sortove-grozde",
       "name": "Български сортове грозде",
