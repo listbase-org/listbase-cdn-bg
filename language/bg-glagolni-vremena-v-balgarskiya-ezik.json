@@ -1,0 +1,100 @@
+{
+  "id": "bg-glagolni-vremena-v-balgarskiya-ezik",
+  "name": "Глаголни времена в българския език",
+  "title": "Глаголни времена в българския език",
+  "description": "Деветте глаголни времена в българския език с форми на глаголи от несвършен и свършен вид и вторични несвършени глаголи.",
+  "category": "language",
+  "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B5%D0%B7%D0%B8%D0%BA",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B5%D0%B7%D0%B8%D0%BA",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "tense",
+      "label": "Tense",
+      "type": "string"
+    },
+    {
+      "key": "imperfective_verb",
+      "label": "Imperfective Verb",
+      "type": "string"
+    },
+    {
+      "key": "perfective_verb",
+      "label": "Perfective Verb",
+      "type": "string"
+    },
+    {
+      "key": "secondary_imperfective_verb",
+      "label": "Secondary Imperfective Verb",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tense": "Сегашно време",
+      "imperfective_verb": "чета",
+      "perfective_verb": "прочета",
+      "secondary_imperfective_verb": "прочитам"
+    },
+    {
+      "tense": "Минало свършено време",
+      "imperfective_verb": "четох",
+      "perfective_verb": "прочетох",
+      "secondary_imperfective_verb": "прочитах"
+    },
+    {
+      "tense": "Минало несвършено време",
+      "imperfective_verb": "четях",
+      "perfective_verb": "прочетях",
+      "secondary_imperfective_verb": "прочитах"
+    },
+    {
+      "tense": "Минало неопределено време",
+      "imperfective_verb": "чел съм",
+      "perfective_verb": "прочел съм",
+      "secondary_imperfective_verb": "прочитал съм"
+    },
+    {
+      "tense": "Минало предварително време",
+      "imperfective_verb": "бях чел",
+      "perfective_verb": "бях прочел",
+      "secondary_imperfective_verb": "бях прочитал"
+    },
+    {
+      "tense": "Бъдеще време",
+      "imperfective_verb": "ще чета",
+      "perfective_verb": "ще прочета",
+      "secondary_imperfective_verb": "ще прочитам"
+    },
+    {
+      "tense": "Бъдеще време в миналото",
+      "imperfective_verb": "щях да чета",
+      "perfective_verb": "щях да прочета",
+      "secondary_imperfective_verb": "щях да прочитам"
+    },
+    {
+      "tense": "Бъдеще предварително време",
+      "imperfective_verb": "ще съм чел",
+      "perfective_verb": "ще съм прочел",
+      "secondary_imperfective_verb": "ще съм прочитал"
+    },
+    {
+      "tense": "Бъдеще предварително време в миналото",
+      "imperfective_verb": "щях да съм чел",
+      "perfective_verb": "щях да съм прочел",
+      "secondary_imperfective_verb": "щях да съм прочитал"
+    }
+  ],
+  "meta": {
+    "title": "Глаголни времена в българския език - Free Download",
+    "description": "Деветте глаголни времена в българския език с форми на глаголи от несвършен и свършен вид и вторични несвършени глаголи. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Глаголни времена в българския език | ListBase",
+    "seo_description": "Download Глаголни времена в българския език — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B5%D0%B7%D0%B8%D0%BA"
+    ]
+  }
+}

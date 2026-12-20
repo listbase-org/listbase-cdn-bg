@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-20T02:17:17.696Z",
-  "total_datasets": 596,
-  "total_records": 202152,
+  "generated": "2026-12-20T02:17:29.824Z",
+  "total_datasets": 597,
+  "total_records": 202161,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -6587,6 +6587,31 @@
         "xlsx": {
           "name": "bg-glagolicheski-bukvi_BG.xlsx",
           "size": 8971
+        }
+      }
+    },
+    {
+      "id": "bg-glagolni-vremena-v-balgarskiya-ezik",
+      "name": "Глаголни времена в българския език",
+      "category": "language",
+      "record_count": 9,
+      "columns": [
+        "tense",
+        "imperfective_verb",
+        "perfective_verb",
+        "secondary_imperfective_verb"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B5%D0%B7%D0%B8%D0%BA",
+      "updated": "2026-12",
+      "size": 4261,
+      "files": {
+        "csv": {
+          "name": "bg-glagolni-vremena-v-balgarskiya-ezik_BG.csv",
+          "size": 1099
+        },
+        "xlsx": {
+          "name": "bg-glagolni-vremena-v-balgarskiya-ezik_BG.xlsx",
+          "size": 7182
         }
       }
     },
