@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-21T02:29:09.660Z",
-  "total_datasets": 599,
-  "total_records": 202314,
+  "generated": "2026-12-21T02:29:20.450Z",
+  "total_datasets": 600,
+  "total_records": 202379,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -13622,6 +13622,32 @@
         "xlsx": {
           "name": "bg-zooparkove_BG.xlsx",
           "size": 7931
+        }
+      }
+    },
+    {
+      "id": "bg-akademitsi-na-ban",
+      "name": "Академици на Българската академия на науките",
+      "category": "science",
+      "record_count": 65,
+      "columns": [
+        "name",
+        "specialty",
+        "born",
+        "corresponding_member_since",
+        "academician_since"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%BA",
+      "updated": "2026-12",
+      "size": 15721,
+      "files": {
+        "csv": {
+          "name": "bg-akademitsi-na-ban_BG.csv",
+          "size": 5236
+        },
+        "xlsx": {
+          "name": "bg-akademitsi-na-ban_BG.xlsx",
+          "size": 9721
         }
       }
     },

@@ -1,0 +1,506 @@
+{
+  "id": "bg-akademitsi-na-ban",
+  "name": "Академици на Българската академия на науките",
+  "title": "Академици на Българската академия на науките",
+  "description": "Списък на академиците на Българската академия на науките със специалност, година на раждане и години на избиране за член-кореспондент и академик.",
+  "category": "science",
+  "source": "https://bg.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%BA",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%BA",
+  "updated": "2026-12",
+  "record_count": 65,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "specialty",
+      "label": "Specialty",
+      "type": "string"
+    },
+    {
+      "key": "born",
+      "label": "Born",
+      "type": "number"
+    },
+    {
+      "key": "corresponding_member_since",
+      "label": "Corresponding Member Since",
+      "type": "number"
+    },
+    {
+      "key": "academician_since",
+      "label": "Academician Since",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Александър Александров",
+      "specialty": "лесовъдство",
+      "born": "1938",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Атанас Атанасов",
+      "specialty": "агрономия",
+      "born": "1943",
+      "corresponding_member_since": "1997",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Красимир Атанасов",
+      "specialty": "интелигентни системи",
+      "born": "1954",
+      "corresponding_member_since": "2012",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Петър Атанасов",
+      "specialty": "физика",
+      "born": "1942",
+      "corresponding_member_since": "2008",
+      "academician_since": "2018"
+    },
+    {
+      "name": "Вася Банкова",
+      "specialty": "химия",
+      "born": "1954",
+      "corresponding_member_since": "2014",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Христо Белоев",
+      "specialty": "земеделска техника",
+      "born": "1958",
+      "corresponding_member_since": "2014",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Кирил Боянов",
+      "specialty": "информатика",
+      "born": "1935",
+      "corresponding_member_since": "1989",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Петя Василева",
+      "specialty": "офталмология",
+      "born": "1940",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Николай В. Витанов",
+      "specialty": "физика , квантова информатика",
+      "born": "1964",
+      "corresponding_member_since": "2014",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Васил Големански",
+      "specialty": "зоология",
+      "born": "1933",
+      "corresponding_member_since": "1997",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Григор Горчев",
+      "specialty": "акушерство , гинекология , онкология , хирургия",
+      "born": "1956",
+      "corresponding_member_since": "2014",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Иван Гранитски",
+      "specialty": "литература",
+      "born": "1953",
+      "corresponding_member_since": "2018",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Ангел Гълъбов",
+      "specialty": "вирусология",
+      "born": "1939",
+      "corresponding_member_since": "2004",
+      "academician_since": "2008"
+    },
+    {
+      "name": "Васил Гюзелев",
+      "specialty": "история",
+      "born": "1936",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Дамян Дамянов",
+      "specialty": "хирургия",
+      "born": "1946",
+      "corresponding_member_since": "2008",
+      "academician_since": "2012"
+    },
+    {
+      "name": "Крум Дамянов",
+      "specialty": "изкуство",
+      "born": "1937",
+      "corresponding_member_since": "-",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Николай Денков",
+      "specialty": "химия",
+      "born": "1962",
+      "corresponding_member_since": "2018",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Димитър Димитров",
+      "specialty": "социология",
+      "born": "1947",
+      "corresponding_member_since": "2012",
+      "academician_since": "2018"
+    },
+    {
+      "name": "Александър Драйшу",
+      "specialty": "физика",
+      "born": "1961",
+      "corresponding_member_since": "2021",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Веселин Дренски",
+      "specialty": "математика",
+      "born": "1950",
+      "corresponding_member_since": "2004",
+      "academician_since": "2012"
+    },
+    {
+      "name": "Иван Загорчев",
+      "specialty": "геология",
+      "born": "1937",
+      "corresponding_member_since": "2004",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Владимир Зарев",
+      "specialty": "литература",
+      "born": "1947",
+      "corresponding_member_since": "-",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Иван Иванов",
+      "specialty": "молекулярна биология",
+      "born": "1944",
+      "corresponding_member_since": "2004",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Стефан Иванов",
+      "specialty": "математика",
+      "born": "1957",
+      "corresponding_member_since": "2014",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Ячко Иванов",
+      "specialty": "реология",
+      "born": "1932",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Иван Илиев",
+      "specialty": "лесовъдство",
+      "born": "1958",
+      "corresponding_member_since": "2018",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Иван Илчев",
+      "specialty": "история",
+      "born": "1953",
+      "corresponding_member_since": "2012",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Васил Казанджиев",
+      "specialty": "композитор",
+      "born": "1934",
+      "corresponding_member_since": "2004",
+      "academician_since": "2008"
+    },
+    {
+      "name": "Пламен Карталов",
+      "specialty": "режисьор",
+      "born": "1948",
+      "corresponding_member_since": "–",
+      "academician_since": "2012"
+    },
+    {
+      "name": "Петър Кендеров",
+      "specialty": "математика",
+      "born": "1943",
+      "corresponding_member_since": "1984",
+      "academician_since": "1995"
+    },
+    {
+      "name": "Светланка Куюмджиева",
+      "specialty": "изкуствознание",
+      "born": "1949",
+      "corresponding_member_since": "2012",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Георги Марков",
+      "specialty": "история",
+      "born": "1946",
+      "corresponding_member_since": "2004",
+      "academician_since": "2008"
+    },
+    {
+      "name": "Иван Миланов",
+      "specialty": "неврология",
+      "born": "1954",
+      "corresponding_member_since": "2012",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Георги Милошев",
+      "specialty": "геофизика",
+      "born": "1933",
+      "corresponding_member_since": "1997",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Георги Минчев",
+      "specialty": "композитор",
+      "born": "1939",
+      "corresponding_member_since": "-",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Ваньо Митев",
+      "specialty": "медицина",
+      "born": "1954",
+      "corresponding_member_since": "2012",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Олег Мушкаров",
+      "specialty": "математика",
+      "born": "1951",
+      "corresponding_member_since": "2012",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Христо Найденски",
+      "specialty": "биология",
+      "born": "1958",
+      "corresponding_member_since": "2014",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Васил Николов",
+      "specialty": "археология , история",
+      "born": "1951",
+      "corresponding_member_since": "2014",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Владимир Овчаров",
+      "specialty": "медицина",
+      "born": "1940",
+      "corresponding_member_since": "2004",
+      "academician_since": "2012"
+    },
+    {
+      "name": "Атанас Павлов",
+      "specialty": "аграрни науки, хранително-вкусови технологии",
+      "born": "1967",
+      "corresponding_member_since": "2014",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Румен Панков",
+      "specialty": "клетъчна биология , молекулярна биология",
+      "born": "1955",
+      "corresponding_member_since": "2012",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Петко Петков",
+      "specialty": "автоматика",
+      "born": "1948",
+      "corresponding_member_since": "2004",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Богдан Петрунов",
+      "specialty": "алергология , имунология",
+      "born": "1936",
+      "corresponding_member_since": "2004",
+      "academician_since": "2008"
+    },
+    {
+      "name": "Петър Попиванов",
+      "specialty": "математика",
+      "born": "1946",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Ангел Попов",
+      "specialty": "физика",
+      "born": "1942",
+      "corresponding_member_since": "2008",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Иван Попчев",
+      "specialty": "електротехника",
+      "born": "1936",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Илза Пъжева",
+      "specialty": "биохимия",
+      "born": "1953",
+      "corresponding_member_since": "2015",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Радомир Радомиров",
+      "specialty": "фармакология",
+      "born": "1942",
+      "corresponding_member_since": "2004",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Юлиан Ревалски",
+      "specialty": "математика",
+      "born": "1956",
+      "corresponding_member_since": "2008",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Чавдар Руменин",
+      "specialty": "електроника",
+      "born": "1949",
+      "corresponding_member_since": "2004",
+      "academician_since": "2012"
+    },
+    {
+      "name": "Иван Русчев",
+      "specialty": "право",
+      "born": "1957",
+      "corresponding_member_since": "2021",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Васил Сгурев",
+      "specialty": "електротехника",
+      "born": "1936",
+      "corresponding_member_since": "1989",
+      "academician_since": "1997"
+    },
+    {
+      "name": "Чавдар Славов",
+      "specialty": "урология , трансплантология , онкология , хирургия",
+      "born": "1953",
+      "corresponding_member_since": "2014",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Тони Спасов",
+      "specialty": "физикохимия",
+      "born": "1961",
+      "corresponding_member_since": "–",
+      "academician_since": "2024"
+    },
+    {
+      "name": "Людмил Стайков",
+      "specialty": "режисьор",
+      "born": "1937",
+      "corresponding_member_since": "–",
+      "academician_since": "2004"
+    },
+    {
+      "name": "Никола Съботинов",
+      "specialty": "физика",
+      "born": "1941",
+      "corresponding_member_since": "–",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Борис Тенчов",
+      "specialty": "биофизика",
+      "born": "1946",
+      "corresponding_member_since": "1995",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Драга Тончева",
+      "specialty": "медицинска генетика , геномика",
+      "born": "1950",
+      "corresponding_member_since": "2015",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Лъчезар Трайков",
+      "specialty": "неврология",
+      "born": "1959",
+      "corresponding_member_since": "2014",
+      "academician_since": "2018"
+    },
+    {
+      "name": "Станимир Троянски",
+      "specialty": "математика",
+      "born": "1944",
+      "corresponding_member_since": "1989",
+      "academician_since": "2003"
+    },
+    {
+      "name": "Константин Хаджииванов",
+      "specialty": "химия",
+      "born": "1958",
+      "corresponding_member_since": "2012",
+      "academician_since": "2021"
+    },
+    {
+      "name": "Минчо Хаджийски",
+      "specialty": "автоматизация на производството",
+      "born": "1938",
+      "corresponding_member_since": "2004",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Христо Цветанов",
+      "specialty": "криобиология",
+      "born": "1941",
+      "corresponding_member_since": "2004",
+      "academician_since": "2015"
+    },
+    {
+      "name": "Иван Юхновски",
+      "specialty": "органична химия",
+      "born": "1937",
+      "corresponding_member_since": "1989",
+      "academician_since": "1997"
+    }
+  ],
+  "meta": {
+    "title": "Академици на Българската академия на науките - Free Download",
+    "description": "Списък на академиците на Българската академия на науките със специалност, година на раждане и години на избиране за член-кореспондент и академик. Contains 65 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Академици на Българската академия на науките | ListBase",
+    "seo_description": "Download Академици на Българската академия на науките — 65 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 65 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D0%BA"
+    ]
+  }
+}
