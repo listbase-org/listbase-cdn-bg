@@ -1,0 +1,576 @@
+{
+  "id": "bg-chestoti-na-programa-horizont-bnr",
+  "name": "Честоти и предаватели на програма „Хоризонт“ на БНР",
+  "title": "Честоти и предаватели на програма „Хоризонт“ на БНР",
+  "description": "Предавателните станции на програма „Хоризонт“ на Българското национално радио с честоти на УКВ (MHz) и средни вълни (kHz) и мощност.",
+  "category": "tech",
+  "source": "https://bg.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B8%D0%B7%D0%BE%D0%BD%D1%82_%28%D0%91%D0%9D%D0%A0_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%29",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B8%D0%B7%D0%BE%D0%BD%D1%82_%28%D0%91%D0%9D%D0%A0_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%29",
+  "updated": "2026-12",
+  "record_count": 75,
+  "columns": [
+    {
+      "key": "transmitter_station",
+      "label": "Transmitter Station",
+      "type": "string"
+    },
+    {
+      "key": "band",
+      "label": "Band",
+      "type": "string"
+    },
+    {
+      "key": "frequency",
+      "label": "Frequency",
+      "type": "string"
+    },
+    {
+      "key": "frequency_unit",
+      "label": "Frequency Unit",
+      "type": "string"
+    },
+    {
+      "key": "power",
+      "label": "Power",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "transmitter_station": "Айтос (Хисарлъка)",
+      "band": "УКВ",
+      "frequency": "88,0",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Белоградчик ( Кърнева ливада )",
+      "band": "УКВ",
+      "frequency": "102,3",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Берковица ( Петрохан )",
+      "band": "УКВ",
+      "frequency": "101,4",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Варна ( Франгата )",
+      "band": "УКВ",
+      "frequency": "100,9",
+      "frequency_unit": "MHz",
+      "power": "5000"
+    },
+    {
+      "transmitter_station": "Велико Търново ( Арбанаси )",
+      "band": "УКВ",
+      "frequency": "89,1",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Велинград (Стража)",
+      "band": "УКВ",
+      "frequency": "89,8",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Враца ( Косталево )",
+      "band": "УКВ",
+      "frequency": "103,4",
+      "frequency_unit": "MHz",
+      "power": "450"
+    },
+    {
+      "transmitter_station": "връх Ботев",
+      "band": "УКВ",
+      "frequency": "100,9",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Габрово ( Градище )",
+      "band": "УКВ",
+      "frequency": "103,2",
+      "frequency_unit": "MHz",
+      "power": "500"
+    },
+    {
+      "transmitter_station": "Гоце Делчев ( Орелек )",
+      "band": "УКВ",
+      "frequency": "100,3",
+      "frequency_unit": "MHz",
+      "power": "6000"
+    },
+    {
+      "transmitter_station": "Девин (Гребенец)",
+      "band": "УКВ",
+      "frequency": "88,0",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Джебел ( Старово )",
+      "band": "УКВ",
+      "frequency": "102,1",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Добрич ( ТВ кула )",
+      "band": "УКВ",
+      "frequency": "104,3",
+      "frequency_unit": "MHz",
+      "power": "3000"
+    },
+    {
+      "transmitter_station": "Дупница (Ловен дом)",
+      "band": "УКВ",
+      "frequency": "104,1",
+      "frequency_unit": "MHz",
+      "power": "600"
+    },
+    {
+      "transmitter_station": "Елена (Горни Чукани)",
+      "band": "УКВ",
+      "frequency": "91,3",
+      "frequency_unit": "MHz",
+      "power": "250"
+    },
+    {
+      "transmitter_station": "Елхово ( Изгрев )",
+      "band": "УКВ",
+      "frequency": "106,0",
+      "frequency_unit": "MHz",
+      "power": "500"
+    },
+    {
+      "transmitter_station": "Ивайловград",
+      "band": "УКВ",
+      "frequency": "91,6",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Ихтиман (мотел АМ „Тракия“)",
+      "band": "УКВ",
+      "frequency": "97,4",
+      "frequency_unit": "MHz",
+      "power": "280"
+    },
+    {
+      "transmitter_station": "Каварна ( Калиакра )",
+      "band": "УКВ",
+      "frequency": "88,1",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Карнобат (Маркова стъпка)",
+      "band": "УКВ",
+      "frequency": "95,0",
+      "frequency_unit": "MHz",
+      "power": "250"
+    },
+    {
+      "transmitter_station": "Копривщица (Попадия)",
+      "band": "УКВ",
+      "frequency": "102,4",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Костенец (хотел Констанция)",
+      "band": "УКВ",
+      "frequency": "91,3",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Котел (Хропика)",
+      "band": "УКВ",
+      "frequency": "103,7",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Кресна ( Пъстрец )",
+      "band": "УКВ",
+      "frequency": "88,8",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Кърджали ( Стръмни рид )",
+      "band": "УКВ",
+      "frequency": "105,0",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Кърджали ( Стръмни рид ) (парламентарен канал плюс турските емисии на Радио България)",
+      "band": "УКВ",
+      "frequency": "90,0",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Кюстендил ( Виден )",
+      "band": "УКВ",
+      "frequency": "102,1",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Лакатник",
+      "band": "УКВ",
+      "frequency": "96,3",
+      "frequency_unit": "MHz",
+      "power": "140"
+    },
+    {
+      "transmitter_station": "Лом (Кошовете)",
+      "band": "УКВ",
+      "frequency": "87,6",
+      "frequency_unit": "MHz",
+      "power": "250"
+    },
+    {
+      "transmitter_station": "Малко Търново (Черешката)",
+      "band": "УКВ",
+      "frequency": "90,2",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Несебър ( Еделвайс )",
+      "band": "УКВ",
+      "frequency": "102,5",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Никопол (Баладжа)",
+      "band": "УКВ",
+      "frequency": "96,4",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Оряхово (кв. Христо Икономов)",
+      "band": "УКВ",
+      "frequency": "99,8",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Панагюрище ( Братия )",
+      "band": "УКВ",
+      "frequency": "104,0",
+      "frequency_unit": "MHz",
+      "power": "500"
+    },
+    {
+      "transmitter_station": "Плевен (кв. Дружба)",
+      "band": "УКВ",
+      "frequency": "102,7",
+      "frequency_unit": "MHz",
+      "power": "930"
+    },
+    {
+      "transmitter_station": "Пловдив ( Здравец )",
+      "band": "УКВ",
+      "frequency": "88,1",
+      "frequency_unit": "MHz",
+      "power": "550"
+    },
+    {
+      "transmitter_station": "Правец (м. Вушкова кошара)",
+      "band": "УКВ",
+      "frequency": "102,4",
+      "frequency_unit": "MHz",
+      "power": "250"
+    },
+    {
+      "transmitter_station": "Приморско ( Китка )",
+      "band": "УКВ",
+      "frequency": "90,2",
+      "frequency_unit": "MHz",
+      "power": "250"
+    },
+    {
+      "transmitter_station": "Провадия ( Рояк )",
+      "band": "УКВ",
+      "frequency": "88,9",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Разград ( ТВ кула )",
+      "band": "УКВ",
+      "frequency": "103,5",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Роман ( Струпец )",
+      "band": "УКВ",
+      "frequency": "88.4 (от април 2016 г. на 94.7)",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Русе ( ТВ кула )",
+      "band": "УКВ",
+      "frequency": "103,0",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Самоков ( Боровец )",
+      "band": "УКВ",
+      "frequency": "88,2",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Свиленград ( Шейновец )",
+      "band": "УКВ",
+      "frequency": "99,7",
+      "frequency_unit": "MHz",
+      "power": "3000"
+    },
+    {
+      "transmitter_station": "Своге (Локва)",
+      "band": "УКВ",
+      "frequency": "102,4",
+      "frequency_unit": "MHz",
+      "power": "150"
+    },
+    {
+      "transmitter_station": "Силистра ( Меджиди табия )",
+      "band": "УКВ",
+      "frequency": "103,3",
+      "frequency_unit": "MHz",
+      "power": "3000"
+    },
+    {
+      "transmitter_station": "Сливен ( Карандила )",
+      "band": "УКВ",
+      "frequency": "87,8",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Смолян ( Снежанка )",
+      "band": "УКВ",
+      "frequency": "101,6",
+      "frequency_unit": "MHz",
+      "power": "5000"
+    },
+    {
+      "transmitter_station": "София ( Копитото )",
+      "band": "УКВ",
+      "frequency": "103,0",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Тетевен",
+      "band": "УКВ",
+      "frequency": "87,7",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Троян ( Балканец )",
+      "band": "УКВ",
+      "frequency": "90,0",
+      "frequency_unit": "MHz",
+      "power": "982"
+    },
+    {
+      "transmitter_station": "Трън (Китка)",
+      "band": "УКВ",
+      "frequency": "97,6",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Трявна (Димиев хан)",
+      "band": "УКВ",
+      "frequency": "89,6",
+      "frequency_unit": "MHz",
+      "power": "100"
+    },
+    {
+      "transmitter_station": "Тутракан",
+      "band": "УКВ",
+      "frequency": "88,5",
+      "frequency_unit": "MHz",
+      "power": "160"
+    },
+    {
+      "transmitter_station": "Търговище (Коджакуз)",
+      "band": "УКВ",
+      "frequency": "92,8",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Царево (Папия)",
+      "band": "УКВ",
+      "frequency": "102,2",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Шумен ( РРТС Венец )",
+      "band": "УКВ",
+      "frequency": "102,0",
+      "frequency_unit": "MHz",
+      "power": "10000"
+    },
+    {
+      "transmitter_station": "Ябланица ( Драгоица )",
+      "band": "УКВ",
+      "frequency": "89,2",
+      "frequency_unit": "MHz",
+      "power": "1000"
+    },
+    {
+      "transmitter_station": "Якоруда ( Трещеник )",
+      "band": "УКВ",
+      "frequency": "101,7",
+      "frequency_unit": "MHz",
+      "power": "250"
+    },
+    {
+      "transmitter_station": "Дулово ( Водно )",
+      "band": "СВ",
+      "frequency": "1161",
+      "frequency_unit": "kHz",
+      "power": "плюс турските емисии на Р. България - 10 /спрян на 1 януари 2015 г./"
+    },
+    {
+      "transmitter_station": "Кърджали (кв. Гледка)",
+      "band": "СВ",
+      "frequency": "963",
+      "frequency_unit": "kHz",
+      "power": "плюс турските емисии на Р. България - 50 /спрян на 1 януари 2015 г./"
+    },
+    {
+      "transmitter_station": "Разград ( Самуил )",
+      "band": "СВ",
+      "frequency": "864",
+      "frequency_unit": "kHz",
+      "power": "плюс турските емисии на Р. България - 10 /спрян на 1 януари 2015 г./"
+    },
+    {
+      "transmitter_station": "Видин ( Грамада )",
+      "band": "СВ",
+      "frequency": "576",
+      "frequency_unit": "kHz",
+      "power": "270"
+    },
+    {
+      "transmitter_station": "Търговище (кв. Въбел)",
+      "band": "СВ",
+      "frequency": "1161",
+      "frequency_unit": "kHz",
+      "power": "плюс турските емисии на Р. България - 10 /спрян на 1 януари 2015 г./"
+    },
+    {
+      "transmitter_station": "Шумен ( Салманово )",
+      "band": "СВ",
+      "frequency": "747",
+      "frequency_unit": "kHz",
+      "power": "плюс турските емисии на Р. България - 10 /спрян на 1 януари 2015 г./"
+    },
+    {
+      "transmitter_station": "Видин ( Грамада )",
+      "band": "СВ",
+      "frequency": "1224",
+      "frequency_unit": "kHz",
+      "power": "плюс емисиите на Р. България за Балканите - 500 /спрян на 31 май 2012 г./"
+    },
+    {
+      "transmitter_station": "Петрич (Ново Кономлади)",
+      "band": "СВ",
+      "frequency": "747",
+      "frequency_unit": "kHz",
+      "power": "плюс емисиите на Р. България за Балканите - 500 /спрян на 15 февруари 2012 г./"
+    },
+    {
+      "transmitter_station": "Кресна ( Горна Брезница )",
+      "band": "СВ",
+      "frequency": "963",
+      "frequency_unit": "kHz",
+      "power": "40 /спрян на 6 април 2010 г./"
+    },
+    {
+      "transmitter_station": "Плевен ( Згалево )",
+      "band": "СВ",
+      "frequency": "594",
+      "frequency_unit": "kHz",
+      "power": "250 /спрян на 6 април 2010 г./"
+    },
+    {
+      "transmitter_station": "Варна ( Боровец )",
+      "band": "СВ",
+      "frequency": "1143",
+      "frequency_unit": "kHz",
+      "power": "40 /спрян на 6 април 2010 г./"
+    },
+    {
+      "transmitter_station": "Стара Загора ( Могила )",
+      "band": "СВ",
+      "frequency": "1161",
+      "frequency_unit": "kHz",
+      "power": "500 /спрян на 6 април 2010 г./"
+    },
+    {
+      "transmitter_station": "Суворово ( Левски )",
+      "band": "СВ",
+      "frequency": "1485",
+      "frequency_unit": "kHz",
+      "power": "5 /спрян на 6 април 2010 г./"
+    },
+    {
+      "transmitter_station": "Добрич",
+      "band": "СВ",
+      "frequency": "1584",
+      "frequency_unit": "kHz",
+      "power": "10 /спрян на 6 април 2010 г./"
+    },
+    {
+      "transmitter_station": "София ( Драгоман )",
+      "band": "СВ",
+      "frequency": "963",
+      "frequency_unit": "kHz",
+      "power": "40 /спрян на 1 януари 2013 г./"
+    },
+    {
+      "transmitter_station": "Малко Търново",
+      "band": "СВ",
+      "frequency": "963",
+      "frequency_unit": "kHz",
+      "power": "5 /спрян на 29 февруари 2012 г./"
+    }
+  ],
+  "meta": {
+    "title": "Честоти и предаватели на програма „Хоризонт“ на БНР - Free Download",
+    "description": "Предавателните станции на програма „Хоризонт“ на Българското национално радио с честоти на УКВ (MHz) и средни вълни (kHz) и мощност. Contains 75 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Честоти и предаватели на програма „Хоризонт“ на БНР | ListBase",
+    "seo_description": "Download Честоти и предаватели на програма „Хоризонт“ на БНР — 75 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 75 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B8%D0%B7%D0%BE%D0%BD%D1%82_%28%D0%91%D0%9D%D0%A0_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%B0%29"
+    ]
+  }
+}
