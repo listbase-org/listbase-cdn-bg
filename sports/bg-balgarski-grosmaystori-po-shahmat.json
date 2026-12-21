@@ -1,0 +1,637 @@
+{
+  "id": "bg-balgarski-grosmaystori-po-shahmat",
+  "name": "Български гросмайстори по шахмат",
+  "title": "Български гросмайстори по шахмат",
+  "description": "Списък на българските гросмайстори по шахмат — мъже и жени, включително гросмайсторите по кореспондентен шахмат, с години на раждане и придобиване на титлата.",
+  "category": "sports",
+  "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B3%D1%80%D0%BE%D1%81%D0%BC%D0%B0%D0%B9%D1%81%D1%82%D0%BE%D1%80%D0%B8",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B3%D1%80%D0%BE%D1%81%D0%BC%D0%B0%D0%B9%D1%81%D1%82%D0%BE%D1%80%D0%B8",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "born",
+      "label": "Born",
+      "type": "number"
+    },
+    {
+      "key": "died",
+      "label": "Died",
+      "type": "number"
+    },
+    {
+      "key": "grandmaster_since",
+      "label": "Grandmaster Since",
+      "type": "number"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    },
+    {
+      "key": "gender",
+      "label": "Gender",
+      "type": "string"
+    },
+    {
+      "key": "chess_type",
+      "label": "Chess Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Петър Г. Арнаудов",
+      "born": "1986",
+      "died": "",
+      "grandmaster_since": "2013",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Илия Балинов",
+      "born": "1966",
+      "died": "",
+      "grandmaster_since": "1999",
+      "note": "състезава се за Австрия",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Милко Бобоцов",
+      "born": "1931",
+      "died": "2000",
+      "grandmaster_since": "1961",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Деян Божков",
+      "born": "1977",
+      "died": "",
+      "grandmaster_since": "2008",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Милен Василев",
+      "born": "1978",
+      "died": "",
+      "grandmaster_since": "2008",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Петър Великов",
+      "born": "1951",
+      "died": "",
+      "grandmaster_since": "1982",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Петър Генов",
+      "born": "1970",
+      "died": "",
+      "grandmaster_since": "2002",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Кирил Георгиев",
+      "born": "1965",
+      "died": "",
+      "grandmaster_since": "1984",
+      "note": "през периода 2002–2005 се състезава за Република Македония",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Крум Георгиев",
+      "born": "1958",
+      "died": "2024",
+      "grandmaster_since": "1988",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Владимир Георгиев",
+      "born": "1975",
+      "died": "",
+      "grandmaster_since": "2000",
+      "note": "състезава се за Република Македония",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Григор Григоров",
+      "born": "1987",
+      "died": "",
+      "grandmaster_since": "2011",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Александър Делчев",
+      "born": "1971",
+      "died": "",
+      "grandmaster_since": "1997",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Владимир Димитров",
+      "born": "1968",
+      "died": "",
+      "grandmaster_since": "1993",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Радослав Димитров",
+      "born": "1993",
+      "died": "",
+      "grandmaster_since": "2018",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Димитър Дончев",
+      "born": "1958",
+      "died": "",
+      "grandmaster_since": "1990",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Петър Дренчев",
+      "born": "1977",
+      "died": "",
+      "grandmaster_since": "2011",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Ивайло Енчев",
+      "born": "1989",
+      "died": "",
+      "grandmaster_since": "2018",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Евгени Ерменков",
+      "born": "1949",
+      "died": "",
+      "grandmaster_since": "1977",
+      "note": "състезава се за Палестина",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Венцислав Инкьов",
+      "born": "1956",
+      "died": "",
+      "grandmaster_since": "1982",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Валентин Йотов",
+      "born": "1988",
+      "died": "",
+      "grandmaster_since": "2008",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Нино Киров",
+      "born": "1945",
+      "died": "2008",
+      "grandmaster_since": "1975",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Атанас Колев",
+      "born": "1967",
+      "died": "",
+      "grandmaster_since": "1993",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Валентин Луков",
+      "born": "1955",
+      "died": "",
+      "grandmaster_since": "1988",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Момчил Николов",
+      "born": "1985",
+      "died": "",
+      "grandmaster_since": "2010",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Николай Нинов",
+      "born": "1969",
+      "died": "",
+      "grandmaster_since": "2012",
+      "note": "гросмайстор по кореспондентен шахмат",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Владимир Петков",
+      "born": "1971",
+      "died": "",
+      "grandmaster_since": "2007",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Момчил Петков",
+      "born": "2005",
+      "died": "",
+      "grandmaster_since": "2022",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Мариан Петров",
+      "born": "1975",
+      "died": "",
+      "grandmaster_since": "2010",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Мартин Петров",
+      "born": "2000",
+      "died": "",
+      "grandmaster_since": "2021",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Милко Попчев",
+      "born": "1964",
+      "died": "",
+      "grandmaster_since": "1999",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Никола Пъдевски",
+      "born": "1933",
+      "died": "2023",
+      "grandmaster_since": "1964",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Юлиян Радулски",
+      "born": "1972",
+      "died": "2013",
+      "grandmaster_since": "2004",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Иван Радулов",
+      "born": "1939",
+      "died": "",
+      "grandmaster_since": "1972",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Красимир Русев",
+      "born": "1983",
+      "died": "",
+      "grandmaster_since": "2008",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Любен Спасов",
+      "born": "1943",
+      "died": "2023",
+      "grandmaster_since": "1976",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Васил Спасов",
+      "born": "1971",
+      "died": "",
+      "grandmaster_since": "1990",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Никола Спиридонов",
+      "born": "1938",
+      "died": "2021",
+      "grandmaster_since": "1979",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Антоанета Стефанова",
+      "born": "1979",
+      "died": "",
+      "grandmaster_since": "2002",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Тодор Тодоров",
+      "born": "1974",
+      "died": "",
+      "grandmaster_since": "2006",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Веселин Топалов",
+      "born": "1975",
+      "died": "",
+      "grandmaster_since": "1992",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Георги Трингов",
+      "born": "1937",
+      "died": "2000",
+      "grandmaster_since": "1963",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Борис Чаталбашев",
+      "born": "1974",
+      "died": "",
+      "grandmaster_since": "1997",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Иван Чепаринов",
+      "born": "1986",
+      "died": "",
+      "grandmaster_since": "2004",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Евгени Янев",
+      "born": "1973",
+      "died": "",
+      "grandmaster_since": "2002",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Венка Асенова",
+      "born": "1930",
+      "died": "1986",
+      "grandmaster_since": "1986",
+      "note": "почетна степен",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Силвия Алексиева-Кола",
+      "born": "1974",
+      "died": "",
+      "grandmaster_since": "1998",
+      "note": "състезава се за Франция , международен майстор",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Мария Велчева",
+      "born": "1976",
+      "died": "",
+      "grandmaster_since": "1999",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Ива Виденова",
+      "born": "1987",
+      "died": "",
+      "grandmaster_since": "2011",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Маргарита Войска",
+      "born": "1963",
+      "died": "",
+      "grandmaster_since": "1985",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Емилия Джингарова",
+      "born": "1978",
+      "died": "",
+      "grandmaster_since": "2003",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Антония Иванова",
+      "born": "1930",
+      "died": "2004",
+      "grandmaster_since": "1983",
+      "note": "почетна степен",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Татяна Лемачко",
+      "born": "1948",
+      "died": "2020",
+      "grandmaster_since": "1977",
+      "note": "състезавала се за Русия, впоследствие за Швейцария",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Адриана Николова",
+      "born": "1988",
+      "died": "",
+      "grandmaster_since": "2011",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Антоанета Стефанова",
+      "born": "1979",
+      "died": "",
+      "grandmaster_since": "1994",
+      "note": "гросмайстор за мъже",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Вера Пейчева-Юргенс",
+      "born": "1969",
+      "died": "",
+      "grandmaster_since": "1993",
+      "note": "състезава се за Германия",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Нургюл Салимова",
+      "born": "2003",
+      "died": "",
+      "grandmaster_since": "2019",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "класически шахмат"
+    },
+    {
+      "name": "Младен Гуджев",
+      "born": "?",
+      "died": "",
+      "grandmaster_since": "1991",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Николай Нинов",
+      "born": "1969",
+      "died": "",
+      "grandmaster_since": "2000",
+      "note": "гросмайстор по класически шахмат",
+      "gender": "мъже",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Георги Попов",
+      "born": "?",
+      "died": "",
+      "grandmaster_since": "1976",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Валентин Йотов",
+      "born": "?",
+      "died": "",
+      "grandmaster_since": "2012",
+      "note": "",
+      "gender": "мъже",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Маргарита Бочева",
+      "born": "1963",
+      "died": "",
+      "grandmaster_since": "2008",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Светла Йорданова",
+      "born": "?",
+      "died": "",
+      "grandmaster_since": "2011",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Сабина Карапчанска",
+      "born": "?",
+      "died": "",
+      "grandmaster_since": "2010",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "кореспондентен шахмат"
+    },
+    {
+      "name": "Кремена Росенова",
+      "born": "?",
+      "died": "",
+      "grandmaster_since": "2014",
+      "note": "",
+      "gender": "жени",
+      "chess_type": "кореспондентен шахмат"
+    }
+  ],
+  "meta": {
+    "title": "Български гросмайстори по шахмат - Free Download",
+    "description": "Списък на българските гросмайстори по шахмат — мъже и жени, включително гросмайсторите по кореспондентен шахмат, с години на раждане и придобиване на титлата. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Български гросмайстори по шахмат | ListBase",
+    "seo_description": "Download Български гросмайстори по шахмат — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B3%D1%80%D0%BE%D1%81%D0%BC%D0%B0%D0%B9%D1%81%D1%82%D0%BE%D1%80%D0%B8"
+    ]
+  }
+}
