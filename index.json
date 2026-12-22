@@ -1,12 +1,12 @@
 {
   "lang": "bg",
-  "generated": "2026-12-21T02:29:32.510Z",
-  "total_datasets": 601,
-  "total_records": 202454,
+  "generated": "2026-12-22T02:26:18.892Z",
+  "total_datasets": 602,
+  "total_records": 202462,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -102,6 +102,30 @@
     }
   ],
   "datasets": [
+    {
+      "id": "bg-balgarski-porodi-kone",
+      "name": "Български породи коне",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "breed",
+        "description",
+        "wikipedia_url"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4650,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-porodi-kone_BG.csv",
+          "size": 2669
+        },
+        "xlsx": {
+          "name": "bg-balgarski-porodi-kone_BG.xlsx",
+          "size": 7427
+        }
+      }
+    },
     {
       "id": "bg-balgarski-porodi-ovtse",
       "name": "Български породи овце",
