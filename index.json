@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-22T02:26:18.892Z",
-  "total_datasets": 602,
-  "total_records": 202462,
+  "generated": "2026-12-22T02:26:21.926Z",
+  "total_datasets": 603,
+  "total_records": 202470,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3461,6 +3461,30 @@
         "xlsx": {
           "name": "bg-varna-banki_BG.xlsx",
           "size": 7125
+        }
+      }
+    },
+    {
+      "id": "bg-balgarski-kolbasi",
+      "name": "Български колбаси",
+      "category": "food",
+      "record_count": 8,
+      "columns": [
+        "name",
+        "description",
+        "wikipedia_url"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4655,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-kolbasi_BG.csv",
+          "size": 2569
+        },
+        "xlsx": {
+          "name": "bg-balgarski-kolbasi_BG.xlsx",
+          "size": 7718
         }
       }
     },
