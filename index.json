@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-22T02:26:21.926Z",
-  "total_datasets": 603,
-  "total_records": 202470,
+  "generated": "2026-12-23T02:22:19.444Z",
+  "total_datasets": 604,
+  "total_records": 202577,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -7575,6 +7575,35 @@
         "xlsx": {
           "name": "bg-partii-prodalzhitelnost-upravlenie_BG.xlsx",
           "size": 7363
+        }
+      }
+    },
+    {
+      "id": "bg-pravitelstva-na-bulgaria",
+      "name": "Правителства на България",
+      "category": "politics",
+      "record_count": 107,
+      "columns": [
+        "nomer",
+        "pravitelstvo",
+        "ministar_predsedatel",
+        "nachalo",
+        "kray",
+        "dni",
+        "partiya_koalitsiya",
+        "period"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Списък_на_правителствата_на_България",
+      "updated": "2026-12",
+      "size": 45806,
+      "files": {
+        "csv": {
+          "name": "bg-pravitelstva-na-bulgaria_BG.csv",
+          "size": 24694
+        },
+        "xlsx": {
+          "name": "bg-pravitelstva-na-bulgaria_BG.xlsx",
+          "size": 13920
         }
       }
     },

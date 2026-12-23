@@ -1,0 +1,1136 @@
+{
+  "id": "bg-pravitelstva-na-bulgaria",
+  "name": "Правителства на България",
+  "title": "Правителства на България",
+  "description": "Списък на правителствата на България от 1879 г. до днес с министър-председател, начало и край на мандата, продължителност в дни и управляваща партия или коалиция.",
+  "category": "politics",
+  "source": "https://bg.wikipedia.org/wiki/Списък_на_правителствата_на_България",
+  "source_url": "https://bg.wikipedia.org/wiki/Списък_на_правителствата_на_България",
+  "updated": "2026-12",
+  "record_count": 107,
+  "columns": [
+    {
+      "key": "nomer",
+      "label": "Nomer",
+      "type": "number"
+    },
+    {
+      "key": "pravitelstvo",
+      "label": "Pravitelstvo",
+      "type": "string"
+    },
+    {
+      "key": "ministar_predsedatel",
+      "label": "Ministar Predsedatel",
+      "type": "string"
+    },
+    {
+      "key": "nachalo",
+      "label": "Nachalo",
+      "type": "string"
+    },
+    {
+      "key": "kray",
+      "label": "Kray",
+      "type": "string"
+    },
+    {
+      "key": "dni",
+      "label": "Dni",
+      "type": "number"
+    },
+    {
+      "key": "partiya_koalitsiya",
+      "label": "Partiya Koalitsiya",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nomer": "1",
+      "pravitelstvo": "Бурмов",
+      "ministar_predsedatel": "Тодор Бурмов (1834 – 1906)",
+      "nachalo": "5 юли 1879 (датите по ст. стил)",
+      "kray": "24 ноември 1879",
+      "dni": "142",
+      "partiya_koalitsiya": "Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "2",
+      "pravitelstvo": "Климент 1",
+      "ministar_predsedatel": "Климент Търновски (1840 – 1901)",
+      "nachalo": "24 ноември 1879",
+      "kray": "26 март 1880",
+      "dni": "123",
+      "partiya_koalitsiya": "Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "3",
+      "pravitelstvo": "Д. Цанков 1",
+      "ministar_predsedatel": "Драган Цанков (1828 – 1911)",
+      "nachalo": "26 март 1880",
+      "kray": "28 ноември 1880",
+      "dni": "247",
+      "partiya_koalitsiya": "Либерална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "4",
+      "pravitelstvo": "Каравелов 1",
+      "ministar_predsedatel": "Петко Каравелов (1843 – 1903)",
+      "nachalo": "28 ноември 1880",
+      "kray": "27 април 1881",
+      "dni": "150",
+      "partiya_koalitsiya": "Либерална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "5",
+      "pravitelstvo": "Ернрот",
+      "ministar_predsedatel": "Казимир Ернрот (1833 – 1913)",
+      "nachalo": "27 април 1881",
+      "kray": "1 юли 1881",
+      "dni": "65",
+      "partiya_koalitsiya": "Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "6",
+      "pravitelstvo": "правителство",
+      "ministar_predsedatel": "Това правителство няма министър-председател. То е под прякото ръководство на княз Александър I (1857 – 1893).",
+      "nachalo": "1 юли 1881",
+      "kray": "23 юни 1882",
+      "dni": "357",
+      "partiya_koalitsiya": "Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "7",
+      "pravitelstvo": "Соболев",
+      "ministar_predsedatel": "Леонид Соболев (1844 – 1913)",
+      "nachalo": "23 юни 1882",
+      "kray": "7 септември 1883",
+      "dni": "441",
+      "partiya_koalitsiya": "Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "8",
+      "pravitelstvo": "Д. Цанков 2",
+      "ministar_predsedatel": "Драган Цанков (1828 – 1911)",
+      "nachalo": "7 септември 1883",
+      "kray": "31 декември 1883",
+      "dni": "115",
+      "partiya_koalitsiya": "Либерална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "9",
+      "pravitelstvo": "Д. Цанков 3",
+      "ministar_predsedatel": "Драган Цанков (1828 – 1911)",
+      "nachalo": "1 януари 1884",
+      "kray": "29 юни 1884",
+      "dni": "180",
+      "partiya_koalitsiya": "Либерална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "10",
+      "pravitelstvo": "Каравелов 2",
+      "ministar_predsedatel": "Петко Каравелов (1843 – 1903)",
+      "nachalo": "29 юни 1884",
+      "kray": "9 август 1886",
+      "dni": "771",
+      "partiya_koalitsiya": "Либерална партия (каравелисти)",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "11",
+      "pravitelstvo": "Климент 2",
+      "ministar_predsedatel": "Климент Търновски (1840 – 1901)",
+      "nachalo": "9 август 1886",
+      "kray": "12 август 1886",
+      "dni": "3",
+      "partiya_koalitsiya": "Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "12",
+      "pravitelstvo": "Каравелов 3",
+      "ministar_predsedatel": "Петко Каравелов (1843 – 1903)",
+      "nachalo": "12 август 1886",
+      "kray": "16 август 1886",
+      "dni": "4",
+      "partiya_koalitsiya": "Либерална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "13",
+      "pravitelstvo": "Радославов 1",
+      "ministar_predsedatel": "Васил Радославов (1854 – 1929)",
+      "nachalo": "16 август 1886",
+      "kray": "28 юни 1887",
+      "dni": "316",
+      "partiya_koalitsiya": "Консервативна партия, Либерална партия (радослависти)",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "14",
+      "pravitelstvo": "Стоилов 1",
+      "ministar_predsedatel": "Константин Стоилов (1853 – 1901)",
+      "nachalo": "28 юни 1887",
+      "kray": "20 август 1887",
+      "dni": "53",
+      "partiya_koalitsiya": "Либерална партия (стамболовисти), Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "15",
+      "pravitelstvo": "Стамболов",
+      "ministar_predsedatel": "Стефан Стамболов (1854 – 1894)",
+      "nachalo": "20 август 1887",
+      "kray": "19 май 1894",
+      "dni": "2464",
+      "partiya_koalitsiya": "Либерална партия (радослависти), Народнолиберална партия, Консервативна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "16",
+      "pravitelstvo": "Стоилов 2",
+      "ministar_predsedatel": "Константин Стоилов (1853 – 1901)",
+      "nachalo": "19 май 1894",
+      "kray": "9 декември 1894",
+      "dni": "204",
+      "partiya_koalitsiya": "Народна партия, Либерална партия (радослависти)",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "17",
+      "pravitelstvo": "Стоилов 3",
+      "ministar_predsedatel": "Константин Стоилов (1853 – 1901)",
+      "nachalo": "9 декември 1894",
+      "kray": "18 януари 1899",
+      "dni": "1501",
+      "partiya_koalitsiya": "Народна партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "18",
+      "pravitelstvo": "Греков",
+      "ministar_predsedatel": "Димитър Греков (1847 – 1901)",
+      "nachalo": "18 януари 1899",
+      "kray": "1 октомври 1899",
+      "dni": "256",
+      "partiya_koalitsiya": "Народна партия, Либерална партия (радослависти)",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "19",
+      "pravitelstvo": "Иванчов 1",
+      "ministar_predsedatel": "Тодор Иванчов (1858 – 1905)",
+      "nachalo": "1 октомври 1899",
+      "kray": "27 ноември 1900",
+      "dni": "422",
+      "partiya_koalitsiya": "Либерална партия (радослависти)",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "20",
+      "pravitelstvo": "Иванчов 2",
+      "ministar_predsedatel": "Тодор Иванчов (1858 – 1905)",
+      "nachalo": "27 ноември 1900",
+      "kray": "12 януари 1901",
+      "dni": "46",
+      "partiya_koalitsiya": "Либерална партия (радослависти)",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "21",
+      "pravitelstvo": "Петров 1",
+      "ministar_predsedatel": "Рачо Петров (1861 – 1942)",
+      "nachalo": "12 януари 1901",
+      "kray": "20 февруари 1901",
+      "dni": "39",
+      "partiya_koalitsiya": "независими",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "22",
+      "pravitelstvo": "Каравелов 4",
+      "ministar_predsedatel": "Петко Каравелов (1843 – 1903)",
+      "nachalo": "20 февруари 1901",
+      "kray": "21 декември 1901",
+      "dni": "304",
+      "partiya_koalitsiya": "Демократическа партия, Прогресивнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "23",
+      "pravitelstvo": "Данев 1",
+      "ministar_predsedatel": "Стоян Данев (1858 – 1949)",
+      "nachalo": "21 декември 1901",
+      "kray": "2 ноември 1902",
+      "dni": "316",
+      "partiya_koalitsiya": "Прогресивнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "24",
+      "pravitelstvo": "Данев 2",
+      "ministar_predsedatel": "Стоян Данев (1858 – 1949)",
+      "nachalo": "2 ноември 1902",
+      "kray": "18 март 1903",
+      "dni": "136",
+      "partiya_koalitsiya": "Прогресивнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "25",
+      "pravitelstvo": "Данев 3",
+      "ministar_predsedatel": "Стоян Данев (1858 – 1949)",
+      "nachalo": "18 март 1903",
+      "kray": "6 май 1903",
+      "dni": "49",
+      "partiya_koalitsiya": "Прогресивнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "26",
+      "pravitelstvo": "Петров 2",
+      "ministar_predsedatel": "Рачо Петров (1861 – 1942)",
+      "nachalo": "6 май 1903",
+      "kray": "23 октомври 1906",
+      "dni": "1266",
+      "partiya_koalitsiya": "Народнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "27",
+      "pravitelstvo": "Д. Петков",
+      "ministar_predsedatel": "Димитър Петков (1858 – 1907)",
+      "nachalo": "23 октомври 1906",
+      "kray": "27 февруари 1907",
+      "dni": "127",
+      "partiya_koalitsiya": "Народнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "28",
+      "pravitelstvo": "Станчов",
+      "ministar_predsedatel": "Димитър Станчов (1863 – 1940)",
+      "nachalo": "27 февруари 1907",
+      "kray": "3 март 1907",
+      "dni": "4",
+      "partiya_koalitsiya": "Народнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "29",
+      "pravitelstvo": "Гудев",
+      "ministar_predsedatel": "Петър Гудев (1863 – 1932)",
+      "nachalo": "3 март 1907",
+      "kray": "16 януари 1908",
+      "dni": "319",
+      "partiya_koalitsiya": "Народнолиберална партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "30",
+      "pravitelstvo": "Малинов 1",
+      "ministar_predsedatel": "Александър Малинов (1867 – 1938)",
+      "nachalo": "16 януари 1908",
+      "kray": "5 септември 1910",
+      "dni": "963",
+      "partiya_koalitsiya": "Демократическа партия",
+      "period": "Княжество България (1878 г. – 1908 г.)"
+    },
+    {
+      "nomer": "31",
+      "pravitelstvo": "Малинов 2",
+      "ministar_predsedatel": "Александър Малинов (1867 – 1938)",
+      "nachalo": "5 септември 1910",
+      "kray": "16 март 1911",
+      "dni": "192",
+      "partiya_koalitsiya": "Демократическа партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "32",
+      "pravitelstvo": "Гешов",
+      "ministar_predsedatel": "Иван Гешов (1849 – 1924)",
+      "nachalo": "16 март 1911",
+      "kray": "1 юни 1913",
+      "dni": "808",
+      "partiya_koalitsiya": "Народна партия, Прогресивнолиберална партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "33",
+      "pravitelstvo": "Данев 4",
+      "ministar_predsedatel": "Стоян Данев (1858 – 1949)",
+      "nachalo": "1 юни 1913",
+      "kray": "4 юли 1913",
+      "dni": "33",
+      "partiya_koalitsiya": "Народна партия, Прогресивнолиберална партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "34",
+      "pravitelstvo": "Радославов 2",
+      "ministar_predsedatel": "Васил Радославов (1854 – 1929)",
+      "nachalo": "4 юли 1913",
+      "kray": "23 декември 1914",
+      "dni": "537",
+      "partiya_koalitsiya": "Либерална партия (радослависти)",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "35",
+      "pravitelstvo": "Радославов 3",
+      "ministar_predsedatel": "Васил Радославов (1854 – 1929)",
+      "nachalo": "23 декември 1914 (край на датите по ст. стил)",
+      "kray": "21 юни 1918 (датите по н. стил)",
+      "dni": "1263",
+      "partiya_koalitsiya": "Либерална партия (радослависти), Народнолиберална партия, Младолиберална партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "36",
+      "pravitelstvo": "Малинов 3",
+      "ministar_predsedatel": "Александър Малинов (1867 – 1938)",
+      "nachalo": "21 юни 1918",
+      "kray": "17 октомври 1918",
+      "dni": "118",
+      "partiya_koalitsiya": "Демократическа партия, Радикалдемократическа партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "37",
+      "pravitelstvo": "Малинов 4",
+      "ministar_predsedatel": "Александър Малинов (1867 – 1938)",
+      "nachalo": "17 октомври 1918",
+      "kray": "28 ноември 1918",
+      "dni": "42",
+      "partiya_koalitsiya": "Демократическа партия, Народна партия, Прогресивнолиберална партия, БЗНС, Радикалдемократическа партия, БРСДП (ш.с.)",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "38",
+      "pravitelstvo": "Теодоров 1",
+      "ministar_predsedatel": "Теодор Теодоров (1859 – 1924)",
+      "nachalo": "28 ноември 1918",
+      "kray": "7 май 1919",
+      "dni": "160",
+      "partiya_koalitsiya": "Народна партия, Радикалдемократическа партия, БЗНС, БРСДП (ш.с.), Прогресивнолиберална партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "39",
+      "pravitelstvo": "Теодоров 2",
+      "ministar_predsedatel": "Теодор Теодоров (1859 – 1924)",
+      "nachalo": "8 май 1919",
+      "kray": "6 октомври 1919",
+      "dni": "151",
+      "partiya_koalitsiya": "Народна партия, Радикалдемократическа партия, БЗНС, БРСДП (ш.с.), Прогресивнолиберална партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "40",
+      "pravitelstvo": "Стамболийски 1",
+      "ministar_predsedatel": "Александър Стамболийски (1879 – 1923)",
+      "nachalo": "6 октомври 1919",
+      "kray": "9 февруари 1923",
+      "dni": "1222",
+      "partiya_koalitsiya": "БЗНС, Народна партия, Прогресивнолиберална партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "41",
+      "pravitelstvo": "Стамболийски 2",
+      "ministar_predsedatel": "Александър Стамболийски (1879 – 1923)",
+      "nachalo": "9 февруари 1923",
+      "kray": "9 юни 1923",
+      "dni": "120",
+      "partiya_koalitsiya": "БЗНС",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "42",
+      "pravitelstvo": "Ал. Цанков 1",
+      "ministar_predsedatel": "Александър Цанков (1879 – 1959)",
+      "nachalo": "9 юни 1923",
+      "kray": "22 септември 1923",
+      "dni": "105",
+      "partiya_koalitsiya": "Демократически сговор, БРСДП (ш.с.)",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "43",
+      "pravitelstvo": "Ал. Цанков 2",
+      "ministar_predsedatel": "Александър Цанков (1879 – 1959)",
+      "nachalo": "22 септември 1923",
+      "kray": "4 януари 1926",
+      "dni": "835",
+      "partiya_koalitsiya": "Демократически сговор, БРСДП (ш.с.)",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "44",
+      "pravitelstvo": "Ляпчев 1",
+      "ministar_predsedatel": "Андрей Ляпчев (1866 – 1933)",
+      "nachalo": "4 януари 1926",
+      "kray": "12 септември 1928",
+      "dni": "982",
+      "partiya_koalitsiya": "Демократически сговор",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "45",
+      "pravitelstvo": "Ляпчев 2",
+      "ministar_predsedatel": "Андрей Ляпчев (1866 – 1933)",
+      "nachalo": "12 септември 1928",
+      "kray": "15 май 1930",
+      "dni": "610",
+      "partiya_koalitsiya": "Демократически сговор",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "46",
+      "pravitelstvo": "Ляпчев 3",
+      "ministar_predsedatel": "Андрей Ляпчев (1866 – 1933)",
+      "nachalo": "15 май 1930",
+      "kray": "29 юни 1931",
+      "dni": "410",
+      "partiya_koalitsiya": "Демократически сговор",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "47",
+      "pravitelstvo": "Малинов 5",
+      "ministar_predsedatel": "Александър Малинов (1867 – 1938)",
+      "nachalo": "29 юни 1931",
+      "kray": "12 октомври 1931",
+      "dni": "105",
+      "partiya_koalitsiya": "Народен блок",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "48",
+      "pravitelstvo": "Мушанов 1",
+      "ministar_predsedatel": "Никола Мушанов (1872 – 1951)",
+      "nachalo": "12 октомври 1931",
+      "kray": "7 септември 1932",
+      "dni": "331",
+      "partiya_koalitsiya": "Народен блок",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "49",
+      "pravitelstvo": "Мушанов 2",
+      "ministar_predsedatel": "Никола Мушанов (1872 – 1951)",
+      "nachalo": "7 септември 1932",
+      "kray": "31 декември 1932",
+      "dni": "115",
+      "partiya_koalitsiya": "Народен блок",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "50",
+      "pravitelstvo": "Мушанов 3",
+      "ministar_predsedatel": "Никола Мушанов (1872 – 1951)",
+      "nachalo": "31 декември 1932",
+      "kray": "19 май 1934",
+      "dni": "504",
+      "partiya_koalitsiya": "Народен блок",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "51",
+      "pravitelstvo": "Георгиев 1",
+      "ministar_predsedatel": "Кимон Георгиев (1882 – 1969)",
+      "nachalo": "19 май 1934",
+      "kray": "22 януари 1935",
+      "dni": "248",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "52",
+      "pravitelstvo": "Златев",
+      "ministar_predsedatel": "Пенчо Златев (1881 – 1948)",
+      "nachalo": "22 януари 1935",
+      "kray": "21 април 1935",
+      "dni": "89",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "53",
+      "pravitelstvo": "Тошев",
+      "ministar_predsedatel": "Андрей Тошев (1867 – 1944)",
+      "nachalo": "21 април 1935",
+      "kray": "23 ноември 1935",
+      "dni": "216",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "54",
+      "pravitelstvo": "Кьосеиванов 1",
+      "ministar_predsedatel": "Георги Кьосеиванов (1884 – 1960)",
+      "nachalo": "23 ноември 1935",
+      "kray": "4 юли 1936",
+      "dni": "224",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "55",
+      "pravitelstvo": "Кьосеиванов 2",
+      "ministar_predsedatel": "Георги Кьосеиванов (1884 – 1960)",
+      "nachalo": "4 юли 1936",
+      "kray": "14 ноември 1938",
+      "dni": "863",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "56",
+      "pravitelstvo": "Кьосеиванов 3",
+      "ministar_predsedatel": "Георги Кьосеиванов (1884 – 1960)",
+      "nachalo": "14 ноември 1938",
+      "kray": "23 октомври 1939",
+      "dni": "343",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "57",
+      "pravitelstvo": "Кьосеиванов 4",
+      "ministar_predsedatel": "Георги Кьосеиванов (1884 – 1960)",
+      "nachalo": "23 октомври 1939",
+      "kray": "15 февруари 1940",
+      "dni": "115",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "58",
+      "pravitelstvo": "Филов 1",
+      "ministar_predsedatel": "Богдан Филов (1883 – 1945)",
+      "nachalo": "15 февруари 1940",
+      "kray": "11 април 1942",
+      "dni": "786",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "59",
+      "pravitelstvo": "Филов 2",
+      "ministar_predsedatel": "Богдан Филов (1883 – 1945)",
+      "nachalo": "11 април 1942",
+      "kray": "14 септември 1943",
+      "dni": "521",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "60",
+      "pravitelstvo": "Божилов",
+      "ministar_predsedatel": "Добри Божилов (1884 – 1945)",
+      "nachalo": "14 септември 1943",
+      "kray": "1 юни 1944",
+      "dni": "261",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "61",
+      "pravitelstvo": "Багрянов",
+      "ministar_predsedatel": "Иван Багрянов (1891 – 1945)",
+      "nachalo": "1 юни 1944",
+      "kray": "2 септември 1944",
+      "dni": "93",
+      "partiya_koalitsiya": "независими",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "62",
+      "pravitelstvo": "Муравиев",
+      "ministar_predsedatel": "Константин Муравиев (1893 – 1965)",
+      "nachalo": "2 септември 1944",
+      "kray": "9 септември 1944",
+      "dni": "7",
+      "partiya_koalitsiya": "БЗНС Врабча 1, Демократическа партия",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "63",
+      "pravitelstvo": "Георгиев 2",
+      "ministar_predsedatel": "Кимон Георгиев (1882 – 1969)",
+      "nachalo": "9 септември 1944",
+      "kray": "31 март 1946",
+      "dni": "568",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "64",
+      "pravitelstvo": "Георгиев 3",
+      "ministar_predsedatel": "Кимон Георгиев (1882 – 1969)",
+      "nachalo": "31 март 1946",
+      "kray": "22 ноември 1946",
+      "dni": "236",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Царство България (1908 г. – 1946 г.)"
+    },
+    {
+      "nomer": "65",
+      "pravitelstvo": "Г. Димитров 1",
+      "ministar_predsedatel": "Георги Димитров (1882 – 1949)",
+      "nachalo": "22 ноември 1946",
+      "kray": "11 декември 1947",
+      "dni": "384",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "66",
+      "pravitelstvo": "Г. Димитров 2",
+      "ministar_predsedatel": "Георги Димитров (1882 – 1949)",
+      "nachalo": "11 декември 1947",
+      "kray": "20 юли 1949",
+      "dni": "587",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "67",
+      "pravitelstvo": "Коларов 1",
+      "ministar_predsedatel": "Васил Коларов (1877 – 1950)",
+      "nachalo": "20 юли 1949",
+      "kray": "20 януари 1950",
+      "dni": "184",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "68",
+      "pravitelstvo": "Коларов 2",
+      "ministar_predsedatel": "Васил Коларов (1877 – 1950) Вълко Червенков (1900 – 1980)",
+      "nachalo": "20 януари 1950 (до 23 януари 1950 Коларов)",
+      "kray": "(от 3 февруари 1950 Червенков) 20 януари 1954",
+      "dni": "1461",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "69",
+      "pravitelstvo": "Червенков",
+      "ministar_predsedatel": "Вълко Червенков (1900 – 1980)",
+      "nachalo": "20 януари 1954",
+      "kray": "18 април 1956",
+      "dni": "819",
+      "partiya_koalitsiya": "ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "70",
+      "pravitelstvo": "Югов 1",
+      "ministar_predsedatel": "Антон Югов (1904 – 1991)",
+      "nachalo": "18 април 1956",
+      "kray": "15 януари 1958",
+      "dni": "637",
+      "partiya_koalitsiya": "БКП, БЗНС, ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "71",
+      "pravitelstvo": "Югов 2",
+      "ministar_predsedatel": "Антон Югов (1904 – 1991)",
+      "nachalo": "15 януари 1958",
+      "kray": "17 март 1962",
+      "dni": "1522",
+      "partiya_koalitsiya": "БКП, БЗНС, ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "72",
+      "pravitelstvo": "Югов 3",
+      "ministar_predsedatel": "Антон Югов (1904 – 1991)",
+      "nachalo": "17 март 1962",
+      "kray": "27 ноември 1962",
+      "dni": "255",
+      "partiya_koalitsiya": "БКП, БЗНС, ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "73",
+      "pravitelstvo": "Живков 1",
+      "ministar_predsedatel": "Тодор Живков (1911 – 1998)",
+      "nachalo": "27 ноември 1962",
+      "kray": "12 март 1966",
+      "dni": "1201",
+      "partiya_koalitsiya": "БКП, БЗНС, ОФ",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "74",
+      "pravitelstvo": "Живков 2",
+      "ministar_predsedatel": "Тодор Живков (1911 – 1998)",
+      "nachalo": "12 март 1966",
+      "kray": "9 юли 1971",
+      "dni": "1945",
+      "partiya_koalitsiya": "БКП, БЗНС",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "75",
+      "pravitelstvo": "Тодоров 1",
+      "ministar_predsedatel": "Станко Тодоров (1920 – 1996)",
+      "nachalo": "9 юли 1971",
+      "kray": "17 юни 1976",
+      "dni": "1805",
+      "partiya_koalitsiya": "БКП, БЗНС",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "76",
+      "pravitelstvo": "Тодоров 2",
+      "ministar_predsedatel": "Станко Тодоров (1920 – 1996)",
+      "nachalo": "17 юни 1976",
+      "kray": "18 юни 1981",
+      "dni": "1827",
+      "partiya_koalitsiya": "БКП, БЗНС",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "77",
+      "pravitelstvo": "Филипов",
+      "ministar_predsedatel": "Гриша Филипов (1919 – 1994)",
+      "nachalo": "18 юни 1981",
+      "kray": "19 юни 1986",
+      "dni": "1827",
+      "partiya_koalitsiya": "БКП, БЗНС",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "78",
+      "pravitelstvo": "Атанасов",
+      "ministar_predsedatel": "Георги Атанасов (1933 – 2022)",
+      "nachalo": "19 юни 1986",
+      "kray": "8 февруари 1990",
+      "dni": "1330",
+      "partiya_koalitsiya": "БКП, БЗНС",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "79",
+      "pravitelstvo": "Луканов 1",
+      "ministar_predsedatel": "Андрей Луканов (1938 – 1996)",
+      "nachalo": "8 февруари 1990",
+      "kray": "22 септември 1990",
+      "dni": "226",
+      "partiya_koalitsiya": "БСП",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "80",
+      "pravitelstvo": "Луканов 2",
+      "ministar_predsedatel": "Андрей Луканов (1938 – 1996)",
+      "nachalo": "22 септември 1990",
+      "kray": "20 декември 1990",
+      "dni": "89",
+      "partiya_koalitsiya": "БСП",
+      "period": "Народна република България (1946 г. – 1990 г.)"
+    },
+    {
+      "nomer": "81",
+      "pravitelstvo": "Попов",
+      "ministar_predsedatel": "Димитър Попов (1927 – 2015)",
+      "nachalo": "20 декември 1990",
+      "kray": "8 ноември 1991",
+      "dni": "323",
+      "partiya_koalitsiya": "БСП, СДС, БЗНС",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "82",
+      "pravitelstvo": "Ф. Димитров",
+      "ministar_predsedatel": "Филип Димитров (род. 1955)",
+      "nachalo": "8 ноември 1991",
+      "kray": "30 декември 1992",
+      "dni": "418",
+      "partiya_koalitsiya": "СДС, ДП, РДП",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "83",
+      "pravitelstvo": "Беров",
+      "ministar_predsedatel": "Любен Беров (1925 – 2006)",
+      "nachalo": "30 декември 1992",
+      "kray": "17 октомври 1994",
+      "dni": "656",
+      "partiya_koalitsiya": "АСП, СДС, ДПС, БСДП",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "84",
+      "pravitelstvo": "Инджова",
+      "ministar_predsedatel": "Ренета Инджова (род. 1953)",
+      "nachalo": "17 октомври 1994",
+      "kray": "25 януари 1995",
+      "dni": "100",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "85",
+      "pravitelstvo": "Виденов",
+      "ministar_predsedatel": "Жан Виденов (род. 1959)",
+      "nachalo": "25 януари 1995",
+      "kray": "12 февруари 1997",
+      "dni": "749",
+      "partiya_koalitsiya": "БСП",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "86",
+      "pravitelstvo": "Софиянски",
+      "ministar_predsedatel": "Стефан Софиянски (род. 1951)",
+      "nachalo": "12 февруари 1997",
+      "kray": "21 май 1997",
+      "dni": "98",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "87",
+      "pravitelstvo": "Костов",
+      "ministar_predsedatel": "Иван Костов (род. 1949)",
+      "nachalo": "21 май 1997",
+      "kray": "24 юли 2001",
+      "dni": "1525",
+      "partiya_koalitsiya": "ОДС",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "88",
+      "pravitelstvo": "Сакскобургготски",
+      "ministar_predsedatel": "Симеон Сакскобургготски (род. 1937)",
+      "nachalo": "24 юли 2001",
+      "kray": "17 август 2005",
+      "dni": "1485",
+      "partiya_koalitsiya": "НДСВ, ДПС",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "89",
+      "pravitelstvo": "Станишев",
+      "ministar_predsedatel": "Сергей Станишев (род. 1966)",
+      "nachalo": "17 август 2005",
+      "kray": "27 юли 2009",
+      "dni": "1440",
+      "partiya_koalitsiya": "БСП, НДСВ, ДПС",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "90",
+      "pravitelstvo": "Борисов 1",
+      "ministar_predsedatel": "Бойко Борисов (род. 1959)",
+      "nachalo": "27 юли 2009",
+      "kray": "13 март 2013",
+      "dni": "1325",
+      "partiya_koalitsiya": "ГЕРБ",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "91",
+      "pravitelstvo": "Райков",
+      "ministar_predsedatel": "Марин Райков (род. 1960)",
+      "nachalo": "13 март 2013",
+      "kray": "29 май 2013",
+      "dni": "77",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "92",
+      "pravitelstvo": "Орешарски",
+      "ministar_predsedatel": "Пламен Орешарски (род. 1960)",
+      "nachalo": "29 май 2013",
+      "kray": "6 август 2014",
+      "dni": "434",
+      "partiya_koalitsiya": "БСП, ДПС",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "93",
+      "pravitelstvo": "Близнашки",
+      "ministar_predsedatel": "Георги Близнашки (род. 1956)",
+      "nachalo": "6 август 2014",
+      "kray": "7 ноември 2014",
+      "dni": "93",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "94",
+      "pravitelstvo": "Борисов 2",
+      "ministar_predsedatel": "Бойко Борисов (род. 1959)",
+      "nachalo": "7 ноември 2014",
+      "kray": "27 януари 2017",
+      "dni": "812",
+      "partiya_koalitsiya": "ГЕРБ, Реформаторски блок, АБВ",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "95",
+      "pravitelstvo": "Герджиков",
+      "ministar_predsedatel": "Огнян Герджиков (род. 1946)",
+      "nachalo": "27 януари 2017",
+      "kray": "4 май 2017",
+      "dni": "97",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "96",
+      "pravitelstvo": "Борисов 3",
+      "ministar_predsedatel": "Бойко Борисов (род. 1959)",
+      "nachalo": "4 май 2017",
+      "kray": "12 май 2021",
+      "dni": "1469",
+      "partiya_koalitsiya": "ГЕРБ, Обединени патриоти",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "97",
+      "pravitelstvo": "Янев 1",
+      "ministar_predsedatel": "Стефан Янев (род. 1960)",
+      "nachalo": "12 май 2021",
+      "kray": "16 септември 2021",
+      "dni": "127",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "98",
+      "pravitelstvo": "Янев 2",
+      "ministar_predsedatel": "Стефан Янев (род. 1960)",
+      "nachalo": "16 септември 2021",
+      "kray": "13 декември 2021",
+      "dni": "88",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "99",
+      "pravitelstvo": "К. Петков",
+      "ministar_predsedatel": "Кирил Петков (род. 1980)",
+      "nachalo": "13 декември 2021",
+      "kray": "2 август 2022",
+      "dni": "232",
+      "partiya_koalitsiya": "ПП, БСП, ИТН, ДБ",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "100",
+      "pravitelstvo": "Донев 1",
+      "ministar_predsedatel": "Гълъб Донев (род. 1967)",
+      "nachalo": "2 август 2022",
+      "kray": "3 февруари 2023",
+      "dni": "185",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "101",
+      "pravitelstvo": "Донев 2",
+      "ministar_predsedatel": "Гълъб Донев (род. 1967)",
+      "nachalo": "3 февруари 2023",
+      "kray": "6 юни 2023",
+      "dni": "123",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "102",
+      "pravitelstvo": "Денков",
+      "ministar_predsedatel": "Николай Денков (род. 1962)",
+      "nachalo": "6 юни 2023",
+      "kray": "9 април 2024",
+      "dni": "308",
+      "partiya_koalitsiya": "ПП-ДБ, ГЕРБ",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "103",
+      "pravitelstvo": "Главчев 1",
+      "ministar_predsedatel": "Димитър Главчев (род. 1963)",
+      "nachalo": "9 април 2024",
+      "kray": "27 август 2024",
+      "dni": "140",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "104",
+      "pravitelstvo": "Главчев 2",
+      "ministar_predsedatel": "Димитър Главчев (род. 1963)",
+      "nachalo": "27 август 2024",
+      "kray": "16 януари 2025",
+      "dni": "142",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "105",
+      "pravitelstvo": "Желязков",
+      "ministar_predsedatel": "Росен Желязков (род. 1968)",
+      "nachalo": "16 януари 2025",
+      "kray": "19 февруари 2026",
+      "dni": "399",
+      "partiya_koalitsiya": "ГЕРБ, БСП, ИТН",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "106",
+      "pravitelstvo": "Гюров",
+      "ministar_predsedatel": "Андрей Гюров (род. 1975)",
+      "nachalo": "19 февруари 2026",
+      "kray": "8 май 2026",
+      "dni": "78",
+      "partiya_koalitsiya": "Служебно правителство",
+      "period": "Република България (от 1990 г.)"
+    },
+    {
+      "nomer": "107",
+      "pravitelstvo": "Радев",
+      "ministar_predsedatel": "Румен Радев (род. 1963)",
+      "nachalo": "8 май 2026",
+      "kray": "",
+      "dni": "230",
+      "partiya_koalitsiya": "Прогресивна България",
+      "period": "Република България (от 1990 г.)"
+    }
+  ],
+  "meta": {
+    "title": "Правителства на България - Free Download",
+    "description": "Списък на правителствата на България от 1879 г. до днес с министър-председател, начало и край на мандата, продължителност в дни и управляваща партия или коалиция. Contains 107 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Правителства на България | ListBase",
+    "seo_description": "Download Правителства на България — 107 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 107 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/Списък_на_правителствата_на_България"
+    ]
+  }
+}
