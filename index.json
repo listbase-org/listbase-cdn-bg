@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-23T02:22:29.622Z",
-  "total_datasets": 605,
-  "total_records": 202585,
+  "generated": "2026-12-23T02:22:39.397Z",
+  "total_datasets": 606,
+  "total_records": 202807,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -6383,6 +6383,30 @@
         "xlsx": {
           "name": "bg-kmetove-na-sofia_BG.xlsx",
           "size": 10118
+        }
+      }
+    },
+    {
+      "id": "bg-makedonski-blagotvoritelni-bratstva",
+      "name": "Македонски благотворителни братства в България",
+      "category": "history",
+      "record_count": 222,
+      "columns": [
+        "ime",
+        "myasto",
+        "godini"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Списък_на_македонските_благотворителни_братства_в_България",
+      "updated": "2026-12",
+      "size": 34982,
+      "files": {
+        "csv": {
+          "name": "bg-makedonski-blagotvoritelni-bratstva_BG.csv",
+          "size": 19610
+        },
+        "xlsx": {
+          "name": "bg-makedonski-blagotvoritelni-bratstva_BG.xlsx",
+          "size": 12839
         }
       }
     },
