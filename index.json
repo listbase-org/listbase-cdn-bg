@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-23T02:22:19.444Z",
-  "total_datasets": 604,
-  "total_records": 202577,
+  "generated": "2026-12-23T02:22:29.622Z",
+  "total_datasets": 605,
+  "total_records": 202585,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -7657,6 +7657,35 @@
         "xlsx": {
           "name": "bg-prezidenti_BG.xlsx",
           "size": 7732
+        }
+      }
+    },
+    {
+      "id": "bg-vitseprezidenti-na-bulgaria",
+      "name": "Вицепрезиденти на България",
+      "category": "politics",
+      "record_count": 8,
+      "columns": [
+        "nomer",
+        "ime",
+        "vstapil",
+        "napusnal",
+        "partiya",
+        "prezident",
+        "kabinet",
+        "belezhki"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/Списък_на_вицепрезидентите_на_България",
+      "updated": "2026-12",
+      "size": 5387,
+      "files": {
+        "csv": {
+          "name": "bg-vitseprezidenti-na-bulgaria_BG.csv",
+          "size": 1992
+        },
+        "xlsx": {
+          "name": "bg-vitseprezidenti-na-bulgaria_BG.xlsx",
+          "size": 7740
         }
       }
     },
