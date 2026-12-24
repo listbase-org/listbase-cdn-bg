@@ -1,0 +1,203 @@
+{
+  "id": "bg-prabalgarski-kalendar-zhivotinski-tsikal",
+  "name": "Прабългарски календар: 12-годишен животински цикъл",
+  "title": "Прабългарски календар: 12-годишен животински цикъл",
+  "description": "Имената на годините от 12-годишния животински цикъл на прабългарския календар (по Именника на българските ханове) и съответствията им в други тюркски езици.",
+  "category": "time",
+  "source": "https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "animal",
+      "label": "Animal",
+      "type": "string"
+    },
+    {
+      "key": "old_bulgarian_imenik",
+      "label": "Old Bulgarian Imenik",
+      "type": "string"
+    },
+    {
+      "key": "old_turkic_7_8c",
+      "label": "Old Turkic 7 8c",
+      "type": "string"
+    },
+    {
+      "key": "uyghur_13_17c",
+      "label": "Uyghur 13 17c",
+      "type": "string"
+    },
+    {
+      "key": "turkmen",
+      "label": "Turkmen",
+      "type": "string"
+    },
+    {
+      "key": "bashkir",
+      "label": "Bashkir",
+      "type": "string"
+    },
+    {
+      "key": "kazakh",
+      "label": "Kazakh",
+      "type": "string"
+    },
+    {
+      "key": "khakas",
+      "label": "Khakas",
+      "type": "string"
+    },
+    {
+      "key": "teleut",
+      "label": "Teleut",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "animal": "мишка",
+      "old_bulgarian_imenik": "сомор ; ( čomor )",
+      "old_turkic_7_8c": "",
+      "uyghur_13_17c": "küskü",
+      "turkmen": "сычқан",
+      "bashkir": "сысҡан",
+      "kazakh": "тышқан",
+      "khakas": "кÿске",
+      "teleut": "қойон ; „заек“"
+    },
+    {
+      "animal": "вол",
+      "old_bulgarian_imenik": "шегор, ; σιγορ",
+      "old_turkic_7_8c": "",
+      "uyghur_13_17c": "ud",
+      "turkmen": "сығыр",
+      "bashkir": "һыйыр ; „крава“",
+      "kazakh": "сиыр",
+      "khakas": "інек",
+      "teleut": "улу ; „дракон“"
+    },
+    {
+      "animal": "барс",
+      "old_bulgarian_imenik": "верени, ; берени",
+      "old_turkic_7_8c": "bars (перс.)",
+      "uyghur_13_17c": "bars (перс.)",
+      "turkmen": "барс, ; пәләң (перс.)",
+      "bashkir": "барыс",
+      "kazakh": "барыс",
+      "khakas": "тÿлгÿ ; „лисица“",
+      "teleut": "йылан ; „змия“"
+    },
+    {
+      "animal": "заек",
+      "old_bulgarian_imenik": "дв л ан ; ( davlan )",
+      "old_turkic_7_8c": "tabïšɣan",
+      "uyghur_13_17c": "tavïšɣan",
+      "turkmen": "таушқан",
+      "bashkir": "ҡуян",
+      "kazakh": "қоян",
+      "khakas": "хозан",
+      "teleut": "ат ; „кон“"
+    },
+    {
+      "animal": "дракон",
+      "old_bulgarian_imenik": "",
+      "old_turkic_7_8c": "lüi/lü (кит.)",
+      "uyghur_13_17c": "luu (кит.)",
+      "turkmen": "лу балық",
+      "bashkir": "луу",
+      "kazakh": "лув",
+      "khakas": "килескі ; „гущер“",
+      "teleut": "қой ; „овца“"
+    },
+    {
+      "animal": "змия",
+      "old_bulgarian_imenik": "диломъ ; ( čilom )",
+      "old_turkic_7_8c": "yïlan",
+      "uyghur_13_17c": "yïlan",
+      "turkmen": "йылан",
+      "bashkir": "илан",
+      "kazakh": "жылан",
+      "khakas": "чылан",
+      "teleut": "мечин ; „маймуна“"
+    },
+    {
+      "animal": "кон",
+      "old_bulgarian_imenik": "има ; (шегоръ)",
+      "old_turkic_7_8c": "",
+      "uyghur_13_17c": "yunt, ; yund",
+      "turkmen": "йылқы",
+      "bashkir": "илҡы",
+      "kazakh": "жылқы",
+      "khakas": "чылғы",
+      "teleut": "ит ; „куче“"
+    },
+    {
+      "animal": "овца",
+      "old_bulgarian_imenik": "теку",
+      "old_turkic_7_8c": "qony",
+      "uyghur_13_17c": "qoin",
+      "turkmen": "қой",
+      "bashkir": "ҡой",
+      "kazakh": "қой",
+      "khakas": "хой",
+      "teleut": "қақай ; „свиня“ (монг.)"
+    },
+    {
+      "animal": "маймуна",
+      "old_bulgarian_imenik": "",
+      "old_turkic_7_8c": "bičin",
+      "uyghur_13_17c": "bičin",
+      "turkmen": "биҗин",
+      "bashkir": "мишин",
+      "kazakh": "маймыл, ; мешін",
+      "khakas": "кіжі ; „човек“",
+      "teleut": "чычқан ; „мишка“"
+    },
+    {
+      "animal": "петел",
+      "old_bulgarian_imenik": "тох ( čux )",
+      "old_turkic_7_8c": "takïɣu",
+      "uyghur_13_17c": "takïɣu",
+      "turkmen": "тауқ",
+      "bashkir": "тауыҡ",
+      "kazakh": "тауық",
+      "khakas": "таңах",
+      "teleut": "тақаа ; „петел“ (монг.)"
+    },
+    {
+      "animal": "куче",
+      "old_bulgarian_imenik": "етхь",
+      "old_turkic_7_8c": "it",
+      "uyghur_13_17c": "it",
+      "turkmen": "ит",
+      "bashkir": "эт",
+      "kazakh": "ит",
+      "khakas": "турна ; „жерав“",
+      "teleut": "инек ; „крава“"
+    },
+    {
+      "animal": "свиня",
+      "old_bulgarian_imenik": "дохсъ ; ( čočka )",
+      "old_turkic_7_8c": "laɣzïn (?)",
+      "uyghur_13_17c": "toŋuz",
+      "turkmen": "тоңуз",
+      "bashkir": "доңгыз",
+      "kazakh": "қара кейік",
+      "khakas": "öскі ; „коза“",
+      "teleut": "пар ; „тигър“"
+    }
+  ],
+  "meta": {
+    "title": "Прабългарски календар: 12-годишен животински цикъл - Free Download",
+    "description": "Имената на годините от 12-годишния животински цикъл на прабългарския календар (по Именника на българските ханове) и съответствията им в други тюркски езици. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Прабългарски календар: 12-годишен животински цикъл | ListBase",
+    "seo_description": "Download Прабългарски календар: 12-годишен животински цикъл — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80"
+    ]
+  }
+}
