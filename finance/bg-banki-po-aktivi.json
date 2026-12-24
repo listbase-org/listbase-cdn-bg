@@ -1,0 +1,205 @@
+{
+  "id": "bg-banki-po-aktivi",
+  "name": "Банки в България по активи",
+  "title": "Банки в България по активи",
+  "description": "Банките и банковите клонове в България, подредени по активи, с SWIFT/BIC код и собственик (данни към септември 2025 г.).",
+  "category": "finance",
+  "source": "https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BA%D0%B8_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BA%D0%B8_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "bank",
+      "label": "Bank",
+      "type": "string"
+    },
+    {
+      "key": "swift_bic",
+      "label": "Swift Bic",
+      "type": "string"
+    },
+    {
+      "key": "assets",
+      "label": "Assets",
+      "type": "string"
+    },
+    {
+      "key": "owner",
+      "label": "Owner",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": "1",
+      "bank": "Обединена българска банка",
+      "swift_bic": "UBBSBGSF",
+      "assets": "41 846 422",
+      "owner": "Ка Бе Се"
+    },
+    {
+      "rank": "2",
+      "bank": "Банка ДСК",
+      "swift_bic": "STSABGSF",
+      "assets": "39 420 527",
+      "owner": "„ ОТП Банк “"
+    },
+    {
+      "rank": "3",
+      "bank": "Уникредит Булбанк",
+      "swift_bic": "UNCRBGSF",
+      "assets": "38 709 816",
+      "owner": "Уникредит"
+    },
+    {
+      "rank": "4",
+      "bank": "Юробанк България (Пощенска банка)",
+      "swift_bic": "BPBIBGSF",
+      "assets": "24 910 056",
+      "owner": "„ Юробанк Ергасиас “"
+    },
+    {
+      "rank": "5",
+      "bank": "Първа инвестиционна банка",
+      "swift_bic": "FINVBGSF",
+      "assets": "16 459 856",
+      "owner": "Цеко Минев (27,33 %) ; Ивайло Мутафчиев (27,33 %) ; Българска банка за развитие (18,35 %)"
+    },
+    {
+      "rank": "6",
+      "bank": "Централна кооперативна банка",
+      "swift_bic": "CECBBGSF",
+      "assets": "9 902 046",
+      "owner": "„ Химимпорт “ (61 %)"
+    },
+    {
+      "rank": "7",
+      "bank": "ПроКредит Банк (България)",
+      "swift_bic": "PRCBBGSF",
+      "assets": "4 997 020",
+      "owner": "„ ПроКредит Холдинг “"
+    },
+    {
+      "rank": "8",
+      "bank": "Алианц Банк България",
+      "swift_bic": "BUINBGSF",
+      "assets": "4 728 628",
+      "owner": "„ Алианц “ (66,6 %) ; Димитър Желев (33,3 %)"
+    },
+    {
+      "rank": "9",
+      "bank": "Ти Би Ай Банк",
+      "swift_bic": "TBIBBGSF",
+      "assets": "4 034 472",
+      "owner": "Едгарс Дупатс"
+    },
+    {
+      "rank": "10",
+      "bank": "Инвестбанк",
+      "swift_bic": "IORTBGSF",
+      "assets": "3 805 533",
+      "owner": "Петя Славова (94 %)"
+    },
+    {
+      "rank": "11",
+      "bank": "Интернешънъл Асет Банк",
+      "swift_bic": "IABGBGSF",
+      "assets": "3 431 020",
+      "owner": "Валентин Йорданов (33 %)"
+    },
+    {
+      "rank": "12",
+      "bank": "Българска банка за развитие",
+      "swift_bic": "NASBBGSF",
+      "assets": "3 216 223",
+      "owner": "Министерство на финансите"
+    },
+    {
+      "rank": "13",
+      "bank": "Българо-американска кредитна банка",
+      "swift_bic": "BGUSBGSF",
+      "assets": "2 791 950",
+      "owner": "Цветелина Бориславова (57 %) ; „Грамърси“ (36%)"
+    },
+    {
+      "rank": "14",
+      "bank": "Общинска банка",
+      "swift_bic": "SOMBBGSF",
+      "assets": "2 732 493",
+      "owner": "Томас Мартин Ян (97 %)"
+    },
+    {
+      "rank": "15",
+      "bank": "Търговска банка Д",
+      "swift_bic": "DEMIBGSF",
+      "assets": "2 307 662",
+      "owner": "Фуат Гювен"
+    },
+    {
+      "rank": "16",
+      "bank": "Ситибанк Европа – клон България",
+      "swift_bic": "CITIBGSF",
+      "assets": "2 155 161",
+      "owner": "„ Ситигруп “"
+    },
+    {
+      "rank": "17",
+      "bank": "ИНГ Банк – клон София",
+      "swift_bic": "INGBBGSF",
+      "assets": "1 684 694",
+      "owner": "„ ИНГ Банк “"
+    },
+    {
+      "rank": "18",
+      "bank": "БНП Париба – клон София",
+      "swift_bic": "BNPABGSX",
+      "assets": "782 183",
+      "owner": "„ БНП Париба “"
+    },
+    {
+      "rank": "19",
+      "bank": "Тексим Банк",
+      "swift_bic": "TEXIBGSF",
+      "assets": "808 363",
+      "owner": "Емил Борисов (17 %)"
+    },
+    {
+      "rank": "20",
+      "bank": "Те-Дже Зираат Банкасъ – клон София",
+      "swift_bic": "TCZBBGSF",
+      "assets": "579 931",
+      "owner": "„ Те-Дже Зираат Банкасъ “"
+    },
+    {
+      "rank": "21",
+      "bank": "Варенголд Банк – клон София",
+      "swift_bic": "VGAGBGSF",
+      "assets": "193 237",
+      "owner": "„ Варенголд Банк “"
+    },
+    {
+      "rank": "22",
+      "bank": "Бигбанк – клон България",
+      "swift_bic": "BIGKBGSF",
+      "assets": "75 115",
+      "owner": "„ Бигбанк “"
+    }
+  ],
+  "meta": {
+    "title": "Банки в България по активи - Free Download",
+    "description": "Банките и банковите клонове в България, подредени по активи, с SWIFT/BIC код и собственик (данни към септември 2025 г.). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Банки в България по активи | ListBase",
+    "seo_description": "Download Банки в България по активи — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D0%BA%D0%B8_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F"
+    ]
+  }
+}
