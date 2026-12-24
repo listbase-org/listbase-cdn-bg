@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-24T02:30:03.680Z",
-  "total_datasets": 608,
-  "total_records": 202841,
+  "generated": "2026-12-24T02:30:12.716Z",
+  "total_datasets": 609,
+  "total_records": 202880,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "economy",
@@ -694,6 +694,28 @@
         "xlsx": {
           "name": "bg-muzei-po-oblasti_BG.xlsx",
           "size": 12662
+        }
+      }
+    },
+    {
+      "id": "bg-narodni-obichai",
+      "name": "Български народни обичаи",
+      "category": "culture",
+      "record_count": 39,
+      "columns": [
+        "custom"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D0%BF%D1%80%D0%B0%D0%B7%D0%BD%D0%B8%D1%86%D0%B8_%D0%B8_%D0%BE%D0%B1%D0%B8%D1%87%D0%B0%D0%B8",
+      "updated": "2026-12",
+      "size": 4709,
+      "files": {
+        "csv": {
+          "name": "bg-narodni-obichai_BG.csv",
+          "size": 1649
+        },
+        "xlsx": {
+          "name": "bg-narodni-obichai_BG.xlsx",
+          "size": 7664
         }
       }
     },
