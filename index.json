@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-25T02:42:26.753Z",
-  "total_datasets": 611,
-  "total_records": 202938,
+  "generated": "2026-12-25T02:42:35.518Z",
+  "total_datasets": 612,
+  "total_records": 202955,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -7380,6 +7380,31 @@
         "xlsx": {
           "name": "bg-evroviziya_BG.xlsx",
           "size": 7979
+        }
+      }
+    },
+    {
+      "id": "bg-griin-rok-fest-ruse",
+      "name": "Грийн Рок Фест Русе – участници и специални гости по години",
+      "category": "music",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "participants",
+        "special_guest",
+        "venue"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B9%D0%BD_%D0%A0%D0%BE%D0%BA_%D0%A4%D0%B5%D1%81%D1%82_%D0%A0%D1%83%D1%81%D0%B5",
+      "updated": "2026-12",
+      "size": 8339,
+      "files": {
+        "csv": {
+          "name": "bg-griin-rok-fest-ruse_BG.csv",
+          "size": 4621
+        },
+        "xlsx": {
+          "name": "bg-griin-rok-fest-ruse_BG.xlsx",
+          "size": 8807
         }
       }
     },

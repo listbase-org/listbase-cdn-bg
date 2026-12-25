@@ -1,0 +1,148 @@
+{
+  "id": "bg-griin-rok-fest-ruse",
+  "name": "Грийн Рок Фест Русе – участници и специални гости по години",
+  "title": "Грийн Рок Фест Русе – участници и специални гости по години",
+  "description": "Участници, специални гости и място на провеждане на Грийн Рок Фест в Русе по години.",
+  "category": "music",
+  "source": "https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B9%D0%BD_%D0%A0%D0%BE%D0%BA_%D0%A4%D0%B5%D1%81%D1%82_%D0%A0%D1%83%D1%81%D0%B5",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B9%D0%BD_%D0%A0%D0%BE%D0%BA_%D0%A4%D0%B5%D1%81%D1%82_%D0%A0%D1%83%D1%81%D0%B5",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "participants",
+      "label": "Participants",
+      "type": "string"
+    },
+    {
+      "key": "special_guest",
+      "label": "Special Guest",
+      "type": "string"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2025",
+      "participants": "Хаос, Inconvenients, Black Rose, Химера, СМОГ, Caliberty",
+      "special_guest": "Jeremy?, Fabio Lione и Alogia",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2024",
+      "participants": "DeatMag, Strykers, Dobermann, DnD, Dilemma, BoiL",
+      "special_guest": "SEVI, Джони Джоели и Еридан",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2023",
+      "participants": "Popokatepetl, The Big Deal, Hammerdance, П.И.Ф.",
+      "special_guest": "Reaven, Рони Ромеро и Еридан",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2022",
+      "participants": "Fizzy Grapes, Slipstream, Imbecile, Абстракт, Графит, Unity, Distracted",
+      "special_guest": "Фактор, Дуги Уайт и Кикимора",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2021",
+      "participants": "Slipstream, Electric Roxy, Гравитация рок, Second To None",
+      "special_guest": "Jelusick",
+      "venue": "Летен театър при „Военен клуб“ – град Русе"
+    },
+    {
+      "year": "2020",
+      "participants": "L.S.D.D., Bendida, Hammer Dance, The Strangers, MIG 21, The Rock, Uninvited, Roadwire, Artificial Comet, Forgot The Ten, Star Crystal",
+      "special_guest": "Saint Electrics, Група „Д2“ и Дичо",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2019",
+      "participants": "Dismounted, Казаков бенд, Artificial comet, Пердах, Хаос, 4 Aces, Силует, Трол, Фобос, Слонът на принцесата, Дилема, Explicit, Born For Vengeance, Claymore, Скролетикс, Голата истина, Селект, Ugly Pearls, Фаворит, Old Guns, Groovy Makers, Hammer Dance, Попокатепетъл",
+      "special_guest": "Група „Фондацията“ – 75 години Кирил Маричков",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2018",
+      "participants": "Everdream – Силистра / Insane – Русе / Jinxy Von D'ers – Румъния / John Jeff Touch – Band – Гърция",
+      "special_guest": "Група Bonfire – Германия",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2017",
+      "participants": "Born For Vengeance – Русе / River Trolls – Силистра / Gunpowder – Русе / Alogia – Сърбия / Scarlet Aura – Румъния",
+      "special_guest": "Миленко Матиевич",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2016",
+      "participants": "Егоист – Русе / Explicit – Русе / Mass Cremation – Варна / The Scroletics – Русе / Saints'n'Sinners – Истанбул",
+      "special_guest": "Тим „Рипър“ Оуенс и група „БТР“",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2015",
+      "participants": "Explicit – Русе / Blood Sugar – Силистра / Gunpowder – Русе / PhenomenOn – Букурещ / Анекдот – Русе",
+      "special_guest": "Група „Назарет“ – Шотландия",
+      "venue": "Зала „Булстрад Арена“ – Русе"
+    },
+    {
+      "year": "2014",
+      "participants": "Blue Phoenix – Русе / Power Enslave – Русе / Непукист – Тутракан / Epten – Куманово (Македония) / Gunpowder – Русе",
+      "special_guest": "Джо Лин Търнър и група „Кикимора“",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2013",
+      "participants": "Непукист – Тутракан / Анекдот – Русе / LMCM – Бургас / PhenomenOn – Букурещ / Gunpowder – Русе",
+      "special_guest": "Джон Лоутън и група NightHeat",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2012",
+      "participants": "Скандал – Силистра / MT Place – Констанца (Румъния) / End of Pain – Пловдив / PhenomenOn – Букурещ / Gunpowder – Русе",
+      "special_guest": "Валди Тотев и Дими Димитрова",
+      "venue": "Парк на младежта – град Русе"
+    },
+    {
+      "year": "2011",
+      "participants": "5 – 6 Boyz – Русе / Division 1 – Русе / Gunpowder – Русе / Kuriri – Сърбия / PhenomenOn – Букурещ",
+      "special_guest": "Група „Обратен ефект“",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2010",
+      "participants": "Amber – Пазарджик / Junk Yard – Враца / Бодил – Враца / PhenomenOn – Букурещ / Gunpowder – Русе",
+      "special_guest": "Милена Славова с нейната група",
+      "venue": "Площад „Свобода“ – град Русе"
+    },
+    {
+      "year": "2009",
+      "participants": "Gunpowder – Русе / Бодил – Враца / Oaia Neagra – Букурещ / End of Pain – Пловдив / ALF – Пловдив / Nemo – София / Interzis – Букурещ",
+      "special_guest": "Васко Кръпката като водещ на предаването „Карай да върви – това е блус“, което засне и излъчи фестивала",
+      "venue": "Голямата зала на „Доходно здание“ – гр. Русе"
+    }
+  ],
+  "meta": {
+    "title": "Грийн Рок Фест Русе – участници и специални гости по години - Free Download",
+    "description": "Участници, специални гости и място на провеждане на Грийн Рок Фест в Русе по години. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Грийн Рок Фест Русе – участници и специални гости по години | ListBase",
+    "seo_description": "Download Грийн Рок Фест Русе – участници и специални гости по години — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%B9%D0%BD_%D0%A0%D0%BE%D0%BA_%D0%A4%D0%B5%D1%81%D1%82_%D0%A0%D1%83%D1%81%D0%B5"
+    ]
+  }
+}
