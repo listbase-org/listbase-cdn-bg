@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-24T02:30:12.716Z",
-  "total_datasets": 609,
-  "total_records": 202880,
+  "generated": "2026-12-25T02:42:17.462Z",
+  "total_datasets": 610,
+  "total_records": 202909,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -6582,6 +6582,30 @@
         "xlsx": {
           "name": "bg-balgarski-dialekti-govori_BG.xlsx",
           "size": 9229
+        }
+      }
+    },
+    {
+      "id": "bg-balgarski-ezik-po-oblasti-2001",
+      "name": "Население с роден език български по области (преброяване 2001)",
+      "category": "language",
+      "record_count": 29,
+      "columns": [
+        "province",
+        "speakers",
+        "share_percent"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D0%B5%D0%B7%D0%B8%D0%BA_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+      "updated": "2026-12",
+      "size": 5523,
+      "files": {
+        "csv": {
+          "name": "bg-balgarski-ezik-po-oblasti-2001_BG.csv",
+          "size": 1054
+        },
+        "xlsx": {
+          "name": "bg-balgarski-ezik-po-oblasti-2001_BG.xlsx",
+          "size": 7793
         }
       }
     },
