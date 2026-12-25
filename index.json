@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-25T02:42:17.462Z",
-  "total_datasets": 610,
-  "total_records": 202909,
+  "generated": "2026-12-25T02:42:26.753Z",
+  "total_datasets": 611,
+  "total_records": 202938,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -5994,6 +5994,49 @@
         "xlsx": {
           "name": "bg-bolnitsi_BG.xlsx",
           "size": 24315
+        }
+      }
+    },
+    {
+      "id": "bg-byas-pri-zhivotnite-po-oblasti",
+      "name": "Случаи на бяс при животните по области (1988–2008)",
+      "category": "health",
+      "record_count": 29,
+      "columns": [
+        "province",
+        "y1988",
+        "y1989",
+        "y1990",
+        "y1991",
+        "y1992",
+        "y1993",
+        "y1994",
+        "y1995",
+        "y1996",
+        "y1997",
+        "y1998",
+        "y1999",
+        "y2000",
+        "y2001",
+        "y2002",
+        "y2003",
+        "y2004",
+        "y2005",
+        "y2006",
+        "y2007",
+        "y2008"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8F%D1%81_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+      "updated": "2026-12",
+      "size": 17947,
+      "files": {
+        "csv": {
+          "name": "bg-byas-pri-zhivotnite-po-oblasti_BG.csv",
+          "size": 3984
+        },
+        "xlsx": {
+          "name": "bg-byas-pri-zhivotnite-po-oblasti_BG.xlsx",
+          "size": 9141
         }
       }
     },
