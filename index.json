@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-25T02:42:35.518Z",
-  "total_datasets": 612,
-  "total_records": 202955,
+  "generated": "2026-12-26T02:29:46.106Z",
+  "total_datasets": 613,
+  "total_records": 202978,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -14098,6 +14098,35 @@
         "xlsx": {
           "name": "bg-nauchni-otkritiya_BG.xlsx",
           "size": 10178
+        }
+      }
+    },
+    {
+      "id": "bg-predsedateli-na-ban",
+      "name": "Председатели на Българската академия на науките",
+      "category": "science",
+      "record_count": 23,
+      "columns": [
+        "name",
+        "term",
+        "born",
+        "died",
+        "specialty",
+        "organization",
+        "deputy_chairs",
+        "other_candidates"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14020,
+      "files": {
+        "csv": {
+          "name": "bg-predsedateli-na-ban_BG.csv",
+          "size": 7910
+        },
+        "xlsx": {
+          "name": "bg-predsedateli-na-ban_BG.xlsx",
+          "size": 9346
         }
       }
     },
