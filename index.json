@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-26T02:29:46.106Z",
-  "total_datasets": 613,
-  "total_records": 202978,
+  "generated": "2026-12-26T02:29:55.987Z",
+  "total_datasets": 614,
+  "total_records": 202993,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -986,6 +986,29 @@
         "xlsx": {
           "name": "bg-bvp-po-oblasti-2024_BG.xlsx",
           "size": 9408
+        }
+      }
+    },
+    {
+      "id": "bg-bvp-pps-na-glava-po-godini",
+      "name": "БВП по паритет на покупателната способност на глава от населението в България по години",
+      "category": "economy",
+      "record_count": 15,
+      "columns": [
+        "year",
+        "gdp_ppp_per_capita"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3318,
+      "files": {
+        "csv": {
+          "name": "bg-bvp-pps-na-glava-po-godini_BG.csv",
+          "size": 375
+        },
+        "xlsx": {
+          "name": "bg-bvp-pps-na-glava-po-godini_BG.xlsx",
+          "size": 7006
         }
       }
     },
