@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-26T02:29:55.987Z",
-  "total_datasets": 614,
-  "total_records": 202993,
+  "generated": "2026-12-26T02:30:05.256Z",
+  "total_datasets": 615,
+  "total_records": 203003,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -2493,6 +2493,40 @@
         "xlsx": {
           "name": "bg-balgarski-seriali_BG.xlsx",
           "size": 14073
+        }
+      }
+    },
+    {
+      "id": "bg-fermata-sezoni",
+      "name": "„Фермата“ – сезони на риалити предаването по bTV",
+      "category": "entertainment",
+      "record_count": 10,
+      "columns": [
+        "season",
+        "name",
+        "tv_channel",
+        "year",
+        "start",
+        "finale",
+        "episodes",
+        "broadcast_schedule",
+        "days",
+        "location",
+        "participants",
+        "winner",
+        "prize"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8721,
+      "files": {
+        "csv": {
+          "name": "bg-fermata-sezoni_BG.csv",
+          "size": 3594
+        },
+        "xlsx": {
+          "name": "bg-fermata-sezoni_BG.xlsx",
+          "size": 8323
         }
       }
     },

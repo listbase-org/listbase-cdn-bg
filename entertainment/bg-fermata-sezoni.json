@@ -1,0 +1,241 @@
+{
+  "id": "bg-fermata-sezoni",
+  "name": "„Фермата“ – сезони на риалити предаването по bTV",
+  "title": "„Фермата“ – сезони на риалити предаването по bTV",
+  "description": "Сезоните на българското риалити предаване „Фермата“ по bTV с година, период на излъчване, брой епизоди, локация, участници, победител и награда.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "season",
+      "label": "Season",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "tv_channel",
+      "label": "Tv Channel",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "finale",
+      "label": "Finale",
+      "type": "string"
+    },
+    {
+      "key": "episodes",
+      "label": "Episodes",
+      "type": "number"
+    },
+    {
+      "key": "broadcast_schedule",
+      "label": "Broadcast Schedule",
+      "type": "string"
+    },
+    {
+      "key": "days",
+      "label": "Days",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "participants",
+      "label": "Participants",
+      "type": "number"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "prize",
+      "label": "Prize",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "season": "1",
+      "name": "„Фермата: 100 години назад“",
+      "tv_channel": "bTV",
+      "year": "2015",
+      "start": "13 септември",
+      "finale": "20 декември",
+      "episodes": "71",
+      "broadcast_schedule": "понеделник – четвъртък, / 21:30/21:00 – 22:30; / дуели : неделя, 20:00 – 22:30",
+      "days": "99",
+      "location": "Своде , / обл. София",
+      "participants": "16",
+      "winner": "Райно Узунов",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "2",
+      "name": "„Фермата: Земята дава сила“",
+      "tv_channel": "bTV",
+      "year": "2016",
+      "start": "11 септември",
+      "finale": "18 декември",
+      "episodes": "71",
+      "broadcast_schedule": "понеделник – четвъртък, / 21:00 – 22:30; / дуели : неделя, 20:00 – 22:30",
+      "days": "99",
+      "location": "Боснек , / обл. Перник",
+      "participants": "19",
+      "winner": "Стоян Спасов",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "3",
+      "name": "„Фермата: Ново начало“",
+      "tv_channel": "bTV",
+      "year": "2017",
+      "start": "10 септември",
+      "finale": "17 декември",
+      "episodes": "85",
+      "broadcast_schedule": "понеделник – петък, / 21:00 – 22:30; / дуели : неделя, 20:00 – 22:00",
+      "days": "99",
+      "location": "яз. Студена , / обл. Перник",
+      "participants": "22",
+      "winner": "Яни Андреев",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "4",
+      "name": "„Фермата: Съединение“",
+      "tv_channel": "bTV",
+      "year": "2018",
+      "start": "7 септември",
+      "finale": "16 декември",
+      "episodes": "85",
+      "broadcast_schedule": "понеделник – петък, / 21:00 – 22:30; / дуели : неделя, 20:00 – 22:00",
+      "days": "101",
+      "location": "Горна Диканя , / обл. Перник",
+      "participants": "21",
+      "winner": "Деян Каменов – Дидо",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "5",
+      "name": "„Фермата: Нов свят“",
+      "tv_channel": "bTV",
+      "year": "2019",
+      "start": "6 септември",
+      "finale": "14 декември",
+      "episodes": "85",
+      "broadcast_schedule": "понеделник – петък, / 21:00 – 22:30; / дуели : събота, 20:00 – 22:00",
+      "days": "100",
+      "location": "Горна Диканя , / обл. Перник",
+      "participants": "22",
+      "winner": "Веселка Маринова",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "6",
+      "name": "„Фермата: Пътят на една мечта“",
+      "tv_channel": "bTV",
+      "year": "2020",
+      "start": "5 септември",
+      "finale": "12 декември",
+      "episodes": "85",
+      "broadcast_schedule": "понеделник – петък, / 21:00 – 22:30; / дуели : събота, 20:00 – 22:00",
+      "days": "99",
+      "location": "Железница , / обл. София",
+      "participants": "21",
+      "winner": "Ваня Илиева",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "7",
+      "name": "„Фермата: Време за пробуждане“",
+      "tv_channel": "bTV",
+      "year": "2021",
+      "start": "11 септември",
+      "finale": "18 декември",
+      "episodes": "85",
+      "broadcast_schedule": "понеделник – петък, / 21:00 – 22:30; / дуели : събота, 20:00 – 22:00",
+      "days": "99",
+      "location": "Шумски манастир , / обл. София",
+      "participants": "22",
+      "winner": "Живка Ролева",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "8",
+      "name": "„Фермата: Мостът на времето“",
+      "tv_channel": "bTV",
+      "year": "2022",
+      "start": "3 септември",
+      "finale": "10 декември",
+      "episodes": "85",
+      "broadcast_schedule": "понеделник – петък, / 21:00 – 22:30; / дуели : събота, 20:00 – 22:00",
+      "days": "99",
+      "location": "яз. Долна Диканя , / обл. Перник",
+      "participants": "27",
+      "winner": "Веселка Маринова",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "9",
+      "name": "„Фермата: Нишката на живота“",
+      "tv_channel": "bTV",
+      "year": "2023",
+      "start": "4 септември",
+      "finale": "8 декември",
+      "episodes": "57",
+      "broadcast_schedule": "дуели : понеделник, / 20:00 – 23:00; / вторник – четвъртък, / 21:00 – 23:00/20:00 – 22:00",
+      "days": "96",
+      "location": "Боснек , / обл. Перник",
+      "participants": "25",
+      "winner": "Костадин Велков",
+      "prize": "100 000 лв."
+    },
+    {
+      "season": "10",
+      "name": "„Фермата: Кръвта вода не става“",
+      "tv_channel": "bTV",
+      "year": "2026",
+      "start": "29 август",
+      "finale": "23 ноември",
+      "episodes": "65",
+      "broadcast_schedule": "дуели : понеделник, / 20:00 – 23:00; / вторник – събота, / 20:00 – 22:00; / понеделник – четвъртък, / 20:00 – 23:00/22:00 (от 26.10)",
+      "days": "54",
+      "location": "Железница , / обл. София",
+      "participants": "16 / двойки",
+      "winner": "Светослав Бърканичков и / Джулиан Лилянов",
+      "prize": "75 000 €"
+    }
+  ],
+  "meta": {
+    "title": "„Фермата“ – сезони на риалити предаването по bTV - Free Download",
+    "description": "Сезоните на българското риалити предаване „Фермата“ по bTV с година, период на излъчване, брой епизоди, локация, участници, победител и награда. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "„Фермата“ – сезони на риалити предаването по bTV | ListBase",
+    "seo_description": "Download „Фермата“ – сезони на риалити предаването по bTV — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 13 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
