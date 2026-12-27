@@ -1,0 +1,128 @@
+{
+  "id": "bg-prirodni-parkove",
+  "name": "Природни паркове в България",
+  "title": "Природни паркове в България",
+  "description": "Списък на природните паркове в България с местоположение, най-близък град, година на обявяване и площ.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "nearest_city",
+      "label": "Nearest City",
+      "type": "string"
+    },
+    {
+      "key": "designated_year",
+      "label": "Designated Year",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Беласица",
+      "location": "Беласица",
+      "nearest_city": "Петрич",
+      "designated_year": "2007",
+      "area_ha": "11 732"
+    },
+    {
+      "name": "Българка",
+      "location": "Стара планина",
+      "nearest_city": "Габрово",
+      "designated_year": "2002",
+      "area_ha": "21 772"
+    },
+    {
+      "name": "Витоша",
+      "location": "Витоша",
+      "nearest_city": "София",
+      "designated_year": "1934",
+      "area_ha": "27 079"
+    },
+    {
+      "name": "Врачански Балкан",
+      "location": "Врачанска планина, Западна Стара планина",
+      "nearest_city": "Враца",
+      "designated_year": "1989",
+      "area_ha": "28 844"
+    },
+    {
+      "name": "Златни пясъци",
+      "location": "до курорт Златни пясъци",
+      "nearest_city": "Варна",
+      "designated_year": "1943",
+      "area_ha": "1321"
+    },
+    {
+      "name": "Персина",
+      "location": "Свищовско-Беленска низина, р. Дунав",
+      "nearest_city": "Белене, Никопол",
+      "designated_year": "2000",
+      "area_ha": "21 762"
+    },
+    {
+      "name": "Рилски манастир",
+      "location": "Рила",
+      "nearest_city": "Рила, Благоевград",
+      "designated_year": "2000",
+      "area_ha": "25 020"
+    },
+    {
+      "name": "Русенски Лом",
+      "location": "река Русенски Лом",
+      "nearest_city": "Русе",
+      "designated_year": "1970",
+      "area_ha": "3408"
+    },
+    {
+      "name": "Сините камъни",
+      "location": "Сливенска планина, Източна Стара планина",
+      "nearest_city": "Сливен",
+      "designated_year": "1980",
+      "area_ha": "12 499"
+    },
+    {
+      "name": "Странджа",
+      "location": "Странджа",
+      "nearest_city": "Малко Търново, Царево",
+      "designated_year": "1995",
+      "area_ha": "116 136"
+    },
+    {
+      "name": "Шуменско плато",
+      "location": "Шуменско плато",
+      "nearest_city": "Шумен",
+      "designated_year": "1980",
+      "area_ha": "3896"
+    }
+  ],
+  "meta": {
+    "title": "Природни паркове в България - Free Download",
+    "description": "Списък на природните паркове в България с местоположение, най-близък град, година на обявяване и площ. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Природни паркове в България | ListBase",
+    "seo_description": "Download Природни паркове в България — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-26T02:30:05.256Z",
-  "total_datasets": 615,
-  "total_records": 203003,
+  "generated": "2026-12-27T02:23:40.237Z",
+  "total_datasets": 616,
+  "total_records": 203014,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -15713,6 +15713,32 @@
         "xlsx": {
           "name": "bg-poseshteniya-chuzhdentsi-po-strani-2026_BG.xlsx",
           "size": 9077
+        }
+      }
+    },
+    {
+      "id": "bg-prirodni-parkove",
+      "name": "Природни паркове в България",
+      "category": "tourism",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "location",
+        "nearest_city",
+        "designated_year",
+        "area_ha"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4056,
+      "files": {
+        "csv": {
+          "name": "bg-prirodni-parkove_BG.csv",
+          "size": 1145
+        },
+        "xlsx": {
+          "name": "bg-prirodni-parkove_BG.xlsx",
+          "size": 7514
         }
       }
     },
