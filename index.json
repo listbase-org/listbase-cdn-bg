@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-27T02:23:48.842Z",
-  "total_datasets": 617,
-  "total_records": 203064,
+  "generated": "2026-12-27T02:23:57.303Z",
+  "total_datasets": 618,
+  "total_records": 203278,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -14483,6 +14483,30 @@
         "xlsx": {
           "name": "bg-nay-vazrastnite-hora-v-balgariya_BG.xlsx",
           "size": 8418
+        }
+      }
+    },
+    {
+      "id": "bg-pobratimeni-gradove",
+      "name": "Побратимени градове на българските градове",
+      "category": "society",
+      "record_count": 214,
+      "columns": [
+        "bulgarian_city",
+        "twin_city",
+        "country"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 29085,
+      "files": {
+        "csv": {
+          "name": "bg-pobratimeni-gradove_BG.csv",
+          "size": 11357
+        },
+        "xlsx": {
+          "name": "bg-pobratimeni-gradove_BG.xlsx",
+          "size": 12163
         }
       }
     },
