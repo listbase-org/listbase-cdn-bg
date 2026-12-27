@@ -1,0 +1,346 @@
+{
+  "id": "bg-granichni-kontrolno-propuskatelni-punktove",
+  "name": "Гранични контролно-пропускателни пунктове на България",
+  "title": "Гранични контролно-пропускателни пунктове на България",
+  "description": "Списък на граничните контролно-пропускателни пунктове на България по граница или вид, с посочените съоръжения.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "border_or_type",
+      "label": "Border Or Type",
+      "type": "string"
+    },
+    {
+      "key": "facilities",
+      "label": "Facilities",
+      "type": "string"
+    },
+    {
+      "key": "status_note",
+      "label": "Status Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "ГКПП Видин",
+      "border_or_type": "Румъния",
+      "facilities": "Дунав мост 2; Речна гара; Ферибот Видин – Калафат",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Лом",
+      "border_or_type": "Румъния",
+      "facilities": "Пристанище",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Оряхово",
+      "border_or_type": "Румъния",
+      "facilities": "Ферибот Оряхово – Бекет",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Сомовит-Никопол",
+      "border_or_type": "Румъния",
+      "facilities": "Пристанище Сомовит; Пристанище Никопол; Ферибот Никопол – Турну Мъгуреле",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Свищов",
+      "border_or_type": "Румъния",
+      "facilities": "Пристанище",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Русе",
+      "border_or_type": "Румъния",
+      "facilities": "Дунав мост; Централна гара; Гара-разпределителна; Пристанище; Ферибот",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Тутракан",
+      "border_or_type": "Румъния",
+      "facilities": "Пристанище",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Силистра – Кълъраш",
+      "border_or_type": "Румъния",
+      "facilities": "Шосе; Пристанище; Ферибот Силистра – Кълъраш",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Кайнарджа – Липница",
+      "border_or_type": "Румъния",
+      "facilities": "Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Крушари – Добромир (ГКПП Северняк)",
+      "border_or_type": "Румъния",
+      "facilities": "Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Йовково – Негрувода (ГКПП Кардам – Негрувода)",
+      "border_or_type": "Румъния",
+      "facilities": "Шосе; Гара Кардам",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Дуранкулак",
+      "border_or_type": "Румъния",
+      "facilities": "Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Брегово",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Връшка чука",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Калотина – Градина",
+      "border_or_type": "Сърбия",
+      "facilities": "Гара; Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Стрезимировци",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Олтоманци (Олтоманци – Рибарица, Долно Уйно)",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Салаш – Ново корито (планиран)",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Банкя – Петачинци (планиран)",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Трекляно – Босилеград (планиран)",
+      "border_or_type": "Сърбия",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Гюешево",
+      "border_or_type": "Северна Македония",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Логодаж (бивш Станке-Лисичково)",
+      "border_or_type": "Северна Македония",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Златарево – Ново село",
+      "border_or_type": "Северна Македония",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Симитли – Пехчево (планиран)",
+      "border_or_type": "Северна Македония",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Струмяни – Берово (планиран)",
+      "border_or_type": "Северна Македония",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Черната скала (планиран)",
+      "border_or_type": "Северна Македония",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Кулата - Промахон",
+      "border_or_type": "Гърция",
+      "facilities": "Гара; Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Илинден – Ексохи (Гоце Делчев – Драма)",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Златоград – Термес (Златоград – Ксанти)",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Ивайловград – Кипринос",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Капитан Петко войвода – Орменион (Свиленград – Орестиада)",
+      "border_or_type": "Гърция",
+      "facilities": "Гара Свиленград; Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Маказа – Нимфея (Кърджали – Комотини)",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Рудозем – Ксанти",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Горна Арда – Паранести (Смолян – Драма, планиран)",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": " Смолян – Драма, планиран"
+    },
+    {
+      "name": "ГКПП Аврен – Миртиски (Крумовград – Комотини, планиран)",
+      "border_or_type": "Гърция",
+      "facilities": "",
+      "status_note": " Крумовград – Комотини, планиран"
+    },
+    {
+      "name": "ГКПП Капитан Андреево - Капъкуле",
+      "border_or_type": "Турция",
+      "facilities": "Гара Свиленград; Шосе",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Лесово - Хамзабейли",
+      "border_or_type": "Турция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Малко Търново – Дерекьой",
+      "border_or_type": "Турция",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Странджа – Малкочлар (планиран)",
+      "border_or_type": "Турция",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Белеврен – Ахлатлъ (планиран)",
+      "border_or_type": "Турция",
+      "facilities": "",
+      "status_note": "планиран"
+    },
+    {
+      "name": "ГКПП Резово (планиран пешеходен)",
+      "border_or_type": "Турция",
+      "facilities": "",
+      "status_note": "планиран пешеходен"
+    },
+    {
+      "name": "Летище София",
+      "border_or_type": "Летища",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "Летище Пловдив",
+      "border_or_type": "Летища",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "Летище Варна",
+      "border_or_type": "Летища",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "Летище Бургас",
+      "border_or_type": "Летища",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "Летище Горна Оряховица",
+      "border_or_type": "Летища",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Балчик",
+      "border_or_type": "Черноморски пристанища",
+      "facilities": "",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Варна",
+      "border_or_type": "Черноморски пристанища",
+      "facilities": "Морска гара Варна; Варна-Запад; Варна-Изток; Варна-Леспорт; Ферибот",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Бургас",
+      "border_or_type": "Черноморски пристанища",
+      "facilities": "Морска гара Бургас; Пристанище; Ферибот Бургас-Запад; Морска гара Несебър",
+      "status_note": ""
+    },
+    {
+      "name": "ГКПП Царево",
+      "border_or_type": "Черноморски пристанища",
+      "facilities": "",
+      "status_note": ""
+    }
+  ],
+  "meta": {
+    "title": "Гранични контролно-пропускателни пунктове на България - Free Download",
+    "description": "Списък на граничните контролно-пропускателни пунктове на България по граница или вид, с посочените съоръжения. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Гранични контролно-пропускателни пунктове на България | ListBase",
+    "seo_description": "Download Гранични контролно-пропускателни пунктове на България — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

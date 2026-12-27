@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-27T02:23:40.237Z",
-  "total_datasets": 616,
-  "total_records": 203014,
+  "generated": "2026-12-27T02:23:48.842Z",
+  "total_datasets": 617,
+  "total_records": 203064,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -7020,6 +7020,31 @@
         "xlsx": {
           "name": "bg-glavni-prokurori_BG.xlsx",
           "size": 7870
+        }
+      }
+    },
+    {
+      "id": "bg-granichni-kontrolno-propuskatelni-punktove",
+      "name": "Гранични контролно-пропускателни пунктове на България",
+      "category": "law",
+      "record_count": 50,
+      "columns": [
+        "name",
+        "border_or_type",
+        "facilities",
+        "status_note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11834,
+      "files": {
+        "csv": {
+          "name": "bg-granichni-kontrolno-propuskatelni-punktove_BG.csv",
+          "size": 5184
+        },
+        "xlsx": {
+          "name": "bg-granichni-kontrolno-propuskatelni-punktove_BG.xlsx",
+          "size": 8952
         }
       }
     },
