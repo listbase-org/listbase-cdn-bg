@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-28T02:18:09.154Z",
-  "total_datasets": 619,
-  "total_records": 203332,
+  "generated": "2026-12-28T02:18:19.045Z",
+  "total_datasets": 620,
+  "total_records": 203366,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 78
+      "dataset_count": 79
     },
     {
       "id": "units",
@@ -17801,6 +17801,34 @@
         "xlsx": {
           "name": "bg-razgrad-zhelezopatni-gari_BG.xlsx",
           "size": 7641
+        }
+      }
+    },
+    {
+      "id": "bg-registratsionni-nomera-mps-po-oblasti",
+      "name": "Регистрационни номера на МПС в България – кодове по области и периоди",
+      "category": "transport",
+      "record_count": 34,
+      "columns": [
+        "region",
+        "codes_1920_1944",
+        "codes_1944_1968",
+        "codes_1968_1986",
+        "codes_1986_1992",
+        "codes_after_1992",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 14096,
+      "files": {
+        "csv": {
+          "name": "bg-registratsionni-nomera-mps-po-oblasti_BG.csv",
+          "size": 5683
+        },
+        "xlsx": {
+          "name": "bg-registratsionni-nomera-mps-po-oblasti_BG.xlsx",
+          "size": 9538
         }
       }
     },
