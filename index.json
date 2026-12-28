@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-27T02:23:57.303Z",
-  "total_datasets": 618,
-  "total_records": 203278,
+  "generated": "2026-12-28T02:18:09.154Z",
+  "total_datasets": 619,
+  "total_records": 203332,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -15489,6 +15489,31 @@
         "xlsx": {
           "name": "bg-praznitsi-multiezikov_BG.xlsx",
           "size": 22738
+        }
+      }
+    },
+    {
+      "id": "bg-profesionalni-praznitsi",
+      "name": "Професионални празници в България по дати",
+      "category": "time",
+      "record_count": 54,
+      "columns": [
+        "month",
+        "day",
+        "date",
+        "professional_holiday_for"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11069,
+      "files": {
+        "csv": {
+          "name": "bg-profesionalni-praznitsi_BG.csv",
+          "size": 4486
+        },
+        "xlsx": {
+          "name": "bg-profesionalni-praznitsi_BG.xlsx",
+          "size": 9068
         }
       }
     },
