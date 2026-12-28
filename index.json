@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-28T02:18:19.045Z",
-  "total_datasets": 620,
-  "total_records": 203366,
+  "generated": "2026-12-28T02:18:27.750Z",
+  "total_datasets": 621,
+  "total_records": 203396,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -6657,6 +6657,30 @@
         "xlsx": {
           "name": "bg-trakiyski-grobnitsi_BG.xlsx",
           "size": 9026
+        }
+      }
+    },
+    {
+      "id": "bg-balgarska-azbuka-bukvi",
+      "name": "Букви на българската азбука и техните имена",
+      "category": "language",
+      "record_count": 30,
+      "columns": [
+        "uppercase",
+        "lowercase",
+        "letter_name"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4416,
+      "files": {
+        "csv": {
+          "name": "bg-balgarska-azbuka-bukvi_BG.csv",
+          "size": 575
+        },
+        "xlsx": {
+          "name": "bg-balgarska-azbuka-bukvi_BG.xlsx",
+          "size": 7453
         }
       }
     },
