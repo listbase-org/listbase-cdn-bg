@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-29T02:34:58.643Z",
-  "total_datasets": 622,
-  "total_records": 203436,
+  "generated": "2026-12-29T02:35:08.052Z",
+  "total_datasets": 623,
+  "total_records": 203449,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "transport",
@@ -15942,6 +15942,32 @@
         "xlsx": {
           "name": "bg-turisticheski-atraktsii_BG.xlsx",
           "size": 34558
+        }
+      }
+    },
+    {
+      "id": "bg-turisticheski-marshuti-pirin",
+      "name": "Туристически маршрути в Пирин",
+      "category": "tourism",
+      "record_count": 13,
+      "columns": [
+        "route",
+        "marking_color",
+        "start",
+        "end",
+        "intermediate_points"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B8%D0%BD",
+      "updated": "2026-12",
+      "size": 5758,
+      "files": {
+        "csv": {
+          "name": "bg-turisticheski-marshuti-pirin_BG.csv",
+          "size": 2422
+        },
+        "xlsx": {
+          "name": "bg-turisticheski-marshuti-pirin_BG.xlsx",
+          "size": 7832
         }
       }
     },

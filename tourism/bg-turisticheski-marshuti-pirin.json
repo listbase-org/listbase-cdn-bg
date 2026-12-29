@@ -1,0 +1,142 @@
+{
+  "id": "bg-turisticheski-marshuti-pirin",
+  "name": "Туристически маршрути в Пирин",
+  "title": "Туристически маршрути в Пирин",
+  "description": "Маркирани туристически маршрути в Пирин с цвят на маркировката, начална и крайна точка и междинни места.",
+  "category": "tourism",
+  "source": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B8%D0%BD",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B8%D0%BD",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "route",
+      "label": "Route",
+      "type": "string"
+    },
+    {
+      "key": "marking_color",
+      "label": "Marking Color",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "intermediate_points",
+      "label": "Intermediate Points",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "route": "Маршрут № 01",
+      "marking_color": "червена",
+      "start": "Предел",
+      "end": "х. Попови ливади",
+      "intermediate_points": "х. Яворов 5:30 ч. х. Вихрен 15:30 ч. з-н Тевно езеро 22:00 ч. х. Пирин 24:30 ч. х. Попови ливади 31:30 ч."
+    },
+    {
+      "route": "Маршрут № 02",
+      "marking_color": "жълта",
+      "start": "Разклон за Бетоловото на пътя Симитли-Банско",
+      "end": "Кресна",
+      "intermediate_points": "х. Яворов 2:30 ч. Суходолски превал 4:00 часа; м. Пещерата 07:50 ч. м. Върбите 10:00 ч. Кресна 13:10 ч."
+    },
+    {
+      "route": "Маршрут № 03",
+      "marking_color": "жълта",
+      "start": "Банско",
+      "end": "х. Яне Сандански",
+      "intermediate_points": "х. Бъндерица 4:00 ч. х. Вихрен 4:30 ч. х. Яне Сандански 10:00 ч."
+    },
+    {
+      "route": "Маршрут № 04",
+      "marking_color": "синя",
+      "start": "Банско",
+      "end": "х. Яне Сандански",
+      "intermediate_points": "х. Демяница 4:00 ч. х. Беговица 9:30 ч. х. Яне Сандански 11:00 ч."
+    },
+    {
+      "route": "Маршрут № 05",
+      "marking_color": "зелена",
+      "start": "Добринище",
+      "end": "Мелник",
+      "intermediate_points": "х. Гоце Делчев 2:30 ч. х. Безбог 5:00ч. х. Пирин 10:30 ч. Мелник 15:30 ч."
+    },
+    {
+      "route": "Маршрут № 06",
+      "marking_color": "кафява",
+      "start": "м. Пещерата",
+      "end": "х. Пирин",
+      "intermediate_points": "х. Синаница 2:30 ч. х. Беговица 9:00 ч. х. Пирин 14:00 ч."
+    },
+    {
+      "route": "Маршрут № 07",
+      "marking_color": "зелена",
+      "start": "х. Бъндерица",
+      "end": "Премката между Вихрен и Кутело – 2:30 ч.",
+      "intermediate_points": "-"
+    },
+    {
+      "route": "Маршрут № 08",
+      "marking_color": "синя",
+      "start": "х. Вихрен",
+      "end": "х. Синаница – 4:00 ч.",
+      "intermediate_points": "През Бъндеришка порта и Голямо Спано поле"
+    },
+    {
+      "route": "Маршрут № 09",
+      "marking_color": "зелена",
+      "start": "х. Вихрен",
+      "end": "х. Демяница – 4:00 ч.",
+      "intermediate_points": "През Премката при Малка Тодорка"
+    },
+    {
+      "route": "Маршрут № 10",
+      "marking_color": "зелена",
+      "start": "Долно Превалско езеро",
+      "end": "м. Башлийца – 2:00 ч.",
+      "intermediate_points": "През Чаира"
+    },
+    {
+      "route": "Маршрут № 11",
+      "marking_color": "жълта",
+      "start": "х. Демяница",
+      "end": "х. Безбог – 4:30 ч.",
+      "intermediate_points": "През Валявишки езера и Джангалска порта"
+    },
+    {
+      "route": "Маршрут № 12",
+      "marking_color": "жълта",
+      "start": "х. Беговица",
+      "end": "х. Пирин – 4:30 ч.",
+      "intermediate_points": "През разклона за Беговишко езеро и Башмандра"
+    },
+    {
+      "route": "Маршрут № 13",
+      "marking_color": "синя",
+      "start": "х. Пирин",
+      "end": "х. Попови ливади",
+      "intermediate_points": "х. Малина 1:45 ч. х. Попови ливади 6,15 ч."
+    }
+  ],
+  "meta": {
+    "title": "Туристически маршрути в Пирин - Free Download",
+    "description": "Маркирани туристически маршрути в Пирин с цвят на маркировката, начална и крайна точка и междинни места. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Туристически маршрути в Пирин | ListBase",
+    "seo_description": "Download Туристически маршрути в Пирин — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%B8%D0%BD"
+    ]
+  }
+}
