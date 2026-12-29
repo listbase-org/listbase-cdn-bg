@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-28T02:18:27.750Z",
-  "total_datasets": 621,
-  "total_records": 203396,
+  "generated": "2026-12-29T02:34:58.643Z",
+  "total_datasets": 622,
+  "total_records": 203436,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -15280,6 +15280,31 @@
         "xlsx": {
           "name": "bg-softuerni-firmi_BG.xlsx",
           "size": 6905
+        }
+      }
+    },
+    {
+      "id": "bg-tsifrova-efirna-televizija-predavateli",
+      "name": "Предавателни мрежи за цифрова ефирна телевизия в България",
+      "category": "tech",
+      "record_count": 40,
+      "columns": [
+        "zone",
+        "transmitters",
+        "multiplex",
+        "channel_frequency"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0_%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+      "updated": "2026-12",
+      "size": 17223,
+      "files": {
+        "csv": {
+          "name": "bg-tsifrova-efirna-televizija-predavateli_BG.csv",
+          "size": 10903
+        },
+        "xlsx": {
+          "name": "bg-tsifrova-efirna-televizija-predavateli_BG.xlsx",
+          "size": 9062
         }
       }
     },
