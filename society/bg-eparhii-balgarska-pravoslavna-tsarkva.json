@@ -1,0 +1,156 @@
+{
+  "id": "bg-eparhii-balgarska-pravoslavna-tsarkva",
+  "name": "Епархии на Българската православна църква",
+  "title": "Епархии на Българската православна църква",
+  "description": "Епархии на Българската православна църква със седалище, духовни околии и митрополит.",
+  "category": "society",
+  "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0_%D1%86%D1%8A%D1%80%D0%BA%D0%B2%D0%B0_%E2%80%93_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D1%8F",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0_%D1%86%D1%8A%D1%80%D0%BA%D0%B2%D0%B0_%E2%80%93_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D1%8F",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "diocese",
+      "label": "Diocese",
+      "type": "string"
+    },
+    {
+      "key": "see",
+      "label": "See",
+      "type": "string"
+    },
+    {
+      "key": "church_districts",
+      "label": "Church Districts",
+      "type": "string"
+    },
+    {
+      "key": "metropolitan",
+      "label": "Metropolitan",
+      "type": "string"
+    },
+    {
+      "key": "since",
+      "label": "Since",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "diocese": "Софийска",
+      "see": "София",
+      "church_districts": "София, Самоков, Ихтиман, Дупница, Радомир, Кюстендил, Трън, Годеч",
+      "metropolitan": "Даниил",
+      "since": "30 юни 2024 г."
+    },
+    {
+      "diocese": "Видинска",
+      "see": "Видин",
+      "church_districts": "Видин, Лом, Берковица, Кула, Белоградчик",
+      "metropolitan": "Пахомий",
+      "since": "9 февруари 2025 г."
+    },
+    {
+      "diocese": "Варненска и Великопреславска",
+      "see": "Варна",
+      "church_districts": "Варна, Шумен, Добрич, Провадия, Търговище",
+      "metropolitan": "Йоан",
+      "since": "22 декември 2013 г."
+    },
+    {
+      "diocese": "Врачанска",
+      "see": "Враца",
+      "church_districts": "Враца, Бяла Слатина, Оряхово",
+      "metropolitan": "Григорий",
+      "since": "12 март 2017 г."
+    },
+    {
+      "diocese": "Плевенска",
+      "see": "Плевен",
+      "church_districts": "Плевен, Луковит",
+      "metropolitan": "Игнатий",
+      "since": "1 октомври 1998 г."
+    },
+    {
+      "diocese": "Русенска",
+      "see": "Русе",
+      "church_districts": "Русе, Разград, Попово, Тутракан",
+      "metropolitan": "Наум",
+      "since": "23 март 2014 г."
+    },
+    {
+      "diocese": "Ловчанска",
+      "see": "Ловеч",
+      "church_districts": "Ловеч, Пирдоп, Ботевград, Тетевен, Троян",
+      "metropolitan": "вакантен престол",
+      "since": ""
+    },
+    {
+      "diocese": "Неврокопска",
+      "see": "Гоце Делчев",
+      "church_districts": "Гоце Делчев, Благоевград, Разлог, Сандански, Петрич",
+      "metropolitan": "Серафим",
+      "since": "19 януари 2014 г."
+    },
+    {
+      "diocese": "Пловдивска",
+      "see": "Пловдив",
+      "church_districts": "Пловдив, Пазарджик, Асеновград, Хасково, Карлово, Панагюрище, Пещера, Смолян, Ивайловград",
+      "metropolitan": "Николай",
+      "since": "11 февруари 2007 г."
+    },
+    {
+      "diocese": "Сливенска",
+      "see": "Сливен",
+      "church_districts": "Сливен, Бургас, Ямбол, Карнобат, Елхово, Котел, Малко Търново",
+      "metropolitan": "Арсений",
+      "since": "26 май 2024 г."
+    },
+    {
+      "diocese": "Старозагорска",
+      "see": "Стара Загора",
+      "church_districts": "Стара Загора, Казанлък, Чирпан, Нова Загора, Свиленград, Харманли",
+      "metropolitan": "Киприан",
+      "since": "11 декември 2016 г."
+    },
+    {
+      "diocese": "Великотърновска",
+      "see": "Велико Търново",
+      "church_districts": "Велико Търново, Свищов, Горна Оряховица, Габрово, Елена, Севлиево, Никопол, Дряново, Павликени",
+      "metropolitan": "Григорий",
+      "since": "27 февруари 1994 г."
+    },
+    {
+      "diocese": "Доростолска",
+      "see": "Силистра",
+      "church_districts": "Силистра, Тервел, Дулово",
+      "metropolitan": "Яков",
+      "since": "25 октомври 2020 г."
+    },
+    {
+      "diocese": "В САЩ, Канада и Австралия",
+      "see": "Ню Йорк",
+      "church_districts": "Ню Йорк, Торонто, Мелбърн",
+      "metropolitan": "Йосиф",
+      "since": "17 април 1986 г."
+    },
+    {
+      "diocese": "В Западна и Средна Европа",
+      "see": "Берлин",
+      "church_districts": "Берлин, Будапеща, Стокхолм, Лондон, Барселона, Рим",
+      "metropolitan": "Антоний",
+      "since": "27 октомври 2013 г."
+    }
+  ],
+  "meta": {
+    "title": "Епархии на Българската православна църква - Free Download",
+    "description": "Епархии на Българската православна църква със седалище, духовни околии и митрополит. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Епархии на Българската православна църква | ListBase",
+    "seo_description": "Download Епархии на Българската православна църква — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0_%D1%86%D1%8A%D1%80%D0%BA%D0%B2%D0%B0_%E2%80%93_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BF%D0%B0%D1%82%D1%80%D0%B8%D0%B0%D1%80%D1%88%D0%B8%D1%8F"
+    ]
+  }
+}
