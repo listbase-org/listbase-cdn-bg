@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-29T02:35:16.965Z",
-  "total_datasets": 624,
-  "total_records": 203464,
+  "generated": "2026-12-30T02:17:42.798Z",
+  "total_datasets": 625,
+  "total_records": 203488,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -14078,6 +14078,29 @@
         "xlsx": {
           "name": "bg-bozainitsi_BG.xlsx",
           "size": 14454
+        }
+      }
+    },
+    {
+      "id": "bg-broi-vidove-ribi-po-razredi",
+      "name": "Брой видове риби в България по разреди",
+      "category": "science",
+      "record_count": 24,
+      "columns": [
+        "order",
+        "species_count"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B1%D0%B8_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+      "updated": "2026-12",
+      "size": 3890,
+      "files": {
+        "csv": {
+          "name": "bg-broi-vidove-ribi-po-razredi_BG.csv",
+          "size": 812
+        },
+        "xlsx": {
+          "name": "bg-broi-vidove-ribi-po-razredi_BG.xlsx",
+          "size": 7296
         }
       }
     },
