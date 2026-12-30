@@ -1,0 +1,288 @@
+{
+  "id": "bg-plodove-ploshti-i-proizvodstvo-2002-2012",
+  "name": "Площи и производство на плодове в България (2002–2012)",
+  "title": "Площи и производство на плодове в България (2002–2012)",
+  "description": "Годишни данни за площите в декари и добива на основните плодове и орехи в България за периода 2002–2012 г.",
+  "category": "agriculture",
+  "source": "https://bg.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D0%B5_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D0%B5_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "apples_area_decares",
+      "label": "Apples Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "apples_production",
+      "label": "Apples Production",
+      "type": "number"
+    },
+    {
+      "key": "pears_area_decares",
+      "label": "Pears Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "pears_production",
+      "label": "Pears Production",
+      "type": "number"
+    },
+    {
+      "key": "apricots_area_decares",
+      "label": "Apricots Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "apricots_production",
+      "label": "Apricots Production",
+      "type": "number"
+    },
+    {
+      "key": "peaches_area_decares",
+      "label": "Peaches Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "peaches_production",
+      "label": "Peaches Production",
+      "type": "number"
+    },
+    {
+      "key": "plums_area_decares",
+      "label": "Plums Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "plums_production",
+      "label": "Plums Production",
+      "type": "number"
+    },
+    {
+      "key": "cherries_area_decares",
+      "label": "Cherries Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "cherries_production",
+      "label": "Cherries Production",
+      "type": "number"
+    },
+    {
+      "key": "walnuts_area_decares",
+      "label": "Walnuts Area Decares",
+      "type": "number"
+    },
+    {
+      "key": "walnuts_production",
+      "label": "Walnuts Production",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2002",
+      "apples_area_decares": "5976",
+      "apples_production": "26417",
+      "pears_area_decares": "265",
+      "pears_production": "1081",
+      "apricots_area_decares": "4607",
+      "apricots_production": "4159",
+      "peaches_area_decares": "4010",
+      "peaches_production": "10133",
+      "plums_area_decares": "16078",
+      "plums_production": "48891",
+      "cherries_area_decares": "6751",
+      "cherries_production": "15654",
+      "walnuts_area_decares": "5768",
+      "walnuts_production": "2229"
+    },
+    {
+      "year": "2003",
+      "apples_area_decares": "4711",
+      "apples_production": "38372",
+      "pears_area_decares": "358",
+      "pears_production": "1035",
+      "apricots_area_decares": "4530",
+      "apricots_production": "18527",
+      "peaches_area_decares": "3656",
+      "peaches_production": "16544",
+      "plums_area_decares": "10912",
+      "plums_production": "46364",
+      "cherries_area_decares": "5043",
+      "cherries_production": "17243",
+      "walnuts_area_decares": "5937",
+      "walnuts_production": "6029"
+    },
+    {
+      "year": "2004",
+      "apples_area_decares": "4519",
+      "apples_production": "39393",
+      "pears_area_decares": "336",
+      "pears_production": "1795",
+      "apricots_area_decares": "4429",
+      "apricots_production": "18458",
+      "peaches_area_decares": "3562",
+      "peaches_production": "22484",
+      "plums_area_decares": "10967",
+      "plums_production": "49165",
+      "cherries_area_decares": "5071",
+      "cherries_production": "21369",
+      "walnuts_area_decares": "5233",
+      "walnuts_production": "4502"
+    },
+    {
+      "year": "2005",
+      "apples_area_decares": "3127",
+      "apples_production": "26130",
+      "pears_area_decares": "205",
+      "pears_production": "750",
+      "apricots_area_decares": "3038",
+      "apricots_production": "10621",
+      "peaches_area_decares": "2646",
+      "peaches_production": "14827",
+      "plums_area_decares": "5926",
+      "plums_production": "17950",
+      "cherries_area_decares": "4723",
+      "cherries_production": "18235",
+      "walnuts_area_decares": "3194",
+      "walnuts_production": "2639"
+    },
+    {
+      "year": "2006",
+      "apples_area_decares": "2979",
+      "apples_production": "26328",
+      "pears_area_decares": "152",
+      "pears_production": "572",
+      "apricots_area_decares": "2719",
+      "apricots_production": "13286",
+      "peaches_area_decares": "2755",
+      "peaches_production": "21709",
+      "plums_area_decares": "5899",
+      "plums_production": "21001",
+      "cherries_area_decares": "4791",
+      "cherries_production": "20504",
+      "walnuts_area_decares": "2980",
+      "walnuts_production": "2110"
+    },
+    {
+      "year": "2007",
+      "apples_area_decares": "3524",
+      "apples_production": "26165",
+      "pears_area_decares": "312",
+      "pears_production": "965",
+      "apricots_area_decares": "2553",
+      "apricots_production": "8310",
+      "peaches_area_decares": "2903",
+      "peaches_production": "18788",
+      "plums_area_decares": "6731",
+      "plums_production": "23020",
+      "cherries_area_decares": "5007",
+      "cherries_production": "18427",
+      "walnuts_area_decares": "4164",
+      "walnuts_production": "1400"
+    },
+    {
+      "year": "2008",
+      "apples_area_decares": "3247",
+      "apples_production": "23517",
+      "pears_area_decares": "253",
+      "pears_production": "924",
+      "apricots_area_decares": "1983",
+      "apricots_production": "12957",
+      "peaches_area_decares": "2820",
+      "peaches_production": "14908",
+      "plums_area_decares": "4604",
+      "plums_production": "14298",
+      "cherries_area_decares": "4411",
+      "cherries_production": "16067",
+      "walnuts_area_decares": "1628",
+      "walnuts_production": "422"
+    },
+    {
+      "year": "2009",
+      "apples_area_decares": "4321",
+      "apples_production": "35456",
+      "pears_area_decares": "324",
+      "pears_production": "1442",
+      "apricots_area_decares": "1863",
+      "apricots_production": "7568",
+      "peaches_area_decares": "3029",
+      "peaches_production": "17187",
+      "plums_area_decares": "4219",
+      "plums_production": "17246",
+      "cherries_area_decares": "5169",
+      "cherries_production": "17456",
+      "walnuts_area_decares": "2046",
+      "walnuts_production": "281"
+    },
+    {
+      "year": "2010",
+      "apples_area_decares": "5201",
+      "apples_production": "43235",
+      "pears_area_decares": "546",
+      "pears_production": "1468",
+      "apricots_area_decares": "2445",
+      "apricots_production": "11587",
+      "peaches_area_decares": "4264",
+      "peaches_production": "24467",
+      "plums_area_decares": "7489",
+      "plums_production": "33688",
+      "cherries_area_decares": "7692",
+      "cherries_production": "24951",
+      "walnuts_area_decares": "5251",
+      "walnuts_production": "1240"
+    },
+    {
+      "year": "2011",
+      "apples_area_decares": "4890",
+      "apples_production": "40413",
+      "pears_area_decares": "469",
+      "pears_production": "1974",
+      "apricots_area_decares": "2606",
+      "apricots_production": "11931",
+      "peaches_area_decares": "4225",
+      "peaches_production": "28422",
+      "plums_area_decares": "6938",
+      "plums_production": "32371",
+      "cherries_area_decares": "7747",
+      "cherries_production": "30063",
+      "walnuts_area_decares": "5192",
+      "walnuts_production": "2406"
+    },
+    {
+      "year": "2012",
+      "apples_area_decares": "4621",
+      "apples_production": "30942",
+      "pears_area_decares": "442",
+      "pears_production": "1364",
+      "apricots_area_decares": "2569",
+      "apricots_production": "10196",
+      "peaches_area_decares": "4103",
+      "peaches_production": "25214",
+      "plums_area_decares": "5826",
+      "plums_production": "22949",
+      "cherries_area_decares": "6989",
+      "cherries_production": "19512",
+      "walnuts_area_decares": "2629",
+      "walnuts_production": "2925"
+    }
+  ],
+  "meta": {
+    "title": "Площи и производство на плодове в България (2002–2012) - Free Download",
+    "description": "Годишни данни за площите в декари и добива на основните плодове и орехи в България за периода 2002–2012 г. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Площи и производство на плодове в България (2002–2012) | ListBase",
+    "seo_description": "Download Площи и производство на плодове в България (2002–2012) — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 15 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%97%D0%B5%D0%BC%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%D0%B5_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F"
+    ]
+  }
+}
