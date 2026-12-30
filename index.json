@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-30T02:17:52.433Z",
-  "total_datasets": 626,
-  "total_records": 203499,
+  "generated": "2026-12-30T02:18:01.239Z",
+  "total_datasets": 627,
+  "total_records": 203512,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -3266,6 +3266,31 @@
         "xlsx": {
           "name": "bg-zemetreseniya_BG.xlsx",
           "size": 8700
+        }
+      }
+    },
+    {
+      "id": "bg-balgarska-fondova-borsa-kapitalizatsiya",
+      "name": "Капитализация на Българската фондова борса (2008–2020)",
+      "category": "finance",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "market_capitalization_million_bgn",
+        "gdp_million_bgn",
+        "capitalization_to_gdp"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%84%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0_%D0%B1%D0%BE%D1%80%D1%81%D0%B0",
+      "updated": "2026-12",
+      "size": 4577,
+      "files": {
+        "csv": {
+          "name": "bg-balgarska-fondova-borsa-kapitalizatsiya_BG.csv",
+          "size": 541
+        },
+        "xlsx": {
+          "name": "bg-balgarska-fondova-borsa-kapitalizatsiya_BG.xlsx",
+          "size": 7251
         }
       }
     },

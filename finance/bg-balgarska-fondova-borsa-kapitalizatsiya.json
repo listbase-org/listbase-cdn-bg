@@ -1,0 +1,124 @@
+{
+  "id": "bg-balgarska-fondova-borsa-kapitalizatsiya",
+  "name": "Капитализация на Българската фондова борса (2008–2020)",
+  "title": "Капитализация на Българската фондова борса (2008–2020)",
+  "description": "Пазарна капитализация на Българската фондова борса и съотношението ѝ към брутния вътрешен продукт по години.",
+  "category": "finance",
+  "source": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%84%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0_%D0%B1%D0%BE%D1%80%D1%81%D0%B0",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%84%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0_%D0%B1%D0%BE%D1%80%D1%81%D0%B0",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "market_capitalization_million_bgn",
+      "label": "Market Capitalization Million Bgn",
+      "type": "string"
+    },
+    {
+      "key": "gdp_million_bgn",
+      "label": "Gdp Million Bgn",
+      "type": "string"
+    },
+    {
+      "key": "capitalization_to_gdp",
+      "label": "Capitalization To Gdp",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "2008",
+      "market_capitalization_million_bgn": "12 460,67",
+      "gdp_million_bgn": "",
+      "capitalization_to_gdp": "18,67%"
+    },
+    {
+      "year": "2009",
+      "market_capitalization_million_bgn": "11 795,55",
+      "gdp_million_bgn": "",
+      "capitalization_to_gdp": "17,80%"
+    },
+    {
+      "year": "2010",
+      "market_capitalization_million_bgn": "10 754,10",
+      "gdp_million_bgn": "",
+      "capitalization_to_gdp": "15,22%"
+    },
+    {
+      "year": "2011",
+      "market_capitalization_million_bgn": "12 435,86",
+      "gdp_million_bgn": "",
+      "capitalization_to_gdp": "16,62%"
+    },
+    {
+      "year": "2012",
+      "market_capitalization_million_bgn": "9 828,09",
+      "gdp_million_bgn": "81 544",
+      "capitalization_to_gdp": "16,13%"
+    },
+    {
+      "year": "2013",
+      "market_capitalization_million_bgn": "9 960,78",
+      "gdp_million_bgn": "81 971",
+      "capitalization_to_gdp": "12,54%"
+    },
+    {
+      "year": "2014",
+      "market_capitalization_million_bgn": "9 756,25",
+      "gdp_million_bgn": "83 612",
+      "capitalization_to_gdp": "11,88%"
+    },
+    {
+      "year": "2015",
+      "market_capitalization_million_bgn": "8 587,42",
+      "gdp_million_bgn": "86 373",
+      "capitalization_to_gdp": "9,94%"
+    },
+    {
+      "year": "2016",
+      "market_capitalization_million_bgn": "9 682,52",
+      "gdp_million_bgn": "92 635",
+      "capitalization_to_gdp": "10,45%"
+    },
+    {
+      "year": "2017",
+      "market_capitalization_million_bgn": "23 620,97",
+      "gdp_million_bgn": "98 631",
+      "capitalization_to_gdp": "23,95%"
+    },
+    {
+      "year": "2018",
+      "market_capitalization_million_bgn": "26 765,34",
+      "gdp_million_bgn": "107 925",
+      "capitalization_to_gdp": "24,80"
+    },
+    {
+      "year": "2019",
+      "market_capitalization_million_bgn": "27 904,54",
+      "gdp_million_bgn": "118 669",
+      "capitalization_to_gdp": "23,51 %"
+    },
+    {
+      "year": "2020",
+      "market_capitalization_million_bgn": "28 354,51",
+      "gdp_million_bgn": "117 899",
+      "capitalization_to_gdp": "24,05%"
+    }
+  ],
+  "meta": {
+    "title": "Капитализация на Българската фондова борса (2008–2020) - Free Download",
+    "description": "Пазарна капитализация на Българската фондова борса и съотношението ѝ към брутния вътрешен продукт по години. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Капитализация на Българската фондова борса (2008–2020) | ListBase",
+    "seo_description": "Download Капитализация на Българската фондова борса (2008–2020) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D1%84%D0%BE%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0_%D0%B1%D0%BE%D1%80%D1%81%D0%B0"
+    ]
+  }
+}
