@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-31T02:19:23.145Z",
-  "total_datasets": 628,
-  "total_records": 203549,
+  "generated": "2026-12-31T02:19:35.498Z",
+  "total_datasets": 629,
+  "total_records": 203566,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3823,6 +3823,29 @@
         "xlsx": {
           "name": "bg-potreblenie-hranitelni-produkti-na-litse_BG.xlsx",
           "size": 13754
+        }
+      }
+    },
+    {
+      "id": "bg-proizvoditeli-na-hranitelni-produkti",
+      "name": "Производители на хранителни продукти в България",
+      "category": "food",
+      "record_count": 17,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B8_%D0%BD%D0%B0_%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D0%BD%D0%B8_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+      "updated": "2026-12",
+      "size": 6523,
+      "files": {
+        "csv": {
+          "name": "bg-proizvoditeli-na-hranitelni-produkti_BG.csv",
+          "size": 3130
+        },
+        "xlsx": {
+          "name": "bg-proizvoditeli-na-hranitelni-produkti_BG.xlsx",
+          "size": 7929
         }
       }
     },
