@@ -1,8 +1,8 @@
 {
   "lang": "bg",
-  "generated": "2026-12-31T02:19:35.498Z",
-  "total_datasets": 629,
-  "total_records": 203566,
+  "generated": "2026-12-31T02:19:47.351Z",
+  "total_datasets": 630,
+  "total_records": 203600,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -7620,6 +7620,29 @@
         "xlsx": {
           "name": "bg-melodiya-na-godinata_BG.xlsx",
           "size": 8317
+        }
+      }
+    },
+    {
+      "id": "bg-muzikalni-festivali",
+      "name": "Музикални фестивали в България",
+      "category": "music",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%3A%D0%9C%D1%83%D0%B7%D0%B8%D0%BA%D0%B0%D0%BB%D0%BD%D0%B8_%D1%84%D0%B5%D1%81%D1%82%D0%B8%D0%B2%D0%B0%D0%BB%D0%B8_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+      "updated": "2026-12",
+      "size": 12146,
+      "files": {
+        "csv": {
+          "name": "bg-muzikalni-festivali_BG.csv",
+          "size": 8340
+        },
+        "xlsx": {
+          "name": "bg-muzikalni-festivali_BG.xlsx",
+          "size": 9596
         }
       }
     },
