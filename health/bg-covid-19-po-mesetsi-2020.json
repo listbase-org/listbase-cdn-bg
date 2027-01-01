@@ -1,0 +1,166 @@
+{
+  "id": "bg-covid-19-po-mesetsi-2020",
+  "name": "COVID-19 в България по месеци (март – декември 2020 г.)",
+  "title": "COVID-19 в България по месеци (март – декември 2020 г.)",
+  "description": "Месечни данни за случаите на COVID-19, смъртните случаи, излекуваните и изследваните проби в България през 2020 г.",
+  "category": "health",
+  "source": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%BE%D1%82_COVID-19_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+  "source_url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%BE%D1%82_COVID-19_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F",
+  "updated": "2027-01",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "month",
+      "label": "Month",
+      "type": "string"
+    },
+    {
+      "key": "new_cases",
+      "label": "New Cases",
+      "type": "number"
+    },
+    {
+      "key": "total_cases",
+      "label": "Total Cases",
+      "type": "number"
+    },
+    {
+      "key": "deaths",
+      "label": "Deaths",
+      "type": "number"
+    },
+    {
+      "key": "recovered",
+      "label": "Recovered",
+      "type": "number"
+    },
+    {
+      "key": "active_cases",
+      "label": "Active Cases",
+      "type": "number"
+    },
+    {
+      "key": "tests",
+      "label": "Tests",
+      "type": "number"
+    },
+    {
+      "key": "positive_rate",
+      "label": "Positive Rate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "month": "март 2020",
+      "new_cases": "412",
+      "total_cases": "412",
+      "deaths": "8",
+      "recovered": "17",
+      "active_cases": "374",
+      "tests": "2851",
+      "positive_rate": "14%"
+    },
+    {
+      "month": "април 2020",
+      "new_cases": "1129",
+      "total_cases": "1541",
+      "deaths": "58",
+      "recovered": "249",
+      "active_cases": "1174",
+      "tests": "16924",
+      "positive_rate": "6,54%"
+    },
+    {
+      "month": "май 2020",
+      "new_cases": "978",
+      "total_cases": "2519",
+      "deaths": "74",
+      "recovered": "808",
+      "active_cases": "1299",
+      "tests": "35 225",
+      "positive_rate": "2,8%"
+    },
+    {
+      "month": "юни 2020",
+      "new_cases": "2470",
+      "total_cases": "4989",
+      "deaths": "83",
+      "recovered": "1508",
+      "active_cases": "2026",
+      "tests": "58 498",
+      "positive_rate": "4,2%"
+    },
+    {
+      "month": "юли 2020",
+      "new_cases": "6589",
+      "total_cases": "11420",
+      "deaths": "151",
+      "recovered": "3591",
+      "active_cases": "4873",
+      "tests": "123333",
+      "positive_rate": "5,34%"
+    },
+    {
+      "month": "август 2020",
+      "new_cases": "4770",
+      "total_cases": "16190",
+      "deaths": "239",
+      "recovered": "5140",
+      "active_cases": "4264",
+      "tests": "130625",
+      "positive_rate": "3,33%"
+    },
+    {
+      "month": "септември 2020",
+      "new_cases": "4357",
+      "total_cases": "20547",
+      "deaths": "200",
+      "recovered": "3176",
+      "active_cases": "5374",
+      "tests": "119660",
+      "positive_rate": "3,64%"
+    },
+    {
+      "month": "октомври 2020",
+      "new_cases": "30494",
+      "total_cases": "",
+      "deaths": "441",
+      "recovered": "5388",
+      "active_cases": "29910",
+      "tests": "190288",
+      "positive_rate": "16,02%"
+    },
+    {
+      "month": "ноември 2020",
+      "new_cases": "91449",
+      "total_cases": "",
+      "deaths": "2560",
+      "recovered": "28717",
+      "active_cases": "90780",
+      "tests": "251726",
+      "positive_rate": "36,35%"
+    },
+    {
+      "month": "декември 2020",
+      "new_cases": "54898",
+      "total_cases": "197384",
+      "deaths": "3309",
+      "recovered": "61396",
+      "active_cases": "80519",
+      "tests": "161394",
+      "positive_rate": ""
+    }
+  ],
+  "meta": {
+    "title": "COVID-19 в България по месеци (март – декември 2020 г.) - Free Download",
+    "description": "Месечни данни за случаите на COVID-19, смъртните случаи, излекуваните и изследваните проби в България през 2020 г. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "COVID-19 в България по месеци (март – декември 2020 г.) | ListBase",
+    "seo_description": "Download COVID-19 в България по месеци (март – декември 2020 г.) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F_%D0%BE%D1%82_COVID-19_%D0%B2_%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F"
+    ]
+  }
+}
